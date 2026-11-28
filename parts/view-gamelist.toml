@@ -28,7 +28,7 @@ of = "systems"
 axis = "vertical"
 visible = 1
 rect = { h = 0.95926, w = "$system-carousel-background_rect_w", x = "$system-carousel-background_rect_x", y = 0.02037 }
-item = { h = 0.95926, image = ["system.logo", "_inc/systems/images/_default.webp"], text = "${item.name}", w = "$system-carousel-background_rect_w" }
+item = { h = 0.95926, image = ["system.logo", "system.image"], text = "${item.name}", w = "$system-carousel-background_rect_w" }
 loop = true
 opacity = 0.5
 selected = { opacity = 1.0, scale = 1.0 }
@@ -400,7 +400,7 @@ long_text = "scroll"
 [[view.gamelist.details.el]]
 id = "fundo-ficha"
 kind = "rect"
-rect = { h = 0.91963, w = 0.31333, x = 0.41046, y = 0.01037 }
+rect = { h = 0.88, w = 0.31333, x = 0.41046, y = 0.03 }
 fill = "#FFFFFFE6"
 radius = 0.012
 z = 899
@@ -409,12 +409,12 @@ z = 899
 id = "capa"
 kind = "image"
 src = ["game.cover", "game.screenshot"]
-rect = { h = 0.75569, w = 0.29333, x = 0.42046, y = 0.02037 }
+rect = { h = 0.7224, w = 0.29333, x = 0.42046, y = 0.04 }
 radius = 0.01
 z = 900
 
 [[view.gamelist.details.el]]
 id = "botoes"
 kind = "actions"
-rect = { h = 0.075, w = 0.29333, x = 0.42046, y = 0.81204 }
+rect = { h = 0.075, w = 0.29333, x = 0.42046, y = 0.7968 }
 z = 900

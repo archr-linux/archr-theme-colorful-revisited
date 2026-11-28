@@ -1,0 +1,94 @@
+# Colors for the rows of Arch R the original theme has none for.
+
+[system.bk.vars]
+system-carousel-background_fill = "#9C6FAAFF"
+
+[system.c128.vars]
+system-carousel-background_fill = "#6D8EFDFF"
+
+[system.c16.vars]
+system-carousel-background_fill = "#C53A34FF"
+
+[system.cdi.vars]
+system-carousel-background_fill = "#00141FFF"
+
+[system.chip-8.vars]
+system-carousel-background_fill = "#C43D41FF"
+
+[system.fbn.vars]
+system-carousel-background_fill = "#5A64BBFF"
+
+[system.gbav.vars]
+system-carousel-background_fill = "#4875DBFF"
+
+[system.ggh.vars]
+system-carousel-background_fill = "#306DB2FF"
+
+[system.gp32.vars]
+system-carousel-background_fill = "#DF5142FF"
+
+[system.idtech.vars]
+system-carousel-background_fill = "#B92E34FF"
+
+[system.ios.vars]
+system-carousel-background_fill = "#3161BCFF"
+
+[system.megadrive-japan.vars]
+system-carousel-background_fill = "#0374D1FF"
+
+[system.megadriveh.vars]
+system-carousel-background_fill = "#C23B2CFF"
+
+[system.mplayer.vars]
+system-carousel-background_fill = "#53A7D4FF"
+
+[system.music.vars]
+system-carousel-background_fill = "#4875DBFF"
+
+[system.ndsiware.vars]
+system-carousel-background_fill = "#9C6FAAFF"
+
+[system.neocd.vars]
+system-carousel-background_fill = "#AF98E6FF"
+
+[system.pc-8800.vars]
+system-carousel-background_fill = "#3C518BFF"
+
+[system.pc-9800.vars]
+system-carousel-background_fill = "#5185B2FF"
+
+[system.pet.vars]
+system-carousel-background_fill = "#3F9B5BFF"
+
+[system.pico-8.vars]
+system-carousel-background_fill = "#24192CFF"
+
+[system.pspminis.vars]
+system-carousel-background_fill = "#336AABFF"
+
+[system.snesmsu1.vars]
+system-carousel-background_fill = "#DF5142FF"
+
+[system.st-v.vars]
+system-carousel-background_fill = "#47569EFF"
+
+[system.tg16cd.vars]
+system-carousel-background_fill = "#5B6559FF"
+
+[system.tic-80.vars]
+system-carousel-background_fill = "#140C1CFF"
+
+[system.favorites.vars]
+system-carousel-background_fill = "#3A4E25FF"
+
+[system.recent.vars]
+system-carousel-background_fill = "#4C69D6FF"
+
+[system.modules.vars]
+system-carousel-background_fill = "#000000FF"
+
+[system.itchio.vars]
+system-carousel-background_fill = "#C2433AFF"
+
+[system.desempenho.vars]
+system-carousel-background_fill = "#9480DEFF"
