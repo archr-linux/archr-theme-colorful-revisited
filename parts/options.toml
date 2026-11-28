@@ -1,0 +1,10 @@
+[options.colorscheme]
+# o subset "colorScheme" do tema original
+name = { en = "Color scheme", pt_BR = "Esquema de cores" }
+default = "light"
+choices.light = { name = { en = "Light", pt_BR = "Claro" } }
+
+choices.dark = { name = { en = "Dark", pt_BR = "Escuro" }, vars = { backgroundColor = "#313536FF", descriptionColor = "#FFFFFFFF", backgroundSystemStats = "_inc/images/background-system-stats-dark.svg", backgroundGameStats = "_inc/images/background-game-stats-dark.svg" } }
+
+choices.black = { name = { en = "Black" }, vars = { backgroundColor = "#000000FF", descriptionColor = "#FFFFFFFF", backgroundSystemStats = "_inc/images/background-system-stats-dark.svg", backgroundGameStats = "_inc/images/background-game-stats-dark.svg" } }
+

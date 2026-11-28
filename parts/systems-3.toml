@@ -1,0 +1,499 @@
+# O que cada sistema mostra do seu jeito (os arquivos por sistema do tema original).
+
+[system.pv1000.vars]
+system-carousel-background_fill = "#9E3830FF"
+system-description_text = """
+O Casio PV-1000 (ぴーぶいせん, Pi Bui-Sen) é um console de videogame doméstico de terceira geração fabricado pela Casio e lançado no Japão em 1983. Foi descontinuado menos de um ano após o lançamento.
+
+O PV-1000 foi lançado em outubro de 1983. Foi lançado apenas no Japão, onde foi vendido por 14.800 ienes. A Casio não conseguiu obter uma participação significativa no mercado. De acordo com o site retrogames.co.uk, o console foi retirado do mercado após várias semanas, devido às baixas vendas.
+
+O PV-1000 é alimentado por uma CPU Zilog Z80, com 2 KB de RAM, sendo 1 KB alocado como VRAM. Ele também tem 1 KB adicional dedicado a um gerador de caracteres. Os gráficos foram fornecidos por um TMS9918 da Texas Instruments, gerando uma resolução de 256x192 pixels com 8 cores. O console contém um chip NEC D65010G031 usado para saída de vídeo e som. Ele tinha três vozes de onda quadrada com 6 bits para controlar o período."""
+system-label_text = "1983"
+system-label_opacity = 1.0
+
+[system.quake.vars]
+system-carousel-background_fill = "#B32E34FF"
+system-description_text = "Quake é um jogo de tiro em primeira pessoa desenvolvido pela id Software e publicado pela GT Interactive. O primeiro jogo da série Quake foi lançado originalmente para MS-DOS, Microsoft Windows e Linux em 1996, seguido pelo Mac OS e Sega Saturn em 1997 e Nintendo 64 em 1998. No jogo, os jogadores devem encontrar seu caminho em vários ambientes medievais semelhantes a labirintos enquanto lutam contra monstros usando uma variedade de armas. A atmosfera geral é sombria e corajosa, com muitas texturas de pedra e uma fonte enferrujada e em letras maiúsculas. O Quake se inspira na ficção gótica e nas obras de H. P. Lovecraft."
+system-label_text = "1996"
+system-label_opacity = 1.0
+
+[system.samcoupe.vars]
+system-carousel-background_fill = "#597FC1FF"
+system-description_text = "O SAM Coupé (pronuncia-se /sæm ku:peɪ/ de sua marca original em inglês britânico) é um computador doméstico britânico de 8 bits que foi lançado pela primeira vez no final de 1989. Ele foi baseado e projetado para ser compatível com o ZX Spectrum 48K e comercializado como uma atualização lógica do Spectrum. Foi originalmente fabricado pela Miles Gordon Technology (MGT), com sede em Swansea, no Reino Unido."
+system-label_text = "1989"
+system-label_opacity = 1.0
+
+[system.satellaview.vars]
+system-carousel-background_fill = "#D9AC3BFF"
+system-description_text = 'O Satellaview é um periférico de modem via satélite para o sistema Super Famicom da Nintendo, lançado no Japão em 1995. Disponível para pedidos de pré-lançamento a partir de 13 de fevereiro de 1995, o Satellaview era vendido no varejo por ¥14.000 a 18.000 (na época, entre US$ 141 e 182) e vinha com o BS-X Game Pak e um 8M Memory Pak. O sistema Satellaview foi desenvolvido e lançado pela Nintendo para receber sinais transmitidos pela subsidiária de rádio por satélite da estação de TV WOWOW, a St.GIGA. A St.GIGA era responsável pelo gerenciamento, manutenção e vocalização do servidor de arquivos para os jogos "SoundLink". As transmissões de dados da Nintendo recebiam um intervalo de tempo fixo conhecido como Super Famicom Hour, durante o qual os dados codificados relacionados ao Satellaview eram transmitidos por ondas de rádio para serem descodificados pela "BS digital hi-vision TV" da St.GIGA. Como uma estação baseada em assinatura para música ambiente e New Age, os ouvintes da St.GIGA já estavam equipados com "sintonizadores BS" antes do contrato da St.GIGA com a Nintendo. Os proprietários de Satellaview que não tinham um "sintonizador BS" precisavam comprar um separadamente da St.GIGA ao preço de ¥33.000, além de se inscreverem nas taxas mensais de associação conjunta da Nintendo e da St.GIGA. Como alternativa, os usuários poderiam alugar "sintonizadores BS" da St.GIGA por um período de 6 meses ao preço de ¥5.400. Mesmo com esse preço premium, a St.GIGA informou que as assinaturas atingiram o pico de 116.378 residências em março de 1997 e caíram para cerca de 46.000 em junho de 2001.'
+system-label_text = "1995"
+system-label_opacity = 1.0
+
+[system.saturn.vars]
+system-carousel-background_fill = "#567DDDFF"
+system-description_text = """
+O Sega Saturn é um console de videogame doméstico desenvolvido pela Sega e lançado em 22 de novembro de 1994 no Japão, em 11 de maio de 1995 na América do Norte e em 8 de julho de 1995 na Europa. Parte da quinta geração de consoles de videogame, ele foi o sucessor do bem-sucedido Sega Genesis. O Saturn tem uma arquitetura dual-CPU e oito processadores. Seus jogos estão no formato CD-ROM e sua biblioteca de jogos contém várias versões de jogos de arcade, bem como jogos originais.
+
+O desenvolvimento do Saturn começou em 1992, no mesmo ano em que foi lançado o inovador hardware de arcade 3D Model 1 da Sega. O Saturn foi projetado com base em uma nova CPU da empresa japonesa de eletrônicos Hitachi. A Sega acrescentou outro processador de tela de vídeo no início de 1994 para competir melhor com o futuro PlayStation da Sony."""
+system-label_text = "1995"
+system-label_opacity = 1.0
+
+[system.saturnjp.vars]
+system-carousel-background_fill = "#567DDDFF"
+system-description_text = """
+O Sega Saturn é um console de videogame doméstico desenvolvido pela Sega e lançado em 22 de novembro de 1994 no Japão, em 11 de maio de 1995 na América do Norte e em 8 de julho de 1995 na Europa. Parte da quinta geração de consoles de videogame, ele foi o sucessor do bem-sucedido Sega Genesis. O Saturn tem uma arquitetura dual-CPU e oito processadores. Seus jogos estão no formato CD-ROM e sua biblioteca de jogos contém várias versões de jogos de arcade, bem como jogos originais.
+
+O desenvolvimento do Saturn começou em 1992, no mesmo ano em que foi lançado o inovador hardware de arcade 3D Model 1 da Sega. O Saturn foi projetado com base em uma nova CPU da empresa japonesa de eletrônicos Hitachi. A Sega acrescentou outro processador de tela de vídeo no início de 1994 para competir melhor com o futuro PlayStation da Sony."""
+system-label_text = "1994"
+system-label_opacity = 1.0
+
+[system.scummvm.vars]
+system-carousel-background_fill = "#4CAC54FF"
+system-description_text = "O Script Creation Utility for Maniac Mansion Virtual Machine (ScummVM) é um conjunto de recriações de mecanismos de jogos. Originalmente projetado para jogar os jogos de aventura da LucasArts que usam o sistema SCUMM, ele também oferece suporte a uma variedade de jogos que não são do SCUMM de empresas como Revolution Software e Adventure Soft. Foi originalmente escrito por Ludvig Strigeus. Lançado sob os termos da GNU General Public License, o ScummVM é um software livre. O ScummVM é uma reimplementação da parte do software usada para interpretar as linguagens de script que esses jogos usavam para descrever o mundo do jogo, em vez de emular o hardware em que os jogos eram executados; dessa forma, o ScummVM permite que os jogos que ele suporta sejam jogados em plataformas diferentes daquelas para as quais foram originalmente lançados."
+system-label_text = "2001"
+system-label_opacity = 1.0
+
+[system.scv.vars]
+system-carousel-background_fill = "#6D9B4CFF"
+system-description_text = "O Cassette Vision original da Epoch foi lançado no Japão pela Epoch em 1981, que teve vendas estáveis e conquistou 70% do mercado japonês de consoles domésticos na época, com cerca de 400.000 unidades vendidas. No entanto, a introdução de sistemas de última geração da Nintendo, Casio e Sega rapidamente atrasou o Cassette Vision original, levando a Epoch a desenvolver rapidamente um sucessor. O Super Cassette Vision foi lançado em 1984 ao custo de ¥14.800 ienes, com um processador de 8 bits e melhor desempenho, mais alinhado com seus concorrentes. Posteriormente, foi lançado na França pela ITMC com a marca Yeno. Pelo menos 16 jogos foram trazidos do Japão para o lançamento europeu. Uma versão do sistema voltada para o mercado feminino jovem, o Super Lady Cassette Vision. O console vinha embalado em um estojo de transporte rosa, junto com o jogo Milky Princess. O sistema não decolou e não conseguiu igualar a enorme popularidade do Nintendo Famicom, levando a Epoch a abandonar o mercado de consoles em 1987."
+system-label_text = "1984"
+system-label_opacity = 1.0
+
+[system.sega32x.vars]
+system-carousel-background_fill = "#0374D1FF"
+system-description_text = """
+O 32X é um complemento para o console de videogame Sega Mega Drive/Genesis. Com o codinome "Project Mars", o 32X foi projetado para expandir o poder do Mega Drive/Genesis e servir como um console de transição para a era de 32 bits até o lançamento do Sega Saturn. Independente do console, o 32X usa seus próprios cartuchos de ROM e tem sua própria biblioteca de jogos. Ele foi distribuído com o nome de Super 32X no Japão, Genesis 32X na América do Norte, Mega Drive 32X na região PAL e Mega 32X no Brasil.
+
+Revelado pela Sega na Consumer Electronics Show de junho de 1994, o 32X foi apresentado como uma opção de baixo custo para os consumidores que queriam jogar jogos de 32 bits. Ele foi desenvolvido em resposta ao Atari Jaguar e às preocupações de que o Saturn não chegaria ao mercado até o final de 1994. Embora tenha sido concebido como um console totalmente novo, por sugestão do executivo da Sega of America, Joe Miller, e sua equipe, ele foi convertido em um complemento para o Genesis e ficou mais potente. O projeto final continha duas unidades de processamento central de 32 bits e um processador gráfico 3D."""
+system-label_text = "1994"
+system-label_opacity = 1.0
+
+[system.sega32xjp.vars]
+system-carousel-background_fill = "#0374D1FF"
+system-description_text = """
+O 32X é um complemento para o console de videogame Sega Mega Drive/Genesis. Com o codinome "Project Mars", o 32X foi projetado para expandir o poder do Mega Drive/Genesis e servir como um console de transição para a era de 32 bits até o lançamento do Sega Saturn. Independente do console, o 32X usa seus próprios cartuchos de ROM e tem sua própria biblioteca de jogos. Ele foi distribuído com o nome de Super 32X no Japão, Genesis 32X na América do Norte, Mega Drive 32X na região PAL e Mega 32X no Brasil.
+
+Revelado pela Sega na Consumer Electronics Show de junho de 1994, o 32X foi apresentado como uma opção de baixo custo para os consumidores que queriam jogar jogos de 32 bits. Ele foi desenvolvido em resposta ao Atari Jaguar e às preocupações de que o Saturn não chegaria ao mercado até o final de 1994. Embora tenha sido concebido como um console totalmente novo, por sugestão do executivo da Sega of America, Joe Miller, e sua equipe, ele foi convertido em um complemento para o Genesis e ficou mais potente. O projeto final continha duas unidades de processamento central de 32 bits e um processador gráfico 3D."""
+system-label_text = "1994"
+system-label_opacity = 1.0
+
+[system.sega32xna.vars]
+system-carousel-background_fill = "#0374D1FF"
+system-description_text = """
+O 32X é um complemento para o console de videogame Sega Mega Drive/Genesis. Com o codinome "Project Mars", o 32X foi projetado para expandir o poder do Mega Drive/Genesis e servir como um console de transição para a era de 32 bits até o lançamento do Sega Saturn. Independente do console, o 32X usa seus próprios cartuchos de ROM e tem sua própria biblioteca de jogos. Ele foi distribuído com o nome de Super 32X no Japão, Genesis 32X na América do Norte, Mega Drive 32X na região PAL e Mega 32X no Brasil.
+
+Revelado pela Sega na Consumer Electronics Show de junho de 1994, o 32X foi apresentado como uma opção de baixo custo para os consumidores que queriam jogar jogos de 32 bits. Ele foi desenvolvido em resposta ao Atari Jaguar e às preocupações de que o Saturn não chegaria ao mercado até o final de 1994. Embora tenha sido concebido como um console totalmente novo, por sugestão do executivo da Sega of America, Joe Miller, e sua equipe, ele foi convertido em um complemento para o Genesis e ficou mais potente. O projeto final continha duas unidades de processamento central de 32 bits e um processador gráfico 3D."""
+system-label_text = "1994"
+system-label_opacity = 1.0
+
+[system.segacd.vars]
+system-carousel-background_fill = "#0374D1FF"
+system-description_text = """
+O Sega CD, lançado como Mega-CD na maioria das regiões fora da América do Norte e do Brasil, é um acessório de CD-ROM para o Mega Drive/Genesis projetado e produzido pela Sega como parte da quarta geração de consoles de videogame. Foi lançado em 12 de dezembro de 1991 no Japão, em 15 de outubro de 1992 na América do Norte e em 2 de abril de 1993 na Europa. O Sega CD reproduz jogos baseados em CD e acrescenta funcionalidades de hardware, como uma unidade de processamento central mais rápida e melhorias gráficas, como escalonamento e rotação de sprite. Ele também pode reproduzir CDs de áudio e discos CD+G.
+
+O principal benefício da tecnologia de CD foi o maior armazenamento, que permitiu que os jogos fossem quase 320 vezes maiores do que os cartuchos do Genesis. Esse benefício se manifestou em jogos de vídeo de movimento completo (FMV), como o polêmico Night Trap, que se tornou o foco das audiências do congresso de 1993 sobre questões de violência e classificação de videogames. A Sega do Japão fez uma parceria com a JVC para projetar o Sega CD e se recusou a consultar a Sega da América até que o projeto estivesse concluído. A Sega of America montou peças de várias unidades "fictícias" para obter um protótipo funcional. Ele foi redesenhado várias vezes pela Sega e por desenvolvedores terceirizados licenciados."""
+system-label_text = "1992"
+system-label_opacity = 1.0
+
+[system.sfc.vars]
+system-carousel-background_fill = "#3F55A0FF"
+system-description_text = "O Super Famicom é um console de videogame doméstico de 16 bits desenvolvido pela Nintendo, lançado em 1990 no Japão, 1991 na América do Norte, 1992 na Europa e Australásia (Oceania) e 1993 na América do Sul."
+system-label_text = "1990"
+system-label_opacity = 1.0
+
+[system.sg-1000.vars]
+system-carousel-background_fill = "#4559A2FF"
+system-description_text = """
+O SG-1000 é um console de videogame doméstico fabricado pela Sega e lançado no Japão, Austrália, Nova Zelândia e outras regiões. Foi a primeira entrada da Sega no mercado de hardware de videogame doméstico. Lançado em 1983, o SG-1000 foi lançado no mesmo dia em que a Nintendo lançou o Family Computer no Japão. O SG-1000 foi lançado em várias formas, incluindo o computador SC-3000 e o redesenhado SG-1000 II, lançado em 1984. Uma terceira iteração do console, o Sega Mark III, foi lançada em 1985. Ele forneceu um processador de exibição de vídeo personalizado em relação às iterações anteriores e serviu de base para o Master System em 1986, o primeiro console da Sega lançado internacionalmente.
+
+Desenvolvido em resposta a uma queda nos fliperamas em 1982, o SG-1000 foi criado sob a orientação de Hayao Nakayama, presidente da Sega Enterprises, Ltd. Pouco depois do lançamento, a Sega Enterprises foi vendida para a CSK Corporation, o que foi seguido pelo lançamento do SG-1000 II. Tanto a linha SC-3000 quanto a SG-1000 suportam uma biblioteca de 76 jogos de cartucho ROM e 29 jogos Sega My Card, todos totalmente compatíveis com o Mark III e a versão japonesa do Master System."""
+system-label_text = "1983"
+system-label_opacity = 1.0
+
+[system.sgb.vars]
+system-carousel-background_fill = "#3C528DFF"
+system-description_text = """
+O Super Game Boy (スーパーゲームボーイ, Sūpā Gēmu Bōi) é um periférico que permite que os cartuchos de Game Boy sejam reproduzidos em um console Super Nintendo Entertainment System, compatível com os mesmos cartuchos do Game Boy original: cartuchos de Game Boy originais, a Game Boy Camera e cartuchos de Game Boy Color de modo duplo (no modo Game Boy).
+
+A unidade podia mapear os quatro tons de verde para várias cores na tela. Jogos posteriores para Game Boy que foram otimizados para usar o Super Game Boy tinham informações adicionais sobre cores e podiam substituir as cores na tela, exibir uma borda gráfica ao redor da tela e exibir sprites especiais de fundo. Esses jogos tinham um pequeno logotipo "Super Game Boy Game Pak" impresso na caixa e no cartucho. O adaptador podia suportar até 64 cores para a borda e 12 cores para a tela. As telas estáticas podiam exibir todas as 10 cores. Alguns jogos podem carregar várias bordas, dependendo da localização do jogador no jogo.
+
+Também é possível que os jogos do Super Game Boy usem o hardware do Super NES para efeitos extras: esses jogos tinham som expandido quando usados com o Super Game Boy. Alguns títulos permitiam até mesmo que o segundo controle do Super NES fosse usado para ação com dois jogadores; usando o Super Multitap, alguns jogos suportavam até mesmo quatro jogadores."""
+system-label_text = "1994"
+system-label_opacity = 1.0
+
+[system.snes.vars]
+system-carousel-background_fill = "#DF5142FF"
+system-description_text = "O Super Nintendo Entertainment System (também conhecido como Super NES, SNES ou Super Nintendo) é um console de videogame doméstico de 16 bits desenvolvido pela Nintendo, lançado em 1990 no Japão, 1991 na América do Norte, 1992 na Europa e Australásia (Oceania) e 1993 na América do Sul. No Japão, o sistema é chamado de Super Famicom, adotando oficialmente o nome abreviado de seu antecessor, o Family Computer, ou SFC, para abreviar. Na Coreia do Sul, ele é conhecido como Super Comboy e foi distribuído pela Hyundai Electronics. Embora cada versão seja essencialmente a mesma, várias formas de bloqueio regional impedem que as diferentes versões sejam compatíveis entre si."
+system-label_text = "1992"
+system-label_opacity = 1.0
+
+[system.snesh.vars]
+system-carousel-background_fill = "#DF5142FF"
+system-description_text = "O Super Nintendo Entertainment System (também conhecido como Super NES, SNES ou Super Nintendo) é um console de videogame doméstico de 16 bits desenvolvido pela Nintendo, lançado em 1990 no Japão, 1991 na América do Norte, 1992 na Europa e Australásia (Oceania) e 1993 na América do Sul. No Japão, o sistema é chamado de Super Famicom, adotando oficialmente o nome abreviado de seu antecessor, o Family Computer, ou SFC, para abreviar. Na Coreia do Sul, ele é conhecido como Super Comboy e foi distribuído pela Hyundai Electronics. Embora cada versão seja essencialmente a mesma, várias formas de bloqueio regional impedem que as diferentes versões sejam compatíveis entre si."
+system-label_text = "1992"
+system-label_opacity = 1.0
+
+[system.snesna.vars]
+system-carousel-background_fill = "#746BB2FF"
+system-description_text = "O Super Nintendo Entertainment System (também conhecido como Super NES, SNES ou Super Nintendo) é um console de videogame doméstico de 16 bits desenvolvido pela Nintendo, lançado em 1990 no Japão, 1991 na América do Norte, 1992 na Europa e Australásia (Oceania) e 1993 na América do Sul. No Japão, o sistema é chamado de Super Famicom, adotando oficialmente o nome abreviado de seu antecessor, o Family Computer, ou SFC, para abreviar. Na Coreia do Sul, ele é conhecido como Super Comboy e foi distribuído pela Hyundai Electronics. Embora cada versão seja essencialmente a mesma, várias formas de bloqueio regional impedem que as diferentes versões sejam compatíveis entre si."
+system-label_text = "1991"
+system-label_opacity = 1.0
+
+[system.snesnah.vars]
+system-carousel-background_fill = "#746BB2FF"
+system-description_text = "O Super Nintendo Entertainment System (também conhecido como Super NES, SNES ou Super Nintendo) é um console de videogame doméstico de 16 bits desenvolvido pela Nintendo, lançado em 1990 no Japão, 1991 na América do Norte, 1992 na Europa e Australásia (Oceania) e 1993 na América do Sul. No Japão, o sistema é chamado de Super Famicom, adotando oficialmente o nome abreviado de seu antecessor, o Family Computer, ou SFC, para abreviar. Na Coreia do Sul, ele é conhecido como Super Comboy e foi distribuído pela Hyundai Electronics. Embora cada versão seja essencialmente a mesma, várias formas de bloqueio regional impedem que as diferentes versões sejam compatíveis entre si."
+system-label_text = "1991"
+system-label_opacity = 1.0
+
+[system.solarus.vars]
+system-carousel-background_fill = "#271658FF"
+system-description_text = """
+O Solarus foi projetado especificamente tendo em mente os clássicos de RPG de ação em 2D, como The Legend of Zelda: A Link to the Past e Secret of Mana no Super Nintendo, ou Soleil no Sega Megadrive/Genesis.
+
+O mecanismo é programado em C++, com a biblioteca SDL e um backend OpenGL. Os jogos criados com o Solarus são chamados de quests e são programados em Lua.
+
+O mecanismo faz todos os cálculos pesados (por exemplo, verificações de colisão) e as operações de baixo nível, como desenhar a tela, animar sprites e reproduzir sons.
+
+Como criador de missões, você não está muito interessado em implementar esses algoritmos. Pelo contrário, você quer definir a lógica do jogo. Seus scripts Lua descrevem o comportamento dos inimigos, o que acontece quando se pressiona um botão em um mapa específico. Eles também implementarão coisas como a tela de título e o head-up display.
+
+Ambas as partes (o mecanismo C++ e os scripts Lua da sua missão) se comunicam por meio da API Solarus Lua. A comunicação funciona de ambas as formas: você pode chamar funções do mecanismo (exemplo: você deseja mover um personagem que não está jogando) e o mecanismo chama suas próprias funções (exemplo: ser informado de que um inimigo acabou de ser morto). Mas antes de usar essa API do Solarus, você precisa aprender os conceitos básicos de Lua (linguagem fácil e mínima, mas poderosa)."""
+system-label_text = "2021"
+system-label_opacity = 1.0
+
+[system.spectravideo.vars]
+system-carousel-background_fill = "#C12E3DFF"
+system-description_text = "A Spectravideo International Limited (SVI) era uma empresa americana fabricante de computadores e software. Originalmente, chamava-se SpectraVision, uma empresa fundada por Harry Fox em 1981. A empresa produzia videogames e outros softwares para o computador doméstico VIC-20, o console de videogame doméstico Atari 2600 e seu periférico CompuMate. Alguns de seus próprios computadores eram compatíveis com o Microsoft MSX ou o IBM PC."
+system-label_text = "1983"
+system-label_opacity = 1.0
+
+[system.steam.vars]
+system-carousel-background_fill = "#8A52CBFF"
+system-description_text = "O Steam é um serviço de distribuição digital de videogames e uma loja da Valve. Foi lançado como um cliente de software em setembro de 2003, como uma forma de a Valve fornecer atualizações automáticas para seus jogos, e expandiu-se para a distribuição e oferta de títulos de editores de jogos de terceiros no final de 2005."
+system-label_text = "2003"
+system-label_opacity = 1.0
+
+[system.stratagus.vars]
+system-carousel-background_fill = "#CE3D3DFF"
+system-description_text = "O Stratagus é um mecanismo de jogo de plataforma cruzada gratuito e de código aberto usado para criar videogames de estratégia em tempo real. Licenciado somente sob a GNU GPL-2.0,[2] ele é escrito principalmente em C++ e a linguagem de configuração é Lua."
+system-label_text = "1998"
+system-label_opacity = 1.0
+
+[system.stv.vars]
+system-carousel-background_fill = "#47569EFF"
+system-description_text = """
+ST-V (Sega Titan Video) é uma placa de sistema de arcade lançada pela Sega em 1994 no Japão e em 1995 no mundo todo. Diferente do seu processo habitual de construção de hardware de arcade personalizado, o ST-V da Sega é essencialmente idêntico ao sistema de console doméstico Sega Saturn. A única diferença é a mídia; o ST-V usava cartuchos de ROM em vez de discos de CD-ROM para armazenar jogos, com exceção do Sports Fishing 2. Por ser derivado do hardware do Saturn, o ST-V provavelmente recebeu o nome da lua Titan, um satélite de Saturno.
+
+A maioria dos títulos do ST-V foi lançada apenas no Japão, mas uma exceção notável foi a portabilidade do Dynamite Deka, que se tornou Die Hard Arcade. Os jogos lançados para o ST-V incluem as versões de arcade de Virtua Fighter Remix, Radiant Silvergun, Golden Axe: The Duel e Final Fight Revenge. O hardware compartilhado entre o Saturn e o ST-V permitia portas muito "puras" para o console Saturn."""
+system-label_text = "1994"
+system-label_opacity = 1.0
+
+[system.sufami.vars]
+system-carousel-background_fill = "#3F55A0FF"
+system-description_text = """
+O SuFami Turbo (スーファミターボ), frequentemente comparado ao Aladdin Deck Enhancer, é um acessório lançado pela Bandai para o sistema Super Famicom da Nintendo e foi lançado em 1996.
+
+Esse dispositivo foi projetado para ser colocado em cima do Super Famicom e possui dois slots para cartuchos. A premissa é que os jogos poderiam ser produzidos a um custo e tempo de desenvolvimento muito menores, sem a necessidade de depender da Nintendo para a produção de cartuchos. Ao contrário do Aladdin Deck Enhancer, esse dispositivo foi oficialmente aprovado pela Nintendo com a condição de que a Bandai se encarregasse de toda a fabricação do hardware.
+
+Os dois slots de cartucho foram projetados para compartilhar dados entre os jogos. O cartucho colocado no slot 1 é o jogo que será jogado, enquanto o cartucho no slot 2 fornece dados adicionais para uso no jogo principal. Dos treze jogos lançados, nove deles podem se conectar, dentro de cada série de jogos."""
+system-label_text = "1996"
+system-label_opacity = 1.0
+
+[system.supergrafx.vars]
+system-carousel-background_fill = "#61B1DFFF"
+system-description_text = """
+O PC Engine SuperGrafx (PCエンジンスーパーグラフィックス, Pī Shī Enjin SūpāGurafikkusu), também conhecido simplesmente como SuperGrafx, é um console de videogame doméstico de quarta geração fabricado pela NEC Home Electronics e lançado no Japão e na França em 1989. É o sistema sucessor do PC Engine, lançado dois anos antes. Originalmente conhecido como PC Engine 2 durante os estágios de produção, foi considerado um verdadeiro console doméstico de 16 bits, com recursos gráficos e de áudio aprimorados em relação ao seu antecessor.
+
+O console foi lançado às pressas no mercado, vários meses antes da data de lançamento inicial de 1990, com apenas atualizações modestas no hardware. Com apenas seis jogos de varejo lançados que aproveitaram as atualizações de hardware do console, o SuperGrafx foi um fracasso comercial, vendendo apenas 75.000 unidades no total em ambas as regiões. Nenhum dos avanços de hardware que ele possuía foi transferido para os consoles posteriores da NEC, como o TurboDuo."""
+system-label_text = "1989"
+system-label_opacity = 1.0
+
+[system.supervision.vars]
+system-carousel-background_fill = "#2BA9A1FF"
+system-description_text = "O Watara Supervision, também conhecido como QuickShot Supervision no Reino Unido, é um console de jogos portátil monocromático, originário da Ásia e lançado em 1992 como um concorrente de baixo custo para o Game Boy da Nintendo. Ele veio embalado com um jogo chamado Crystball, que é semelhante ao Breakout. Um recurso exclusivo do Supervision era que ele podia ser conectado a uma televisão por meio de um cabo de conexão. Os jogos jogados dessa forma eram exibidos em quatro cores, como o complemento Super Game Boy da Nintendo para o SNES. Um link de TV totalmente colorido também estava sendo trabalhado, mas, como o Supervision não causou uma boa impressão entre os jogadores, ele foi cancelado, juntamente com os jogos que estavam sendo desenvolvidos para ele."
+system-label_text = "1992"
+system-label_opacity = 1.0
+
+[system.supracan.vars]
+system-carousel-background_fill = "#0DBD91FF"
+system-description_text = "O Super A'can é um console de videogame doméstico lançado exclusivamente em Taiwan em 1995 pela Funtech/Dunhuang Technology. Ele é baseado no microchip Motorola 68000, que também é usado no Sega Genesis e no Neo Geo. Foi confirmada a existência de doze jogos para o sistema."
+system-label_text = "1995"
+system-label_opacity = 1.0
+
+[system.switch.vars]
+system-carousel-background_fill = "#FF6550FF"
+system-description_text = "O Nintendo Switch é um console de videogame doméstico de oitava geração (2012-presente) desenvolvido e distribuído pela Nintendo. Foi lançado em 3 de março de 2017 na América do Norte a um preço de varejo de US$ 299,99. O console foi lançado simultaneamente no Japão (2017), Europa (2017), América do Sul (2017), Austrália (2017) e outros mercados mundiais (2017). O Switch foi projetado para ser um console híbrido, permitindo que os jogos sejam jogados em uma TV e, em seguida, em qualquer lugar, desacoplando o sistema e jogando na própria unidade portátil. Até a presente data, o console ainda está em produção."
+system-label_text = "2017"
+system-label_opacity = 1.0
+
+[system.symbian.vars]
+system-carousel-background_fill = "#222222FF"
+system-description_text = "O Symbian é um sistema operacional (SO) móvel descontinuado e uma plataforma de computação projetada para smartphones. Foi originalmente desenvolvido como um sistema operacional de software proprietário para assistentes pessoais digitais em 1998 pelo consórcio Symbian Ltd. O Symbian OS é um descendente do EPOC da Psion e foi lançado exclusivamente em processadores ARM, embora existisse uma versão x86 não lançada. O Symbian foi usado por muitas das principais marcas de telefones celulares, como Samsung, Motorola, Sony Ericsson e, acima de tudo, pela Nokia. Ele também era predominante no Japão, com marcas como Fujitsu, Sharp e Mitsubishi. Como pioneiro que estabeleceu o setor de smartphones, foi o sistema operacional mais popular para smartphones em uma média mundial até o final de 2010, em uma época em que os smartphones eram de uso limitado, quando foi ultrapassado pelo iOS e pelo Android. Era notavelmente menos popular na América do Norte."
+system-label_text = "1997"
+system-label_opacity = 1.0
+
+[system.tanodragon.vars]
+system-carousel-background_fill = "#309496FF"
+system-description_text = "O Dragon 32 e o Dragon 64 são computadores domésticos criados na década de 1980. Os Dragons são muito parecidos com o TRS-80 Color Computer e foram produzidos para o mercado europeu pela Dragon Data, Ltd., inicialmente em Swansea, País de Gales, antes de se mudar para Port Talbot, País de Gales (até 1984) e pela Eurohard S.A. em Casar de Cáceres, Espanha (de 1984 a 1987), e para o mercado dos EUA pela Tano de Nova Orleans, Louisiana. Os números dos modelos refletem a principal diferença entre as duas máquinas, que têm 32 e 64 kilobytes de RAM, respectivamente."
+system-label_text = "1984"
+system-label_opacity = 1.0
+
+[system.tg-cd.vars]
+system-carousel-background_fill = "#5B6559FF"
+system-description_text = """
+O CD-ROM² (pronuncia-se CD-ROM-ROM) é um acessório complementar para o PC Engine que foi lançado no Japão em 4 de dezembro de 1988. O complemento permite que as versões principais do console reproduzam jogos do PC Engine no formato de CD-ROM, além dos HuCards padrão. Isso tornou o PC Engine o primeiro console de videogame a usar CD-ROMs como mídia de armazenamento. O complemento consistia em dois dispositivos: o próprio CD player e a unidade de interface, que conecta o CD player ao console e fornece uma fonte de alimentação e saída unificadas para ambos.
+
+Posteriormente, foi lançado como TurboGrafx-CD nos Estados Unidos em novembro de 1989, com uma unidade de interface remodelada para se adequar ao formato diferente do console TurboGrafx-16. O TurboGrafx-CD tinha um preço de lançamento de US$ 399,99 e não incluía nenhum jogo. Fighting Street e Monster Lair foram os títulos de lançamento do TurboGrafx-CD; Ys Book I e II vieram logo em seguida."""
+system-label_text = "1989"
+system-label_opacity = 1.0
+
+[system.tg16.vars]
+system-carousel-background_fill = "#5B6559FF"
+system-description_text = """
+O TurboGrafx-16, conhecido como PC Engine no Japão e na França, é um console de videogame doméstico de quarta geração de 16 bits projetado pela Hudson Soft e vendido pela NEC Home Electronics. Foi lançado no Japão em 1987 e na América do Norte em 1989. O modelo japonês foi importado e distribuído na França em 1989, e o Reino Unido e a Espanha receberam uma versão baseada no modelo americano, conhecida simplesmente como TurboGrafx. Foi o primeiro console lançado na era dos 16 bits, embora usasse uma CPU de 8 bits modificada. No Japão, o sistema foi lançado como concorrente do Famicom, mas o atraso no lançamento nos Estados Unidos fez com que ele acabasse competindo com o Sega Genesis e, posteriormente, com o Super Nintendo Entertainment System.
+
+O TurboGrafx-16 tem uma CPU de 8 bits, um codificador de cores de vídeo de 16 bits e um controlador de exibição de vídeo de 16 bits. As GPUs são capazes de exibir 482 cores simultaneamente, de um total de 512. Com dimensões de apenas 14 cm × 14 cm × 3,8 cm (5,5 pol. × 5,5 pol. × 1,5 pol.), o PC Engine japonês é o menor console de jogos domésticos já fabricado. Os jogos foram lançados em cartuchos HuCard e, posteriormente, no formato óptico de CD-ROM com o complemento TurboGrafx-CD."""
+system-label_text = "1989"
+system-label_opacity = 1.0
+
+[system.ti99.vars]
+system-carousel-background_fill = "#5F6165FF"
+system-description_text = """
+O TI-99/4 é um computador doméstico lançado no final de 1979 pela Texas Instruments. Baseado no microprocessador TMS9900 da Texas Instruments, originalmente usado em minicomputadores, foi o primeiro computador doméstico de 16 bits. O controlador de exibição de vídeo associado fornece gráficos coloridos e um dos melhores suportes de sprite de sua época.
+
+Ele inclui um design interno simplificado, um teclado de deslocamento total, gráficos aprimorados e um sistema de expansão exclusivo. Com a metade do preço do modelo original, as vendas aumentaram significativamente. A TI ofereceu suporte ao 4A com periféricos, incluindo um sintetizador de voz e uma caixa de "Sistema de expansão de periféricos" para conter complementos de hardware. A TI liberou informações e ferramentas para desenvolvedores, mas a insistência em ser a única editora continuou a privar a plataforma de software."""
+system-label_text = "1981"
+system-label_opacity = 1.0
+
+[system.tic80.vars]
+system-carousel-background_fill = "#140C1CFF"
+system-description_text = "O TIC-80 é um computador de fantasia gratuito e de código aberto para criar, jogar e compartilhar pequenos jogos. Há ferramentas integradas para desenvolvimento: código, sprites, mapas, editores de som e a linha de comando, o que é suficiente para criar um minijogo retrô. Ao sair, você receberá um arquivo de cartucho, que pode ser armazenado e jogado no site. Além disso, o jogo pode ser empacotado em um player que funcione em todas as plataformas populares e distribuído como desejar. Para criar um jogo com estilo retrô, todo o processo de criação ocorre sob algumas limitações técnicas: Tela de 240x136 pixels, paleta de 16 cores, 256 sprites de 8x8 cores, som de 4 canais etc."
+system-label_text = "2017"
+system-label_opacity = 1.0
+
+[system.to8.vars]
+system-carousel-background_fill = "#2A539CFF"
+system-description_text = "O Thomson TO8 é um computador doméstico lançado pela empresa francesa Thomson SA em 1986, com um custo de 2.990 FF. Ele substitui seu antecessor, o Thomson TO7/70, embora permaneça essencialmente compatível.  Os novos recursos do TO8, como memória maior (256 KB) e melhores modos gráficos (alimentados pelo chip gráfico Thomson EF9369), são compartilhados com os outros computadores Thomson de terceira geração (MO6 e TO9+).  O TO8 tem uma unidade de fita e o Microsoft BASIC 1.0 (nas versões padrão e de 512 KB)[9] em sua ROM interna, e há uma unidade de disquete externa opcional. Os gráficos eram fornecidos pelo chip Thomson EF9369, permitindo a exibição de 16 cores de uma paleta de 4096.  Existem mais de 120 jogos para o sistema."
+system-label_text = "1986"
+system-label_opacity = 1.0
+
+[system.tools.vars]
+system-description_text = "Programas, scripts e utilitários para gerenciar sua configuração."
+system-label_text = "Various"
+system-label_opacity = 1.0
+
+[system.triforce.vars]
+system-carousel-background_fill = "#9C6FAAFF"
+system-description_text = "A Triforce (トライフォース) é uma placa de fliperama desenvolvida em uma joint venture entre a Sega, a Nintendo e a Namco. Ela é baseada no console de videogame Nintendo GameCube para reduzir os custos de desenvolvimento e permitiu a transferência de jogos de console doméstico para arcade e vice-versa. Seu nome é uma homenagem ao objeto mágico, muitas vezes procurado, da popular série The Legend of Zelda da Nintendo."
+system-label_text = "2002"
+system-label_opacity = 1.0
+
+[system.trs-80.vars]
+system-carousel-background_fill = "#5E6064FF"
+system-description_text = "O TRS-80 Micro Computer System (TRS-80, posteriormente renomeado como Modelo I para diferenciá-lo dos sucessores) é um microcomputador de mesa lançado em 1977 e vendido pela Tandy Corporation em suas lojas Radio Shack. O nome é uma abreviação de Tandy Radio Shack, Z80 [microprocessador]. É um dos primeiros computadores domésticos de varejo produzidos e comercializados em massa."
+system-label_text = "1977"
+system-label_opacity = 1.0
+
+[system.type-x.vars]
+system-carousel-background_fill = "#2278C0FF"
+system-description_text = """
+O Taito Type X é uma placa de sistema de arcade lançada em 2004 pela desenvolvedora e editora de jogos Taito.
+
+Com base na arquitetura de hardware de computadores pessoais, o Type X não é uma especificação para um único conjunto de hardware, mas sim uma plataforma modular que suporta várias configurações de hardware com diferentes níveis de capacidade gráfica. Essa flexibilidade permite que os desenvolvedores de jogos tenham opções limitadas para selecionar uma configuração que atenda aos requisitos específicos do jogo e permite que a plataforma como um todo ofereça suporte mais eficiente a títulos de jogos com necessidades de computação muito diferentes. Por exemplo, os modelos Type X+ e Type X2 têm potência de processamento gráfico aprimorada, que pode ser usada para melhorar o visual do jogo ou a saída para telas de alta resolução (HDTV). A placa Type X7 é usada principalmente em máquinas de pachinko no Japão. A Rawiya foi coproprietária da empresa que produziu essa placa de sistema."""
+system-label_text = "2004"
+system-label_opacity = 1.0
+
+[system.uzebox.vars]
+system-carousel-background_fill = "#CE3D3DFF"
+system-description_text = """
+O Uzebox é um console de jogos de código aberto retro-minimalista de 8 bits. Ele é baseado em um microcontrolador de uso geral AVR de 8 bits fabricado pela Atmel. A particularidade do sistema é que ele usa um kernel acionado por interrupção e não tem buffer de quadros. Funções como geração de sinal de vídeo, renderização de blocos e mixagem de música são feitas em tempo real por uma tarefa em segundo plano, de modo que seu jogo pode ser facilmente desenvolvido em C.
+
+   O objetivo do projeto era ser o mais simples possível, mas ter som e gráficos bons o suficiente para implementar jogos interessantes. A ênfase foi colocada em torná-lo fácil e divertido de montar e programar para qualquer amador. O projeto final contém apenas dois chips: um ATmega644 e um conversor AD725 RGB para NTSC."""
+system-label_text = "2008"
+system-label_opacity = 1.0
+
+[system.vectrex.vars]
+system-carousel-background_fill = "#4794DCFF"
+system-description_text = """
+O Vectrex é um console de videogame doméstico baseado em tela vetorial - o único já projetado e lançado para o mercado doméstico, desenvolvido pela Smith Engineering. Foi lançado pela primeira vez para o mercado da América do Norte em novembro de 1982 e, em seguida, para a Europa e o Japão em 1983. Originalmente fabricado pela General Consumer Electronics, foi posteriormente licenciado para a Milton Bradley após a aquisição da empresa. A Bandai lançou o sistema no Japão.
+
+O Vectrex, em contraste com outros sistemas de videogame disponíveis na época, apresentava um monitor CRT monocromático integrado e não precisava ser conectado a um aparelho de televisão, pois fornecia sua própria tela embutida. Um painel de controle com fio removível era montado e podia ser dobrado na base inferior do console. Os jogos incluíam sobreposições de folhas coloridas translúcidas que podiam ser colocadas sobre a tela monocromática. Vários periféricos foram produzidos, como um par de óculos 3D conhecido como "3D Imager" e uma "caneta de luz" que permitia que o jogador desenhasse diretamente na tela. Um jogo embutido, Mine Storm, podia ser jogado sem a necessidade de inserir um cartucho."""
+system-label_text = "1982"
+system-label_opacity = 1.0
+
+[system.vic20.vars]
+system-carousel-background_fill = "#286D98FF"
+system-description_text = """
+O Commodore VIC-20 (conhecido como VC-20 na Alemanha e VIC-1001 no Japão) é um computador doméstico de 8 bits vendido pela Commodore Business Machines. O VIC-20 foi anunciado em 1980, cerca de três anos após o primeiro computador pessoal da Commodore, o PET. O VIC-20 foi o primeiro computador de qualquer descrição a vender um milhão de unidades. Ele foi descrito como "um dos primeiros computadores anti-especulativos e não-esotéricos por design... não mais relegado a amadores/entusiastas ou àqueles com dinheiro, o computador desenvolvido pela Commodore era o computador do futuro.
+
+O VIC-20 foi chamado de VC-20 na Alemanha porque a pronúncia de VIC com sotaque alemão soa como os palavrões alemães "fick" ou "wichsen". O termo VC foi comercializado como se fosse uma abreviação de VolksComputer ("computador do povo", semelhante a Volkswagen e Volksempfänger)."""
+system-label_text = "1980"
+system-label_opacity = 1.0
+
+[system.videopac.vars]
+system-carousel-background_fill = "#38435EFF"
+system-description_text = """
+O Magnavox Odyssey 2 (estilizado como Magnavox Odyssey²), também conhecido como Philips Odyssey 2, é um console de videogame doméstico de segunda geração lançado em 1978. Foi vendido na Europa como Philips Videopac G7000, no Brasil como Philips Odyssey e no Japão como Odyssey2 (オデッセイ2 odessei2). O Odyssey 2 foi um dos três principais consoles domésticos antes do colapso do mercado de videogames em 1983, juntamente com o Atari 2600 e o Intellivision.
+
+No início da década de 1970, a Magnavox foi pioneira no setor de videogames domésticos ao lançar com sucesso o primeiro console doméstico no mercado, o Odyssey, que foi rapidamente seguido por vários modelos posteriores, cada um com algumas melhorias tecnológicas. Em 1978, a Magnavox, agora uma subsidiária da Philips norte-americana, decidiu lançar um sucessor totalmente novo, o Odyssey 2.
+
+Em 2009, o site de videogames IGN nomeou o Odyssey 2 como o 21º maior console de videogame, de uma lista de 25."""
+system-label_text = "1978"
+system-label_opacity = 1.0
+
+[system.vircon32.vars]
+system-carousel-background_fill = "#3F616FFF"
+system-description_text = "O Vircon32 é um console virtual inspirado nos sistemas clássicos de 16 e 32 bits, bem como na era dos fliperamas."
+system-label_text = "2021"
+system-label_opacity = 1.0
+
+[system.virtualboy.vars]
+system-carousel-background_fill = "#F05148FF"
+system-description_text = """
+O Virtual Boy é um console de videogame portátil de mesa de 32 bits desenvolvido e fabricado pela Nintendo. Lançado em 1995, foi comercializado como o primeiro console capaz de exibir gráficos "3D" estereoscópicos. O jogador usa o console como um head-mounted display, colocando a cabeça contra a ocular para ver uma tela monocromática vermelha.
+
+Os jogos usam um efeito de paralaxe para criar a ilusão de profundidade. As vendas não atingiram as metas, e a Nintendo encerrou a distribuição e o desenvolvimento de jogos em 1996, tendo lançado apenas 22 jogos para o sistema."""
+system-label_text = "1995"
+system-label_opacity = 1.0
+
+[system.vpinball.vars]
+system-carousel-background_fill = "#7DC7EAFF"
+system-description_text = "O Visual Pinball é um mecanismo de videogame gratuito e de código-fonte disponível para mesas de pinball e jogos semelhantes, como máquinas de pachinko. Ele inclui um editor de mesa, bem como o próprio simulador, e é executado no Microsoft Windows. Pode ser usado com o Visual PinMAME, um emulador de imagens ROM de máquinas de pinball reais."
+system-label_text = "2000"
+system-label_opacity = 1.0
+
+[system.vsmile.vars]
+system-carousel-background_fill = "#544D77FF"
+system-description_text = """
+O V.Smile (estilizado como V.SMILE TV LEARNING SYSTEM) é um console de videogame doméstico educacional de sexta geração fabricado e lançado pela VTech. Os títulos estão disponíveis em cartuchos de ROM chamados "Smartridges", para aproveitar a natureza educacional do sistema. Os gráficos são baseados principalmente em sprite. O console geralmente é vendido junto com um jogo específico, sendo que a maioria deles tem um jogo chamado Alphabet Park Adventure.
+
+Diversas variantes do console V.Smile são vendidas, incluindo versões portáteis ou modelos com funcionalidades adicionais, como controladores integrados a tablets sensíveis ao toque ou microfones. O V-Motion é uma variante importante com sua própria linha de software que inclui controladores sensíveis ao movimento e tem Smartriges projetados para aproveitar o "aprendizado ativo" relacionado ao movimento. O V-Motion e os Smartridges, no entanto, são totalmente compatíveis com outras variantes do V.Smile e com os V.Smile Smartridges, e um V-Motion Smartridge também pode ser reproduzido no console ou no dispositivo portátil V.Smile, embora com funcionalidade limitada. Entretanto, em 2010, os modelos novos e antigos do V.Smile foram descontinuados. A VTech ainda produziu jogos para o V.Smile até 2012.
+
+Alguns dos principais diferenciais entre os sistemas e a capacidade de utilizar plenamente todas as funções do jogo incluem as opções de microfone, tablet sensível ao toque, porta de joystick adicional (para jogos com dois jogadores), controle aprimorado com caneta ou game pad sensível ao movimento (com V-Motion)."""
+system-label_text = "2004"
+system-label_opacity = 1.0
+
+[system.wasm4.vars]
+system-carousel-background_fill = "#3A4E25FF"
+system-description_text = "O WASM-4 é um console de jogos de fantasia de baixo nível para a criação de pequenos jogos com o WebAssembly. Os cartuchos de jogos (ROMs) são arquivos .wasm pequenos e autônomos que podem ser criados com qualquer linguagem de programação que compile para o WebAssembly."
+system-label_text = "2022"
+system-label_opacity = 1.0
+
+[system.wii.vars]
+system-carousel-background_fill = "#78C6EBFF"
+system-description_text = """
+O Wii (conhecido não oficialmente como Nintendo Wii) é um console de videogame doméstico lançado pela Nintendo em 19 de novembro de 2006. Como um console de sétima geração, o Wii competiu com o Xbox 360 da Microsoft e o PlayStation 3 da Sony. A Nintendo declarou que seu console tem como alvo um público mais amplo do que o dos outros dois.
+
+No primeiro trimestre de 2016, o Wii liderava sua geração em relação ao PlayStation 3 e ao Xbox 360 em vendas mundiais, com mais de 101 milhões de unidades vendidas; em dezembro de 2009, o console bateu o recorde de vendas para um único mês nos Estados Unidos."""
+system-label_text = "2006"
+system-label_opacity = 1.0
+
+[system.wiiu.vars]
+system-carousel-background_fill = "#53A7D4FF"
+system-description_text = """
+O Wii U (WEE YOO) é um console de videogame doméstico desenvolvido pela Nintendo como sucessor do Wii. Lançado no final de 2012, é o primeiro console de videogame de oitava geração e competiu com o Xbox One da Microsoft e o PlayStation 4 da Sony.
+
+O Wii U é o primeiro console da Nintendo a suportar gráficos HD. O controle principal do sistema é o Wii U GamePad, que possui uma tela sensível ao toque integrada, botões direcionais, controles analógicos e botões de ação. A tela pode ser usada como um complemento da tela principal ou em jogos compatíveis para jogar diretamente no GamePad. O Wii U Pro Controller pode ser usado em seu lugar como uma alternativa mais tradicional. O Wii U é compatível com todos os softwares e acessórios do Wii. Os jogos podem ser compatíveis com qualquer combinação de GamePad, Wii Remote, Nunchuk, Balance Board ou o Classic Controller da Nintendo ou o Wii U Pro Controller. A funcionalidade on-line gira em torno da plataforma Nintendo Network e do Miiverse, um serviço integrado de rede social que permite aos usuários compartilhar conteúdo em comunidades específicas de jogos."""
+system-label_text = "2012"
+system-label_opacity = 1.0
+
+[system.windows.vars]
+system-carousel-background_fill = "#2DA7E0FF"
+system-description_text = """
+O Windows é um grupo de várias famílias de sistemas operacionais gráficos proprietários desenvolvidos e comercializados pela Microsoft. Cada família atende a um determinado setor da indústria de computação. Por exemplo, o Windows NT para consumidores, o Windows Server para servidores e o Windows IoT para sistemas incorporados. As famílias extintas do Windows incluem o Windows 9x, o Windows Mobile e o Windows Phone.
+
+A primeira versão do Windows foi lançada em 20 de novembro de 1985, como um shell de sistema operacional gráfico para o MS-DOS, em resposta ao crescente interesse em interfaces gráficas de usuário (GUIs)."""
+system-label_text = "1985"
+system-label_opacity = 1.0
+
+[system.windows3x.vars]
+system-carousel-background_fill = "#2DA6E2FF"
+system-description_text = """
+O Windows é um grupo de várias famílias de sistemas operacionais gráficos proprietários desenvolvidos e comercializados pela Microsoft. Cada família atende a um determinado setor da indústria de computação. Por exemplo, o Windows NT para consumidores, o Windows Server para servidores e o Windows IoT para sistemas incorporados. As famílias extintas do Windows incluem o Windows 9x, o Windows Mobile e o Windows Phone.
+
+A primeira versão do Windows foi lançada em 20 de novembro de 1985, como um shell de sistema operacional gráfico para o MS-DOS, em resposta ao crescente interesse em interfaces gráficas de usuário (GUIs)."""
+system-label_text = "1992"
+system-label_opacity = 1.0
+
+[system.windows9x.vars]
+system-carousel-background_fill = "#6D99BFFF"
+system-description_text = """
+O Windows é um grupo de várias famílias de sistemas operacionais gráficos proprietários desenvolvidos e comercializados pela Microsoft. Cada família atende a um determinado setor da indústria de computação. Por exemplo, o Windows NT para consumidores, o Windows Server para servidores e o Windows IoT para sistemas incorporados. As famílias extintas do Windows incluem o Windows 9x, o Windows Mobile e o Windows Phone.
+
+A primeira versão do Windows foi lançada em 20 de novembro de 1985, como um shell de sistema operacional gráfico para o MS-DOS, em resposta ao crescente interesse em interfaces gráficas de usuário (GUIs)."""
+system-label_text = "1998"
+system-label_opacity = 1.0
+
+[system.wonderswan.vars]
+system-carousel-background_fill = "#72C4BFFF"
+system-description_text = """
+O WonderSwan é um console de jogos portátil lançado no Japão pela Bandai. Ele foi desenvolvido pela empresa de Gunpei Yokoi, a Koto Laboratory, e pela Bandai, e foi a última peça de hardware desenvolvida por Yokoi antes de sua morte em 1997.
+
+Lançado em 1999 na quinta geração de consoles de videogame, o WonderSwan e seus dois modelos posteriores, o WonderSwan Color e o SwanCrystal, foram oficialmente suportados até serem descontinuados pela Bandai em 2003. Durante sua vida útil, nenhuma variação do WonderSwan foi lançada fora do Japão."""
+system-label_text = "1999"
+system-label_opacity = 1.0
+
+[system.wonderswancolor.vars]
+system-carousel-background_fill = "#38A8EAFF"
+system-description_text = """
+O WonderSwan é um console de jogos portátil lançado no Japão pela Bandai. Ele foi desenvolvido pela empresa de Gunpei Yokoi, a Koto Laboratory, e pela Bandai, e foi a última peça de hardware desenvolvida por Yokoi antes de sua morte em 1997.
+
+Lançado em 1999 na quinta geração de consoles de videogame, o WonderSwan e seus dois modelos posteriores, o WonderSwan Color e o SwanCrystal, foram oficialmente suportados até serem descontinuados pela Bandai em 2003. Durante sua vida útil, nenhuma variação do WonderSwan foi lançada fora do Japão."""
+system-label_text = "2000"
+system-label_opacity = 1.0
+
+[system.x1.vars]
+system-carousel-background_fill = "#C2433AFF"
+system-description_text = """
+O X1 (エックスワン, Ekkusuwan), às vezes chamado de Sharp X1, é uma série de computadores domésticos lançados pela Sharp Corporation de 1982 a 1988. Ele era baseado em uma CPU Z80.
+
+Apesar de a Divisão de Computadores da Sharp Corporation ter lançado a série MZ, de repente a Divisão de Televisão lançou uma nova série de computadores chamada X1. Na época em que o X1 original foi lançado, todos os outros computadores domésticos geralmente tinham uma linguagem BASIC na ROM. Entretanto, o X1 não tinha uma ROM BASIC e precisava carregar o interpretador Hu-BASIC a partir de uma fita cassete. No entanto, o lado positivo é que esse conceito significava que havia uma área livre de RAM tão grande quanto possível quando não se usava o BASIC. Essa política foi originalmente copiada da série Sharp MZ, que era chamada de computadores limpos no Japão. O formato do gabinete do X1 também era muito mais elegante do que os outros da época e era possível selecionar uma variedade de cores de gabinete (inclusive vermelho).
+
+O monitor RGB do X1 tinha um sintonizador de televisão e uma tela de computador podia ser sobreposta à TV. Todas as funções da TV podiam ser controladas por um programa de computador. A fonte de caracteres era totalmente programável (também conhecida como PCG) com cores de 4 bits e era usada com eficiência em muitos jogos. A totalidade da memória VRAM foi mapeada na área de E/S, portanto, era controlada sem troca de banco. Como o X1 tinha esses recursos, ele era muito poderoso para software de jogos.
+
+Enquanto o X1 estava tendo dificuldades para vender, o PC8801 (da NEC) estava se tornando popular rapidamente no mercado japonês. Em 1984, a Sharp lançou a série X1 turbo com gráficos de alta resolução (640x400, enquanto o X1 tinha 640x200). Ela tinha muitas melhorias, mas a velocidade do clock ainda era de apenas 4 MHz. Em 1986, a Sharp lançou a série X1 turbo Z com um monitor RGB analógico de 4096 cores. Um gêmeo do X1, que tinha um motor de PC no gabinete, foi finalmente lançado como a última máquina da série X1 em 1987. Em seguida, essa série foi sucedida pela série X68000.
+
+A Sharp continua a vender combinações de PC/TV de mesa no Japão por meio de sua linha Aquos para Internet, onde um esquema de cores vermelho no estilo do X1 está disponível."""
+system-label_text = "1982"
+system-label_opacity = 1.0
+
+[system.x68000.vars]
+system-carousel-background_fill = "#6B6C71FF"
+system-description_text = """
+O X68000 (japonês: エックス ろくまんはっせん, Hepburn: Ekkusu Rokuman Hassen) é um computador doméstico criado pela Sharp Corporation, lançado pela primeira vez em 1987 e vendido apenas no Japão.
+
+O primeiro modelo apresenta uma CPU Motorola 68000 de 10 MHz (daí o nome), 1 MB de RAM e nenhum disco rígido; o último modelo foi lançado em 1993 com uma CPU Motorola 68030 de 25 MHz, 4 MB de RAM e um disco rígido SCSI opcional de 80 MB. A RAM nesses sistemas pode ser expandida até 12 MB, embora a maioria dos jogos e aplicativos não exija mais de 2 MB."""
+system-label_text = "1987"
+system-label_opacity = 1.0
+
+[system.xbox.vars]
+system-carousel-background_fill = "#66A853FF"
+system-description_text = """
+Xbox é uma marca de videogame criada e de propriedade da Microsoft. Ela representa uma série de consoles de videogame desenvolvidos pela Microsoft, com três consoles lançados na sexta, sétima e oitava gerações, respectivamente. A marca também representa aplicativos (jogos), serviços de streaming, um serviço on-line chamado Xbox Live e o braço de desenvolvimento chamado Xbox Game Studios.
+
+A marca foi introduzida pela primeira vez nos Estados Unidos em novembro de 2001, com o lançamento do console Xbox original."""
+system-label_text = "2001"
+system-label_opacity = 1.0
+
+[system.xbox360.vars]
+system-carousel-background_fill = "#91A919FF"
+system-description_text = """
+O Xbox 360 é um console de videogame doméstico desenvolvido pela Microsoft. Como sucessor do Xbox original, é o segundo console da série Xbox. Ele competiu com o PlayStation 3 da Sony e o Wii da Nintendo como parte da sétima geração de consoles de videogame. Foi apresentado oficialmente na MTV em 12 de maio de 2005, com informações detalhadas sobre o lançamento e os jogos anunciadas no final do mesmo mês na Electronic Entertainment Expo 2005.
+
+O Xbox 360 apresenta um serviço on-line, o Xbox Live, que foi expandido a partir de sua iteração anterior no Xbox original e recebeu atualizações regulares durante a vida útil do console. Disponível em variedades gratuitas e baseadas em assinatura, o Xbox Live permite aos usuários: jogar jogos on-line; fazer download de jogos (por meio do Xbox Live Arcade) e demos de jogos; comprar e transmitir músicas, programas de televisão e filmes por meio dos portais Xbox Music e Xbox Video; e acessar serviços de conteúdo de terceiros por meio de aplicativos de transmissão de mídia. Além dos recursos multimídia on-line, ele permite que os usuários transmitam mídia de PCs locais. Vários periféricos foram lançados, incluindo controladores sem fio, armazenamento expandido no disco rígido e a câmera de detecção de movimento Kinect. O lançamento desses serviços e periféricos adicionais ajudou a marca Xbox a deixar de ser apenas para jogos e passar a abranger todos os tipos de multimídia, transformando-a em um centro de entretenimento de computação na sala de estar."""
+system-label_text = "2005"
+system-label_opacity = 1.0
+
+[system.xboxone.vars]
+system-carousel-background_fill = "#0099D7FF"
+system-description_text = """
+O Xbox One é um console de videogame doméstico de oitava geração desenvolvido pela Microsoft. Ele foi lançado em 2013 como o sucessor do Xbox 360 e, embora o marketing inicial tenha se concentrado em seus recursos multimídia e não em seus recursos de jogos, isso mudou ao longo da vida útil do console.
+
+        É notável que haja poucos exclusivos nesse console, pois a Microsoft começou a se concentrar cada vez mais em oferecer a maioria dos jogos também no sistema operacional Windows."""
+system-label_text = "2013"
+system-label_opacity = 1.0
+
+[system.zmachine.vars]
+system-carousel-background_fill = "#000000FF"
+system-description_text = "A Z-machine é uma máquina virtual desenvolvida por Joel Berez e Marc Blank em 1979 e usada pela Infocom para seus jogos de aventura de texto. A Infocom compilava o código do jogo em arquivos que continham instruções da Z-machine (chamados de arquivos de história ou arquivos de código Z) e, portanto, podia portar suas aventuras de texto para uma nova plataforma simplesmente escrevendo uma implementação da Z-machine para essa plataforma. Com o grande número de sistemas incompatíveis de computadores domésticos em uso na época, essa era uma vantagem importante em relação ao uso de código nativo ou ao desenvolvimento de um compilador para cada sistema."
+system-label_text = "1979"
+system-label_opacity = 1.0

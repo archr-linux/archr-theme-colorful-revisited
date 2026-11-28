@@ -1,0 +1,513 @@
+# O que cada sistema mostra do seu jeito (os arquivos por sistema do tema original).
+
+[system.genesis.vars]
+system-carousel-background_fill = "#C23B2CFF"
+system-description_text = "O Sega Genesis, conhecido como Mega Drive na maioria das regiões fora da América do Norte, é um console de videogame doméstico de 16 bits que foi desenvolvido e vendido pela Sega Enterprises, Ltd. O Genesis foi o terceiro console da Sega e o sucessor do Master System. A Sega lançou o console pela primeira vez como Mega Drive no Japão em 1988, seguido de uma estreia na América do Norte com o nome Genesis em 1989. Em 1990, o console foi distribuído como Mega Drive pela Virgin Mastertronic na Europa, pela Ozisoft na Australásia e pela Tec Toy no Brasil. Na Coreia do Sul, os sistemas foram distribuídos pela Samsung e eram conhecidos como Super Gam*Boy e, posteriormente, como Super Aladdin Boy. O microprocessador principal do Genesis é uma CPU Motorola 68000 de 16/32 bits com clock de 7,6 MHz. O console também inclui um subprocessador Zilog Z80, que foi usado principalmente para controlar o hardware de som e também oferece compatibilidade com versões anteriores do Master System."
+system-label_text = "1989"
+system-label_opacity = 1.0
+
+[system.genh.vars]
+system-carousel-background_fill = "#B52D2EFF"
+system-description_text = "O Sega Genesis, conhecido como Mega Drive na maioria das regiões fora da América do Norte, é um console de videogame doméstico de 16 bits que foi desenvolvido e vendido pela Sega Enterprises, Ltd. O Genesis foi o terceiro console da Sega e o sucessor do Master System. A Sega lançou o console pela primeira vez como Mega Drive no Japão em 1988, seguido de uma estreia na América do Norte com o nome Genesis em 1989. Em 1990, o console foi distribuído como Mega Drive pela Virgin Mastertronic na Europa, pela Ozisoft na Australásia e pela Tec Toy no Brasil. Na Coreia do Sul, os sistemas foram distribuídos pela Samsung e eram conhecidos como Super Gam*Boy e, posteriormente, como Super Aladdin Boy. O microprocessador principal do Genesis é uma CPU Motorola 68000 de 16/32 bits com clock de 7,6 MHz. O console também inclui um subprocessador Zilog Z80, que foi usado principalmente para controlar o hardware de som e também oferece compatibilidade com versões anteriores do Master System."
+system-label_text = "1989"
+system-label_opacity = 1.0
+
+[system.gmaster.vars]
+system-carousel-background_fill = "#83A9B0FF"
+system-description_text = """
+O Game Master é um console de jogos portátil fabricado pela Hartung e projetado para competir com o Nintendo Game Boy. Na Alemanha, foi comercializado pela própria Hartung, enquanto no Reino Unido foi lançado como Systema 2000 pelo já bem estabelecido fabricante de jogos baratos de LCD Systema. Também foi vendido com nomes alternativos na França, incluindo o Videojet Game Master e alguns lançados pela Hartung como Hartung Super Game e Hartung Game Tronic. O Game Master tem uma tela LCD monocromática de 64x64.
+
+O design era muito parecido com o do Game Gear, com um D-Pad e dois botões de ação, embora outra variação, o Game Plus, tenha um design mais parecido com o do Game Boy, apoiado por uma empresa chamada Caterpillar e vendido pela Delplay na França. Os cartuchos se assemelham aos usados pela Watara Supervision, com a borda do cartão do cartucho projetada para fora do plástico do cartucho. O Game Master utiliza uma porta de cartucho de 40 pinos como o Supervision, mas não é compatível com os jogos do Supervision."""
+system-label_text = "1990"
+system-label_opacity = 1.0
+
+[system.gx4000.vars]
+system-carousel-background_fill = "#E85638FF"
+system-description_text = "O Amstrad GX4000, comumente conhecido como GX4000, é um console de videogame de terceira geração (1983-2003) desenvolvido e distribuído pela Amstrad. Foi lançado em setembro de 1990 na Europa a um preço de varejo de £99,99. O console não foi lançado fora da Europa. O GX4000 foi a tentativa de curta duração da Amstrad de entrar no mercado de consoles de jogos, sendo principalmente um fabricante de computadores domésticos. O console foi descontinuado no final de 1991."
+system-label_text = "1990"
+system-label_opacity = 1.0
+
+[system.intellivision.vars]
+system-carousel-background_fill = "#EF830FFF"
+system-description_text = "O Mattel Intellivision é um console de videogame doméstico de segunda geração (1976-1992) desenvolvido e distribuído pela Mattel Electronics. Foi lançado no verão de 1979 na América do Norte a um preço de varejo de US$ 299. O console foi lançado posteriormente na Europa (1981), na América do Sul (1982) e no Japão (1982). O Intellivision foi o primeiro console doméstico a usar um campo de jogo baseado em blocos e foi o primeiro console de jogos a fornecer vozes humanas em tempo real no meio do jogo, cortesia do módulo IntelliVoice. O console foi descontinuado no início de 1990."
+system-label_text = "1979"
+system-label_opacity = 1.0
+
+[system.j2me.vars]
+system-carousel-background_fill = "#F8981DFF"
+system-description_text = "Java Platform, Micro Edition ou Java ME é uma plataforma de computação para desenvolvimento e implantação de código portátil para dispositivos móveis e incorporados (microcontroladores, sensores, gateways, telefones celulares, assistentes pessoais digitais, decodificadores de TV, impressoras). O Java ME era conhecido anteriormente como Java 2 Platform, Micro Edition ou J2ME. Desde 22 de dezembro de 2006, o código-fonte do Java ME está licenciado sob a GNU General Public License e é lançado sob o nome de projeto phoneME."
+system-label_text = "1998"
+system-label_opacity = 1.0
+
+[system.kodi.vars]
+system-carousel-background_fill = "#00141FFF"
+system-description_text = "O Kodi é um aplicativo de software reprodutor de mídia gratuito e de código aberto desenvolvido pela XBMC Foundation, um consórcio de tecnologia sem fins lucrativos. O Kodi está disponível para vários sistemas operacionais e plataformas de hardware, com uma interface de usuário de 10 pés de software para uso com televisores e controles remotos."
+system-label_text = "2002"
+system-label_opacity = 1.0
+
+[system.laserdisc.vars]
+system-carousel-background_fill = "#279EEFFF"
+system-description_text = "Os jogos de arcade LaserDisc usam vídeo pré-gravado, seja em combinação com sprites sobrepostos ou simplesmente como seções de vídeo controláveis pelo jogador. O primeiro grande jogo em LaserDisc foi Astron Belt, da Sega, lançado em 1983. Ele foi seguido de perto por Dragon's Lair no mesmo ano, que é, sem dúvida, o jogo de LaserDisc mais famoso. Vários lançamentos se seguiram e, até hoje, há uma comunidade que cria jogos caseiros semelhantes, embora, tecnicamente, eles não funcionem mais em LaserDiscs."
+system-label_text = "Various"
+system-label_opacity = 1.0
+
+[system.lcdgames.vars]
+system-carousel-background_fill = "#CE413EFF"
+system-description_text = """
+Os jogos eletrônicos portáteis são dispositivos muito pequenos e portáteis para jogar jogos eletrônicos interativos, geralmente versões miniaturizadas de videogames. Os controles, a tela e os alto-falantes fazem parte de uma única unidade.
+
+Em vez de uma tela de uso geral composta por uma grade de pequenos pixels, eles geralmente têm telas personalizadas projetadas para jogar um jogo. Essa simplicidade significa que eles podem ser tão pequenos quanto um smartwatch, e às vezes são. A saída visual desses jogos pode variar de algumas pequenas lâmpadas ou luzes de LED a telas alfanuméricas semelhantes a calculadoras; mais tarde, essas telas foram substituídas principalmente por telas de cristal líquido e fluorescentes a vácuo com imagens detalhadas e, no caso dos jogos VFD, coloridas.
+
+A popularidade dos dispositivos portáteis atingiu seu auge entre o final da década de 1970 e o início da década de 1990, antes de entrar em declínio. Eles são os precursores do console de jogos portátil."""
+system-label_text = "Various"
+system-label_opacity = 1.0
+
+[system.lowresnx.vars]
+system-carousel-background_fill = "#00AAAAFF"
+system-description_text = "O LowRes NX foi inspirado em sistemas reais de 8 e 16 bits e simula chips para gráficos, som e E/S, que realmente funcionam como o hardware clássico. Ele suporta sprites de hardware, bem como rolagem de paralaxe de hardware, e ainda oferece interrupções verticais em branco e de rasterização para criar efeitos retrô autênticos.  Imagine o LowRes NX como um console de jogos portátil com um d-pad, dois botões de ação e um pequeno teclado de borracha abaixo de uma tela sensível ao toque deslizante."
+system-label_text = "2017"
+system-label_opacity = 1.0
+
+[system.lutris.vars]
+system-carousel-background_fill = "#AA9D96FF"
+system-description_text = """
+O Lutris é um gerenciador de jogos gratuito e de código aberto para sistemas operacionais baseados em Linux, desenvolvido e mantido por Mathieu Comandon e pela comunidade, lançado sob a GNU General Public License.
+
+O Lutris começou como um software chamado Oblivion Launcher, criado em 2009 por Mathieu Comandon. Ele queria uma maneira mais fácil de gerenciar seus jogos executados no Linux, especialmente os que eram executados usando o Wine. Lutris iniciou o desenvolvimento no Launchpad, com o repositório sendo criado em 5 de maio de 2009. A primeira versão pública, 0.1, foi lançada em 29 de novembro de 2009.[8] Em 2010, o desenvolvimento foi transferido para o GitHub."""
+system-label_text = "2010"
+system-label_opacity = 1.0
+
+[system.lutro.vars]
+system-carousel-background_fill = "#926183FF"
+system-description_text = "O Lutro é uma estrutura de jogos 2D que visa à simplicidade e à portabilidade extrema. Com o Lutro, é possível desenvolver qualquer tipo de jogo retrô 2D, como jogos de NES ou Genesis, e executá-los em uma ampla variedade de plataformas por meio do RetroArch. O Lutro facilita a criação de jogos usando Lua e seguindo a API LÖVE. A portabilidade é obtida por meio da API libretro: O Lutro é carregado apenas como um plug-in em um front-end como o RetroArch, que cuida da exibição, do áudio e das entradas."
+system-label_text = "2015"
+system-label_opacity = 1.0
+
+[system.macintosh.vars]
+system-carousel-background_fill = "#12A3DFFF"
+system-description_text = """
+O Macintosh (principalmente Mac desde 1998) é uma família de computadores pessoais projetados, fabricados e vendidos pela Apple Inc. (originalmente como Apple Computer, Inc.) desde janeiro de 1984.
+
+O Macintosh original é o primeiro computador pessoal de mesa tudo-em-um bem-sucedido do mercado de massa a apresentar uma interface gráfica de usuário, tela integrada e mouse. A Apple vendeu o Macintosh juntamente com suas populares famílias de computadores Apple II, Apple IIGS, Apple III e Apple Lisa até que os outros modelos foram descontinuados na década de 1990."""
+system-label_text = "1984"
+system-label_opacity = 1.0
+
+[system.mame.vars]
+system-carousel-background_fill = "#5A64BBFF"
+system-description_text = """
+O MAME (antigo acrônimo de Multiple Arcade Machine Emulator) é um emulador gratuito e de código aberto projetado para recriar o hardware dos sistemas de jogos de fliperama em software nos computadores pessoais modernos e em outras plataformas. Sua intenção é preservar a história dos jogos, evitando que os jogos antigos sejam perdidos ou esquecidos. Ele faz isso emulando o funcionamento interno das máquinas de fliperama emuladas; a capacidade de realmente jogar os jogos é considerada "um bom efeito colateral". A Joystiq listou o MAME como um aplicativo que todo jogador de Windows e Mac deve ter.
+
+A primeira versão pública do MAME foi lançada por Nicola Salmoria em 5 de fevereiro de 1997. Atualmente, ele suporta mais de 7.000 jogos exclusivos e 10.000 conjuntos de imagens ROM reais, embora nem todos os jogos sejam jogáveis. O MESS, um emulador para muitos consoles de videogame e sistemas de computador, baseado no núcleo do MAME, foi integrado ao MAME em 2015."""
+system-label_text = "1997"
+system-label_opacity = 1.0
+
+[system.mame-advmame.vars]
+system-carousel-background_fill = "#5A64BBFF"
+system-description_text = "O AdvanceMAME é uma porta dos emuladores MAME 0.106 e MESS 0.106 para monitores e TVs de fliperama, mas também para LCDs e monitores de PC."
+system-label_text = "1998"
+system-label_opacity = 1.0
+
+[system.mark3.vars]
+system-carousel-background_fill = "#198AC8FF"
+system-description_text = "O Sega Mark III é um console de videogame doméstico de 8 bits de terceira geração fabricado pela Sega, como a terceira iteração da série de consoles SG-1000. Ele foi lançado no Japão em 1985 e apresentava recursos gráficos aprimorados em relação aos seus antecessores. Fora do Japão, era conhecido como Sega Master System."
+system-label_text = "1985"
+system-label_opacity = 1.0
+
+[system.mastersystem.vars]
+system-carousel-background_fill = "#CA4C39FF"
+system-description_text = """
+O Sega Master System é um console de videogame doméstico de 8 bits de terceira geração fabricado pela Sega. Originalmente, era uma versão de exportação remodelada do Sega Mark III, a terceira iteração da série de consoles SG-1000, que foi lançada no Japão em 1985 e apresentava recursos gráficos aprimorados em relação aos seus antecessores. O Master System foi lançado na América do Norte em 1986, seguido pela Europa em 1987 e pelo Brasil em 1989. Uma versão japonesa do Master System também foi lançada em 1987, com alguns aprimoramentos em relação aos modelos de exportação (e, por aproximação, ao Mark III original): um chip de áudio FM integrado, um interruptor de disparo rápido e uma porta dedicada para os óculos 3D. O Master System II, um modelo mais barato, foi lançado em 1990 na América do Norte e na Europa.
+
+Os modelos originais do Master System usam cartuchos e um formato do tamanho de um cartão de crédito conhecido como Sega Cards. Os acessórios para os consoles incluem uma pistola de luz e óculos 3D que funcionam com uma variedade de jogos especialmente projetados. O redesenho posterior do Master System II removeu o slot de cartão, transformando-o em um sistema estritamente de cartucho e incompatível com os óculos 3D."""
+system-label_text = "1986"
+system-label_opacity = 1.0
+
+[system.megacd.vars]
+system-carousel-background_fill = "#0374D1FF"
+system-description_text = """
+O Sega CD, lançado como Mega-CD na maioria das regiões fora da América do Norte e do Brasil, é um acessório de CD-ROM para o Mega Drive/Genesis projetado e produzido pela Sega como parte da quarta geração de consoles de videogame. Foi lançado em 12 de dezembro de 1991 no Japão, em 15 de outubro de 1992 na América do Norte e em 2 de abril de 1993 na Europa. O Sega CD reproduz jogos baseados em CD e acrescenta funcionalidades de hardware, como uma unidade de processamento central mais rápida e melhorias gráficas, como escalonamento e rotação de sprite. Ele também pode reproduzir CDs de áudio e discos CD+G.
+
+O principal benefício da tecnologia de CD foi o maior armazenamento, que permitiu que os jogos fossem quase 320 vezes maiores do que os cartuchos do Genesis. Esse benefício se manifestou em jogos de vídeo de movimento completo (FMV), como o polêmico Night Trap, que se tornou o foco das audiências do congresso de 1993 sobre questões de violência e classificação de videogames. A Sega do Japão fez uma parceria com a JVC para projetar o Sega CD e se recusou a consultar a Sega da América até que o projeto estivesse concluído. A Sega of America montou peças de várias unidades "fictícias" para obter um protótipo funcional. Ele foi redesenhado várias vezes pela Sega e por desenvolvedores terceirizados licenciados."""
+system-label_opacity = 1.0
+
+[system.megacdjp.vars]
+system-carousel-background_fill = "#0374D1FF"
+system-description_text = """
+O Sega CD, lançado como Mega-CD na maioria das regiões fora da América do Norte e do Brasil, é um acessório de CD-ROM para o Mega Drive/Genesis projetado e produzido pela Sega como parte da quarta geração de consoles de videogame. Foi lançado em 12 de dezembro de 1991 no Japão, em 15 de outubro de 1992 na América do Norte e em 2 de abril de 1993 na Europa. O Sega CD reproduz jogos baseados em CD e acrescenta funcionalidades de hardware, como uma unidade de processamento central mais rápida e melhorias gráficas, como escalonamento e rotação de sprite. Ele também pode reproduzir CDs de áudio e discos CD+G.
+
+O principal benefício da tecnologia de CD foi o maior armazenamento, que permitiu que os jogos fossem quase 320 vezes maiores do que os cartuchos do Genesis. Esse benefício se manifestou em jogos de vídeo de movimento completo (FMV), como o polêmico Night Trap, que se tornou o foco das audiências do congresso de 1993 sobre questões de violência e classificação de videogames. A Sega do Japão fez uma parceria com a JVC para projetar o Sega CD e se recusou a consultar a Sega da América até que o projeto estivesse concluído. A Sega of America montou peças de várias unidades "fictícias" para obter um protótipo funcional. Ele foi redesenhado várias vezes pela Sega e por desenvolvedores terceirizados licenciados."""
+system-label_text = "1991"
+system-label_opacity = 1.0
+
+[system.megadrive.vars]
+system-carousel-background_fill = "#0374D1FF"
+system-description_text = "O Mega Drive é um console de videogame doméstico de quarta geração de 16 bits desenvolvido e vendido pela Sega. É o terceiro console da Sega e o sucessor do Master System. O Mega Drive foi adaptado da placa de arcade System 16 da Sega."
+system-label_text = "1990"
+system-label_opacity = 1.0
+
+[system.megadrivejp.vars]
+system-carousel-background_fill = "#0374D1FF"
+system-description_text = "O Mega Drive é um console de videogame doméstico de quarta geração de 16 bits desenvolvido e vendido pela Sega. É o terceiro console da Sega e o sucessor do Master System. O Mega Drive foi adaptado da placa de arcade System 16 da Sega."
+system-label_text = "1988"
+system-label_opacity = 1.0
+
+[system.megaduck.vars]
+system-carousel-background_fill = "#099EB0FF"
+system-description_text = "O Welback Holdings Mega Duck, geralmente chamado apenas de Mega Duck, é um console de videogame portátil de quarta geração (1987-2004) desenvolvido e distribuído pela Welback Holdings, mas comercializado sob diferentes nomes, como Creatronic, Videojet, Cougar USA e Hartung. Ele foi lançado em agosto de 1993 na Holanda a um preço de varejo de fl. 129 como Creatronic Mega Duck. O console também foi lançado na Alemanha (1993), distribuído pela Hartung, na França (1993), distribuído pela Videojet, e no Brasil (1993), mas como Cougar USA Cougar Boy. O Mega Duck era um clone óbvio do Game Boy em termos de aparência e, infelizmente, não tinha nenhum jogo inovador que o diferenciasse para se tornar um concorrente. O console foi descontinuado discretamente no início de 1995."
+system-label_opacity = 1.0
+
+[system.mess.vars]
+system-carousel-background_fill = "#5B60B7FF"
+system-description_text = "O Multi Emulator Super System (MESS) é um emulador para vários consoles e sistemas de computador, baseado no núcleo do MAME. Ele costumava ser um programa autônomo (que foi descontinuado), mas agora está integrado ao MAME (que está sendo desenvolvido ativamente). O MESS emula sistemas de jogos portáteis e de console, plataformas de computador e calculadoras. O projeto busca a precisão e a portabilidade e, portanto, nem sempre é o emulador mais rápido para um sistema específico. Sua precisão também o torna útil para o desenvolvimento de jogos caseiros."
+system-label_text = "1998"
+system-label_opacity = 1.0
+
+[system.model2.vars]
+system-carousel-background_fill = "#3B96EFFF"
+system-description_text = "O Sega Model 2 é uma placa de sistema de arcade originalmente lançada pela Sega em 1993 como sucessora da placa Sega Model 1. Ela é uma extensão do hardware do Modelo 1, introduzindo principalmente o conceito de polígonos mapeados por textura, permitindo gráficos 3D mais realistas (para a época). A placa Model 2 foi um marco importante para a indústria de fliperama e ajudou a lançar várias franquias importantes de fliperama dos anos 90, incluindo Daytona USA, Virtua Cop, Sega Rally Championship, Dead or Alive, Virtua Striker, Cyber Troopers Virtual-On e The House of the Dead. O Model 2 foi projetado com a ajuda da GE Aerospace (adquirida pela Martin Marietta em 1993, hoje parte da Lockheed Martin), que projetou a tecnologia de mapeamento de textura incorporada ao Model 2. O desenvolvimento do Model 2 foi liderado pelo famoso designer de jogos Yu Suzuki. A placa de fliperama Model 2 foi lançada junto com Daytona USA, um jogo que foi finalizado, protegido por direitos autorais e lançado na feira de fliperama JAMMA em 1993. Existem quatro versões do sistema: o Modelo 2 original e as variantes Modelo 2A-CRX, Modelo 2B-CRX e Modelo 2C-CRX. O Modelo 2 e o 2A-CRX usavam um DSP personalizado com código interno para o geometrizador, enquanto o 2B-CRX e o 2C-CRX usavam DSPs bem documentados e carregavam o código do geometrizador na inicialização para o DSP."
+system-label_opacity = 1.0
+
+[system.model3.vars]
+system-carousel-background_fill = "#3B96EFFF"
+system-description_text = "O Sega Model 3 é uma plataforma de fliperama produzida pela Sega em parceria com a Lockheed Martin. Ela é a sucessora da plataforma Sega Model 2 e foi lançada em 1996. O hardware da Model 3 é muito diferente das placas Model 1 e Model 2 que a precederam. Ela foi projetada com um único objetivo em mente: produzir o maior número possível de polígonos texturizados pelo menor custo possível. Após o lançamento, a placa Model 3 era mais potente do que qualquer outra plataforma de arcade no mercado, bem como do que qualquer console doméstico ou computador."
+system-label_text = "1996"
+system-label_opacity = 1.0
+
+[system.moonlight.vars]
+system-carousel-background_fill = "#738092FF"
+system-description_text = "O Moonlight (anteriormente Limelight) é uma implementação de código aberto do protocolo GameStream da NVIDIA. Implementamos o protocolo usado pelo NVIDIA Shield e escrevemos um conjunto de clientes de terceiros.  O Moonlight permite que você jogue seus jogos de PC em praticamente qualquer dispositivo, esteja você em outra sala ou a quilômetros de distância do seu equipamento de jogos."
+system-label_text = "2014"
+system-label_opacity = 1.0
+
+[system.moto.vars]
+system-carousel-background_fill = "#2A539CFF"
+system-description_text = "A linha de computadores Thomson MOTO era uma série de computadores de 8 bits vendidos na década de 1980 pela empresa francesa de eletrônicos Thomson, que foi nacionalizada em 1982. Os computadores MOTO tornaram-se parte integrante do plano informatique pour tous (IPT) do governo francês para difundir os computadores em toda a França, levando computadores e aulas de programação às crianças das escolas francesas. Vários fabricantes de computadores, incluindo a Apple, foram considerados antes de a Thomson ganhar o contrato."
+system-label_text = "1984"
+system-label_opacity = 1.0
+
+[system.msx.vars]
+system-carousel-background_fill = "#279FEDFF"
+system-description_text = """
+O MSX é uma arquitetura padronizada de computador doméstico, anunciada pela Microsoft e pela ASCII Corporation em 16 de junho de 1983. Foi inicialmente concebido pela Microsoft como um produto para o setor oriental e comercializado em conjunto por Kazuhiko Nishi, então vice-presidente da Microsoft e diretor da ASCII Corporation. A Microsoft e Nishi conceberam o projeto como uma tentativa de criar padrões unificados entre vários fabricantes de sistemas de computação doméstica da época, da mesma forma que o padrão VHS para máquinas de fita de vídeo domésticas.
+
+Os sistemas MSX eram populares no Japão e em vários outros países. A Sony foi a principal fabricante de sistemas MSX na época do lançamento e durante a maior parte da vida útil dos produtos, produzindo mais unidades do que qualquer outro fabricante. Eventualmente, 5 milhões de unidades baseadas em MSX foram vendidas somente no Japão. Apesar do envolvimento da Microsoft, poucas máquinas baseadas em MSX foram lançadas nos Estados Unidos."""
+system-label_text = "1983"
+system-label_opacity = 1.0
+
+[system.msx1.vars]
+system-carousel-background_fill = "#279FEDFF"
+system-description_text = """
+O MSX é uma arquitetura padronizada de computador doméstico, anunciada pela Microsoft e pela ASCII Corporation em 16 de junho de 1983. Foi inicialmente concebido pela Microsoft como um produto para o setor oriental e comercializado em conjunto por Kazuhiko Nishi, então vice-presidente da Microsoft e diretor da ASCII Corporation. A Microsoft e Nishi conceberam o projeto como uma tentativa de criar padrões unificados entre vários fabricantes de sistemas de computação doméstica da época, da mesma forma que o padrão VHS para máquinas de fita de vídeo domésticas.
+
+Os sistemas MSX eram populares no Japão e em vários outros países. A Sony foi a principal fabricante de sistemas MSX na época do lançamento e durante a maior parte da vida útil dos produtos, produzindo mais unidades do que qualquer outro fabricante. Eventualmente, 5 milhões de unidades baseadas em MSX foram vendidas somente no Japão. Apesar do envolvimento da Microsoft, poucas máquinas baseadas em MSX foram lançadas nos Estados Unidos."""
+system-label_text = "1983"
+system-label_opacity = 1.0
+
+[system.msx2.vars]
+system-carousel-background_fill = "#279FEDFF"
+system-description_text = """
+O MSX é uma arquitetura padronizada de computador doméstico, anunciada pela Microsoft e pela ASCII Corporation em 16 de junho de 1983. Foi inicialmente concebido pela Microsoft como um produto para o setor oriental e comercializado em conjunto por Kazuhiko Nishi, então vice-presidente da Microsoft e diretor da ASCII Corporation. A Microsoft e Nishi conceberam o projeto como uma tentativa de criar padrões unificados entre vários fabricantes de sistemas de computação doméstica da época, da mesma forma que o padrão VHS para máquinas de fita de vídeo domésticas.
+
+Os sistemas MSX eram populares no Japão e em vários outros países. A Sony foi a principal fabricante de sistemas MSX na época do lançamento e durante a maior parte da vida útil dos produtos, produzindo mais unidades do que qualquer outro fabricante. Eventualmente, 5 milhões de unidades baseadas em MSX foram vendidas somente no Japão. Apesar do envolvimento da Microsoft, poucas máquinas baseadas em MSX foram lançadas nos Estados Unidos."""
+system-label_text = "1985"
+system-label_opacity = 1.0
+
+[system.msxturbor.vars]
+system-carousel-background_fill = "#3F599BFF"
+system-description_text = "O MSX Turbo R é a última geração de computadores MSX que foi colocada no mercado por uma marca de eletrônicos doméstica. Somente a Panasonic foi corajosa o suficiente para acreditar no padrão mais uma vez, lançando dois modelos diferentes: o Panasonic FS-A1ST e o Panasonic FS-A1GT. Os computadores MSX Turbo R foram produzidos até 1994."
+system-label_text = "1991"
+system-label_opacity = 1.0
+
+[system.mugen.vars]
+system-carousel-background_fill = "#4283A4FF"
+system-description_text = "Mugen (estilizado como M.U.G.E.N) é um mecanismo de jogo de luta 2D gratuito desenvolvido pela Elecbyte. O conteúdo é criado pela comunidade, e milhares de lutadores, tanto originais quanto de ficção popular, foram criados. Ele é escrito em C e originalmente usava a biblioteca Allegro. As versões mais recentes do mecanismo usam a biblioteca SDL."
+system-label_text = "1999"
+system-label_opacity = 1.0
+
+[system.multivision.vars]
+system-carousel-background_fill = "#4959A0FF"
+system-description_text = "O Othello Multivision (オセロマルチビジョン) é um clone licenciado do SG-1000 fabricado pela Tsukuda Original. Ele existe porque a intenção original da Sega para o computador SC-3000 era permitir que outros fabricantes produzissem computadores compatíveis, na esperança de ter um padrão mundial. Infelizmente, possivelmente com o surgimento do MSX, essa tática falhou e pouquíssimas máquinas compatíveis com o SG-1000/SC-3000 foram produzidas. O Othello Multivision foi uma dessas máquinas."
+system-label_text = "1983"
+system-label_opacity = 1.0
+
+[system.n3ds.vars]
+system-carousel-background_fill = "#667481FF"
+system-description_text = "O Nintendo 3DS, abreviado como 3DS, é um console de jogos portátil produzido pela Nintendo. Ele é capaz de exibir efeitos 3D estereoscópicos sem o uso de óculos 3D ou acessórios adicionais. A Nintendo anunciou o dispositivo em março de 2010 e o apresentou oficialmente na E3 2010 em 15 de junho de 2010. O console sucede o Nintendo DS, apresentando compatibilidade com versões anteriores dos videogames Nintendo DS e Nintendo DSi."
+system-label_text = "2011"
+system-label_opacity = 1.0
+
+[system.n64.vars]
+system-carousel-background_fill = "#0DA25EFF"
+system-description_text = "Batizado com o nome de sua unidade central de processamento de 64 bits, foi lançado em junho de 1996 no Japão, setembro de 1996 na América do Norte, março de 1997 na Europa e na Austrália, setembro de 1997 na França e dezembro de 1997 no Brasil. Como parte da quinta geração de jogos, o N64 competiu principalmente com o PlayStation e o Sega Saturn. O Nintendo 64 foi lançado com três jogos: Super Mario 64 e Pilotwings 64, lançados mundialmente; e Saikyo Habu Shogi, lançado somente no Japão. Embora o N64 tenha sido sucedido pelo GameCube da Nintendo, baseado em MiniDVD, em novembro de 2001, os consoles N64 continuaram disponíveis até que o sistema foi aposentado no final de 2003."
+system-label_text = "1996"
+system-label_opacity = 1.0
+
+[system.n64dd.vars]
+system-carousel-background_fill = "#0DA25EFF"
+system-description_text = "O 64DD, coloquialmente chamado de Nintendo 64DD, é um periférico de unidade de disco magnético para o console de jogos Nintendo 64 desenvolvido pela Nintendo. Ele foi anunciado originalmente em 1995, antes do lançamento do Nintendo 64 em 1996, e, após vários atrasos, foi finalmente lançado apenas no Japão em 1º de dezembro de 1999. Apenas dez títulos de software foram lançados até que a unidade foi descontinuada em fevereiro de 2001. Foi um fracasso comercial, com um total de pelo menos 15.000 unidades vendidas e outras 85.000 unidades não vendidas."
+system-label_text = "1999"
+system-label_opacity = 1.0
+
+[system.naomi.vars]
+system-carousel-background_fill = "#FA860AFF"
+system-description_text = """
+O NAOMI (New Arcade Operation Machine Idea) é um sistema de arcade lançado pela Sega em 1998. Ele foi projetado como sucessor do hardware do Sega Model 3, usando uma arquitetura semelhante à do Sega Dreamcast.
+
+O NAOMI foi sucedido pelas placas Sega Hikaru e Sega NAOMI 2, embora tenha durado mais que o NAOMI 2, o Hikaru e o Sega Aurora. A Sega Chihiro, ou possivelmente até a Sega Lindbergh, também podem ser vistas como sucessoras."""
+system-label_text = "1998"
+system-label_opacity = 1.0
+
+[system.naomi2.vars]
+system-carousel-background_fill = "#FA860AFF"
+system-description_text = """
+A Sega NAOMI 2 é uma placa de fliperama desenvolvida pela Sega e é a sucessora do hardware Sega NAOMI. Ela foi lançada originalmente em 2000. Como usa uma arquitetura NAOMI semelhante (mas significativamente reforçada), ela também é totalmente compatível com as versões anteriores de seu antecessor.
+
+O NAOMI 2 é significativamente mais potente que o NAOMI, incluindo uma configuração de CPU dupla, nova GPU T&L, GPU rasterizadora dupla, mais memória e largura de banda mais rápida. Isso resulta em jogos com muito mais polígonos do que um jogo NAOMI, renderizados em velocidades muito mais rápidas, enquanto a nova GPU T&L adiciona efeitos avançados de iluminação e partículas. Ele também era mais acessível do que o sistema de arcade Sega Hikaru, muito caro (e difícil de programar), que o precedeu. No entanto, o NAOMI 2 era mais poderoso do que os sistemas domésticos da época."""
+system-label_text = "2000"
+system-label_opacity = 1.0
+
+[system.naomigd.vars]
+system-carousel-background_fill = "#FA860AFF"
+system-description_text = """
+O NAOMI (New Arcade Operation Machine Idea) é um sistema de arcade lançado pela Sega em 1998. Ele foi projetado como sucessor do hardware do Sega Model 3, usando uma arquitetura semelhante à do Sega Dreamcast.
+
+O NAOMI foi sucedido pelas placas Sega Hikaru e Sega NAOMI 2, embora tenha durado mais que o NAOMI 2, o Hikaru e o Sega Aurora. A Sega Chihiro, ou possivelmente até a Sega Lindbergh, também podem ser vistas como sucessoras."""
+system-label_text = "1998"
+system-label_opacity = 1.0
+
+[system.nds.vars]
+system-carousel-background_fill = "#B3C8D5FF"
+system-description_text = """O Nintendo DS, ou simplesmente DS, é um console de jogos portátil com tela dupla de 32 bits desenvolvido e lançado pela Nintendo. O dispositivo foi colocado à venda na América do Norte em 21 de novembro de 2004. O DS, abreviação de "Developers' System" ou "Dual Screen", introduziu novos recursos distintos nos jogos portáteis: duas telas LCD funcionando em conjunto (a inferior com tela sensível ao toque), um microfone embutido e suporte para conectividade sem fio. Ambas as telas são englobadas em um design de concha semelhante ao do Game Boy Advance SP. O Nintendo DS também oferece a possibilidade de vários consoles DS interagirem diretamente entre si por Wi-Fi em um curto alcance, sem a necessidade de se conectar a uma rede sem fio existente. Como alternativa, eles poderiam interagir on-line usando o serviço Nintendo Wi-Fi Connection, agora fechado."""
+system-label_text = "2004"
+system-label_opacity = 1.0
+
+[system.neogeo.vars]
+system-carousel-background_fill = "#7C818CFF"
+system-description_text = "O Advanced Entertainment System (AES), originalmente conhecido apenas como Neo Geo, é o primeiro console de videogame da família. O hardware apresenta gráficos 2D comparativamente coloridos. O hardware foi projetado em parte pela Alpha Denshi (mais tarde ADK). Inicialmente, o sistema doméstico estava disponível apenas para aluguel em estabelecimentos comerciais, como redes de hotéis, bares e restaurantes e outros locais. Quando a resposta dos clientes indicou que alguns jogadores estavam dispostos a comprar um console de US$ 650, a SNK expandiu as vendas e o marketing para o mercado de consoles domésticos. O console Neo Geo foi lançado oficialmente em 31 de janeiro de 1990 em Osaka, Japão. O AES é idêntico ao seu equivalente de arcade, o MVS, portanto, os jogos de arcade lançados para o mercado doméstico são conversões quase idênticas."
+system-label_text = "1990"
+system-label_opacity = 1.0
+
+[system.neogeocd.vars]
+system-carousel-background_fill = "#AF98E6FF"
+system-description_text = "O Neo Geo CD (japonês: ネオジオCD, Hepburn: Neo Jio Shī Dī) é o segundo console de videogame doméstico da família Neo Geo da SNK Corporation, lançado em 9 de setembro de 1994, quatro anos após seu equivalente baseado em cartucho. Essa é a mesma plataforma, convertida para o formato de CD mais barato, vendido no varejo por US$ 49 a US$ 79 por título, em comparação com os cartuchos de US$ 300. O preço original do sistema era de US$ 399, ou £ 399 no Reino Unido. A unidade de CD-ROM 1× da unidade é lenta, com tempos de carregamento muito longos. O sistema também pode reproduzir CDs de áudio. Todas as três versões do sistema não têm bloqueio de região. O Neo Geo CD foi lançado com um painel de controle em vez de um joystick, como na versão AES. No entanto, o joystick original do AES pode ser usado com todos os três modelos do Neo Geo CD."
+system-label_text = "1994"
+system-label_opacity = 1.0
+
+[system.neogeocdjp.vars]
+system-carousel-background_fill = "#AF98E6FF"
+system-description_text = "O Neo Geo CD (japonês: ネオジオCD, Hepburn: Neo Jio Shī Dī) é o segundo console de videogame doméstico da família Neo Geo da SNK Corporation, lançado em 9 de setembro de 1994, quatro anos após seu equivalente baseado em cartucho. Essa é a mesma plataforma, convertida para o formato de CD mais barato, vendido no varejo por US$ 49 a US$ 79 por título, em comparação com os cartuchos de US$ 300. O preço original do sistema era de US$ 399, ou £ 399 no Reino Unido. A unidade de CD-ROM 1× da unidade é lenta, com tempos de carregamento muito longos. O sistema também pode reproduzir CDs de áudio. Todas as três versões do sistema não têm bloqueio de região. O Neo Geo CD foi lançado com um painel de controle em vez de um joystick, como na versão AES. No entanto, o joystick original do AES pode ser usado com todos os três modelos do Neo Geo CD."
+system-label_text = "1994"
+system-label_opacity = 1.0
+
+[system.nes.vars]
+system-carousel-background_fill = "#C43D41FF"
+system-description_text = "O Nintendo Entertainment System é um console de videogame de 8 bits lançado pela Nintendo na América do Norte em 1985, na Europa em 1986 e na Austrália em 1987. Na maior parte da Ásia, incluindo o Japão (onde foi lançado pela primeira vez em 1983), China, Vietnã, Cingapura, Oriente Médio e Hong Kong, foi lançado como Family Computer, geralmente abreviado como a contração romanizada Famicom ou FC. Na Coreia do Sul, ele era conhecido como Hyundai Comboy e foi distribuído pela Hynix, que na época era conhecida como Hyundai Electronics."
+system-label_text = "1985"
+system-label_opacity = 1.0
+
+[system.nesh.vars]
+system-carousel-background_fill = "#B93041FF"
+system-description_text = "O Nintendo Entertainment System é um console de videogame de 8 bits lançado pela Nintendo na América do Norte em 1985, na Europa em 1986 e na Austrália em 1987. Na maior parte da Ásia, incluindo o Japão (onde foi lançado pela primeira vez em 1983), China, Vietnã, Cingapura, Oriente Médio e Hong Kong, foi lançado como Family Computer, geralmente abreviado como a contração romanizada Famicom ou FC. Na Coreia do Sul, ele era conhecido como Hyundai Comboy e foi distribuído pela Hynix, que na época era conhecida como Hyundai Electronics."
+system-label_text = "1985"
+system-label_opacity = 1.0
+
+[system.ngage.vars]
+system-carousel-background_fill = "#D37530FF"
+system-description_text = """
+O N-Gage é um smartphone que combina recursos de um telefone celular e um sistema de jogos portátil desenvolvido pela Nokia, anunciado em 4 de novembro de 2002 e lançado em 7 de outubro de 2003. Ele executa a plataforma original Series 60 no Symbian OS v6.1.
+
+O N-Gage tentou atrair os jogadores para longe do Game Boy Advance ao incluir a funcionalidade de telefone. Isso não teve sucesso, em parte porque os botões, projetados para um telefone, não eram adequados para jogos. O N-Gage original foi descrito como semelhante a um taco, o que levou ao apelido de "taco phone"."""
+system-label_text = "2003"
+system-label_opacity = 1.0
+
+[system.ngp.vars]
+system-carousel-background_fill = "#F4A141FF"
+system-description_text = """
+O Neo Geo Pocket é um console de jogos portátil monocromático lançado pela SNK. Foi o primeiro sistema portátil da empresa e faz parte da família Neo Geo. Ele estreou no Japão no final de 1998, mas nunca foi lançado nos Estados Unidos, sendo exclusivo do Japão, da Ásia e da Europa.
+
+O Neo Geo Pocket é considerado um console sem sucesso. As vendas abaixo do esperado resultaram em sua descontinuação em 1999 e foi imediatamente sucedido pelo Neo Geo Pocket Color, um dispositivo totalmente colorido que permitiu que o sistema competisse mais facilmente com o Game Boy Color, um dispositivo portátil dominante, e que também foi lançado nos Estados Unidos. Embora o sistema tenha tido uma vida curta, houve alguns jogos importantes lançados no sistema, como Samurai Shodown e King of Fighters R-1."""
+system-label_text = "1998"
+system-label_opacity = 1.0
+
+[system.ngpc.vars]
+system-carousel-background_fill = "#F2A243FF"
+system-description_text = """
+O Neo Geo Pocket Color é um console de videogame portátil colorido de 16 bits fabricado pela SNK. É o sucessor do console portátil monocromático Neo Geo Pocket da SNK, lançado em 1998 no Japão, sendo o Color totalmente compatível com as versões anteriores. O Neo Geo Pocket Color foi lançado em 16 de março de 1999 no Japão, em 6 de agosto de 1999 na América do Norte e em 1º de outubro de 1999 na Europa, entrando nos mercados dominados pela Nintendo, competindo com o Game Boy Color da Nintendo.
+
+Após um bom início de vendas nos EUA e no Japão, com 14 títulos de lançamento (um recorde na época), o baixo suporte de varejo subsequente nos EUA, a falta de comunicação com desenvolvedores de terceiros por parte da gerência americana da SNK, a popularidade da franquia Pokémon da Nintendo e a antecipação do Game Boy Advance de 32 bits, além da forte concorrência do WonderSwan da Bandai no Japão, levaram a um declínio nas vendas em ambas as regiões."""
+system-label_text = "1999"
+system-label_opacity = 1.0
+
+[system.now-playing.vars]
+system-description_text = "Jogue e conclua os jogos em sua lista de pendências."
+system-label_text = "Various"
+system-label_opacity = 1.0
+
+[system.odyssey2.vars]
+system-carousel-background_fill = "#FA860AFF"
+system-description_text = "O Magnavox Odyssey 2 é um console de videogame doméstico de segunda geração (1976-1992) desenvolvido e distribuído pela Magnavox. Foi lançado em fevereiro de 1979 na América do Norte a um preço de varejo de US$ 179. O console também foi lançado na Europa (1979) e, posteriormente, na América do Sul (1983) e no Japão (1982). O Odyssey 2 incluía um teclado de membrana alfanumérico completo, que deveria ser usado para jogos educativos, seleção de opções ou programação. O console foi descontinuado em 20 de março de 1984."
+system-label_text = "1978"
+system-label_opacity = 1.0
+
+[system.openbor.vars]
+system-carousel-background_fill = "#189C8AFF"
+system-description_text = "Beats of Rage é um jogo tributo feito por fãs à série Streets of Rage da Sega. Ele substitui os gráficos e personagens originais por recursos retirados da série The King of Fighters, embora com nomes irônicos. Originalmente desenvolvido pela Senile Team, o mecanismo subjacente que alimenta o Beats of Rage mais tarde se tornou o projeto de mecanismo de jogo Open Beats of Rage (OpenBOR)."
+system-label_text = "2003"
+system-label_opacity = 1.0
+
+[system.oric.vars]
+system-carousel-background_fill = "#7C848DFF"
+system-description_text = "Oric foi o nome usado pela Tangerine Computer Systems, sediada no Reino Unido, para uma série de computadores domésticos baseados em 6502 vendidos na década de 1980, principalmente na Europa. Com o sucesso do ZX Spectrum da Sinclair Research, os patrocinadores da Tangerine sugeriram um computador doméstico e a Tangerine formou a Oric Products International Ltd para desenvolver o Oric-1. O computador foi lançado em 1982.[5] Em 1983, aproximadamente 160.000 computadores Oric-1 foram vendidos no Reino Unido, além de outros 50.000 na França (onde foi a máquina mais vendida do ano). Isso fez com que a Oric fosse adquirida e recebesse financiamento para um modelo sucessor, o Oric Atmos, de 1984."
+system-label_text = "1982"
+system-label_opacity = 1.0
+
+[system.palm.vars]
+system-carousel-background_fill = "#324A42FF"
+system-description_text = "O PalmPilot Personal e o PalmPilot Professional são a segunda geração de dispositivos Palm PDA produzidos pela Palm Inc (na época uma subsidiária da U.S. Robotics, mais tarde 3Com). Esses dispositivos foram lançados em 10 de março de 1997"
+system-label_text = "1997"
+system-label_opacity = 1.0
+
+[system.pc.vars]
+system-carousel-background_fill = "#3161BCFF"
+system-description_text = """
+O IBM Personal Computer (modelo 5150, comumente conhecido como IBM PC) é o primeiro microcomputador lançado na linha de modelos IBM PC e a base para o padrão de fato compatível com o IBM PC. Lançado em 12 de agosto de 1981, foi criado por uma equipe de engenheiros e designers dirigida por Don Estridge em Boca Raton, Flórida.
+
+A máquina era baseada em arquitetura aberta e periféricos de terceiros. Com o tempo, as placas de expansão e a tecnologia de software aumentaram para dar suporte a ela.
+
+O PC teve uma influência significativa no mercado de computadores pessoais. As especificações do IBM PC se tornaram um dos padrões de design de computador mais populares do mundo. A única concorrência significativa enfrentada por uma plataforma não compatível durante a década de 1980 foi a linha de produtos Apple Macintosh. A maioria dos computadores pessoais modernos são descendentes distantes do IBM PC."""
+system-label_text = "1981"
+system-label_opacity = 1.0
+
+[system.pc88.vars]
+system-carousel-background_fill = "#3C518BFF"
+system-description_text = """
+A série PC-8800 (em japonês: PC-8800シリーズ, Hepburn: Pī Shī Hassen Happyaku Shirīzu), comumente abreviada para PC-88, é uma marca de computadores domésticos de 8 bits baseados no Zilog Z80, lançada pela Nippon Electric Company (NEC) em 1981 e vendida principalmente no Japão.
+
+A série PC-8800 vendeu muito bem e se tornou um dos quatro principais computadores domésticos japoneses da década de 1980, juntamente com o Fujitsu FM-7, o Sharp X1 e os computadores MSX. Posteriormente, foi eclipsado pela série PC-9800 de 16 bits da NEC, embora ainda mantivesse fortes vendas até o início dos anos 90."""
+system-label_text = "1981"
+system-label_opacity = 1.0
+
+[system.pc98.vars]
+system-carousel-background_fill = "#5185B2FF"
+system-description_text = """
+O NEC PC-9800 foi uma linha de computadores pessoais desenvolvida em 1982 no Japão pela NEC Corporation com base na IBM, voltada exclusivamente para o mercado japonês.
+
+O primeiro modelo tinha arquitetura de 16 bits com um processador Intel 8086 com clock de 5 MHz e 128 KB de RAM. Ele era fornecido com placas gráficas capazes de exibir 8 cores com resolução de 640x400, um claro diferencial de desempenho em relação aos PCs da época.
+
+Inicialmente concebido como uma solução para aplicativos industriais e de escritório, em 1987 a série PC-9801 conquistou quase 90% do mercado japonês de computadores pessoais. Com o passar do tempo, à medida que a potência aumentava e os gráficos e efeitos sonoros eram apreciados pelos usuários domésticos (especialmente os jogadores), ele também se tornou popular para aplicativos não comerciais - a série Touhou Project, por exemplo, fez sua estreia."""
+system-label_text = "1982"
+system-label_opacity = 1.0
+
+[system.pcarcade.vars]
+system-carousel-background_fill = "#5B60B7FF"
+system-description_text = "No início dos anos 2000, os fabricantes de sistemas de fliperama começaram a se afastar dos projetos de placas personalizadas e, como parte dessa mudança, muitos adaptaram a arquitetura padrão do PC. Havia vários projetos desse tipo que executavam Linux ou Windows, por exemplo, Sega Lindbergh, Namco System N2 e Taito Type X."
+system-label_text = "Various"
+system-label_opacity = 1.0
+
+[system.pcengine.vars]
+system-carousel-background_fill = "#C64C3FFF"
+system-description_text = """
+O PC Engine é um console de videogame doméstico de quarta geração de 16 bits projetado pela Hudson Soft e vendido pela NEC Home Electronics. Foi lançado no Japão em 1987 e na América do Norte em 1989. O modelo japonês foi importado e distribuído na França em 1989, e o Reino Unido e a Espanha receberam uma versão baseada no modelo americano, conhecida simplesmente como TurboGrafx. Foi o primeiro console lançado na era dos 16 bits, embora usasse uma CPU de 8 bits modificada. No Japão, o sistema foi lançado como concorrente do Famicom, mas o atraso no lançamento nos Estados Unidos fez com que ele acabasse competindo com o Sega Genesis e, posteriormente, com o Super Nintendo Entertainment System.
+
+O PC Engine tem uma CPU de 8 bits, um codificador de cores de vídeo de 16 bits e um controlador de exibição de vídeo de 16 bits. As GPUs são capazes de exibir 482 cores simultaneamente, de um total de 512. Com dimensões de apenas 14 cm × 14 cm × 3,8 cm (5,5 pol. × 5,5 pol. × 1,5 pol.), o PC Engine japonês é o menor console de jogos domésticos já fabricado. Os jogos foram lançados em cartuchos HuCard e, posteriormente, no formato óptico de CD-ROM."""
+system-label_text = "1987"
+system-label_opacity = 1.0
+
+[system.pcenginecd.vars]
+system-carousel-background_fill = "#5A8DCAFF"
+system-description_text = """
+O CD-ROM² (pronuncia-se CD-ROM-ROM) é um acessório complementar para o PC Engine que foi lançado no Japão em 4 de dezembro de 1988. O complemento permite que as versões principais do console reproduzam jogos do PC Engine no formato de CD-ROM, além dos HuCards padrão. Isso tornou o PC Engine o primeiro console de videogame a usar CD-ROMs como mídia de armazenamento. O complemento consistia em dois dispositivos: o próprio CD player e a unidade de interface, que conecta o CD player ao console e fornece uma fonte de alimentação e saída unificadas para ambos.
+
+Posteriormente, foi lançado como TurboGrafx-CD nos Estados Unidos em novembro de 1989, com uma unidade de interface remodelada para se adequar ao formato diferente do console TurboGrafx-16. O TurboGrafx-CD tinha um preço de lançamento de US$ 399,99 e não incluía nenhum jogo. Fighting Street e Monster Lair foram os títulos de lançamento do TurboGrafx-CD; Ys Book I e II vieram logo em seguida."""
+system-label_text = "1988"
+system-label_opacity = 1.0
+
+[system.pcfx.vars]
+system-carousel-background_fill = "#9480DEFF"
+system-description_text = """
+O PC-FX é um console de videogame doméstico de 32 bits desenvolvido pela NEC e pela Hudson Soft e lançado no Japão em 1994. Alimentado por uma CPU NEC V810 e usando CD-ROMs, o PC-FX foi concebido como o sucessor do PC Engine e de seu equivalente internacional, o TurboGrafx-16, dois consoles de videogame bem-sucedidos do final da década de 1980. É a última incursão da NEC no mercado de consoles domésticos.
+
+O console tem o formato de um PC em torre e foi projetado para ser atualizado de forma semelhante. No entanto, o PC-FX não tinha um chip gráfico 3D baseado em polígonos, o que tornava o sistema pouco potente em comparação com seus concorrentes. Ele também era caro e não tinha suporte para desenvolvedores e, como resultado, não conseguiu competir efetivamente com seus pares de quinta geração. O PC-FX foi o último console de videogame doméstico da NEC e foi descontinuado em fevereiro de 1998. Foi considerado um fracasso comercial."""
+system-label_text = "1994"
+system-label_opacity = 1.0
+
+[system.pico8.vars]
+system-carousel-background_fill = "#24192CFF"
+system-description_text = "O PICO-8 é uma máquina virtual e um mecanismo de jogo criado pela Lexaloffle Games. É um console de videogame de fantasia que imita os recursos gráficos e sonoros limitados dos sistemas de 8 bits da década de 1980."
+system-label_text = "2015"
+system-label_opacity = 1.0
+
+[system.playdate.vars]
+system-carousel-background_fill = "#6C00FFFF"
+system-description_text = "O Playdate é um console de videogame portátil desenvolvido pela Panic. Além de botões e um teclado direcional, o dispositivo tem uma manivela mecânica na lateral. O console foi anunciado pela primeira vez em 22 de maio de 2019 na capa da revista Edge e foi lançado em 18 de abril de 2022. O nome faz referência ao cronograma de lançamento semanal de jogos."
+system-label_text = "2022"
+system-label_opacity = 1.0
+
+[system.plus4.vars]
+system-carousel-background_fill = "#538DB0FF"
+system-description_text = """
+O Commodore Plus/4 é um computador doméstico lançado pela Commodore International em 1984. O nome "Plus/4" refere-se ao conjunto de quatro aplicativos de escritório residentes na ROM (processador de texto, planilha eletrônica, banco de dados e gráficos); ele foi anunciado como "o computador de produtividade com software integrado".
+
+Internamente, o Plus/4 compartilhava a mesma arquitetura básica dos modelos Commodore 16 e 116 de baixo custo e podia usar software e periféricos projetados para eles. O Plus/4 era incompatível com o software do Commodore 64 e com alguns de seus hardwares. Embora o Commodore 64 estivesse mais estabelecido, o Plus/4 visava à parte mais voltada para negócios do mercado de computadores pessoais."""
+system-label_text = "1984"
+system-label_opacity = 1.0
+
+[system.pokemini.vars]
+system-carousel-background_fill = "#415289FF"
+system-description_text = "O Pokémon Mini é um console de jogos portátil projetado e fabricado pela Nintendo e tem como tema a franquia de mídia Pokémon. É o menor sistema de jogos com cartuchos intercambiáveis já produzido pela Nintendo, pesando pouco menos de 70 gramas. Foi lançado pela primeira vez na América do Norte em 16 de novembro de 2001, depois no Japão em 14 de dezembro de 2001 e na Europa em 15 de março de 2002. Os sistemas foram lançados em três cores: Wooper Blue, Chikorita Green e Smoochum Purple. Os recursos do Pokémon mini incluem um relógio interno em tempo real, uma porta de infravermelho usada para facilitar os jogos com vários jogadores, um interruptor de palheta para detectar tremores e um motor usado para implementar o feedback de força. O jogo Pokémon Channel para GameCube apresenta versões de demonstração jogáveis de vários minijogos Pokémon por meio de emulação de console. Também está incluído no jogo o Snorlax's Lunch Time, um exclusivo do Pokémon Channel. Alguns jogos foram lançados apenas no Japão, como Togepi's Adventure."
+system-label_text = "2001"
+system-label_opacity = 1.0
+
+[system.ports.vars]
+system-carousel-background_fill = "#3161BCFF"
+system-description_text = "Visualize e jogue todas as portas de seus jogos favoritos."
+system-label_text = "Various"
+system-label_opacity = 1.0
+
+[system.ps2.vars]
+system-carousel-background_fill = "#2A68C3FF"
+system-description_text = """
+O PlayStation 2 (PS2) é um console de videogame doméstico desenvolvido e comercializado pela Sony Computer Entertainment. Foi lançado pela primeira vez no Japão em 4 de março de 2000, na América do Norte em 26 de outubro de 2000, na Europa em 24 de novembro de 2000 e na Austrália em 24 de novembro de 2000. É o sucessor do PlayStation original, bem como a segunda parcela da linha de consoles PlayStation. Um console de sexta geração, ele competiu com o Dreamcast da Sega, o GameCube da Nintendo e o Xbox original da Microsoft.
+
+Anunciado em 1999, o PS2 oferecia compatibilidade com versões anteriores do controle DualShock de seu antecessor, bem como de seus jogos. O PS2 é o console de videogame mais vendido de todos os tempos, tendo vendido mais de 155 milhões de unidades em todo o mundo. Mais de 3.800 títulos de jogos foram lançados para o PS2, com mais de 1,5 bilhão de cópias vendidas. Posteriormente, a Sony fabricou várias revisões menores e mais leves do console, conhecidas como modelos Slimline, em 2004."""
+system-label_text = "2000"
+system-label_opacity = 1.0
+
+[system.ps3.vars]
+system-carousel-background_fill = "#317BE1FF"
+system-description_text = """
+O PlayStation 3 (PS3) é um console de videogame doméstico desenvolvido pela Sony Computer Entertainment. É o sucessor do PlayStation 2 e faz parte da marca de consoles PlayStation. Foi lançado pela primeira vez em 11 de novembro de 2006 no Japão, em 17 de novembro de 2006 na América do Norte e em 23 de março de 2007 na Europa e na Austrália. O PlayStation 3 competiu principalmente com o Xbox 360 da Microsoft e o Wii da Nintendo como parte da sétima geração de consoles de videogame.
+
+O console foi anunciado oficialmente pela primeira vez na E3 2005 e foi lançado no final de 2006. Foi o primeiro console a usar o Blu-ray Disc como seu principal meio de armazenamento. O console foi o primeiro PlayStation a integrar serviços de jogos sociais, incluindo a PlayStation Network, bem como o primeiro a ser controlável a partir de um console portátil, por meio de sua conectividade remota com o PlayStation Portable e o PlayStation Vita. Em setembro de 2009, foi lançado o modelo Slim do PlayStation 3. Ele não oferecia mais a capacidade de hardware para executar jogos do PS2. Era mais leve e mais fino do que a versão original e apresentava um logotipo e um design de marketing redesenhados, além de uma pequena mudança inicial no software. Uma variação Super Slim foi lançada no final de 2012, refinando e redesenhando ainda mais o console."""
+system-label_text = "2006"
+system-label_opacity = 1.0
+
+[system.ps4.vars]
+system-carousel-background_fill = "#166FC7FF"
+system-description_text = "O PlayStation 4 (PS4) é um console de videogame doméstico desenvolvido pela Sony Interactive Entertainment. Anunciado como o sucessor do PlayStation 3 em fevereiro de 2013, foi lançado em 15 de novembro de 2013 na América do Norte, em 29 de novembro de 2013 na Europa, América do Sul e Austrália, e em 22 de fevereiro de 2014 no Japão. Um console da oitava geração, ele compete com o Xbox One da Microsoft e com o Wii U e o Switch da Nintendo."
+system-label_text = "2013"
+system-label_opacity = 1.0
+
+[system.psp.vars]
+system-carousel-background_fill = "#336AABFF"
+system-description_text = """
+O PlayStation Portable (PSP) é um console de jogos portátil desenvolvido e comercializado pela Sony Computer Entertainment. Foi lançado pela primeira vez no Japão em 12 de dezembro de 2004, na América do Norte em 24 de março de 2005 e nas regiões PAL em 1º de setembro de 2005, e é o primeiro console portátil da linha de consoles PlayStation. Como um console de sétima geração, competiu com o Nintendo DS.
+
+O desenvolvimento do PSP foi anunciado durante a E3 2003, e o console foi apresentado em uma conferência de imprensa da Sony em 11 de maio de 2004. O sistema era o console portátil mais poderoso quando foi lançado e foi o primeiro concorrente real dos consoles portáteis da Nintendo, depois que muitos concorrentes, como o N-Gage da Nokia, fracassaram. Os recursos gráficos avançados do PSP o tornaram um dispositivo de entretenimento móvel popular, que podia se conectar aos consoles PlayStation 2 e PlayStation 3, a qualquer computador com interface USB, a outros sistemas PSP e à Internet. O PSP também tinha uma vasta gama de recursos multimídia, como reprodução de vídeo, e por isso também foi considerado um reprodutor de mídia portátil. O PSP é o único console portátil a usar um formato de disco óptico - Universal Media Disc (UMD) - como seu principal meio de armazenamento; jogos e filmes foram lançados nesse formato."""
+system-label_text = "2004"
+system-label_opacity = 1.0
+
+[system.psvita.vars]
+system-carousel-background_fill = "#0561C3FF"
+system-description_text = "O PlayStation Vita (PS Vita, ou Vita) é um console de videogame portátil desenvolvido e comercializado pela Sony Interactive Entertainment. Foi lançado pela primeira vez no Japão em 17 de dezembro de 2011, e na América do Norte, Europa e outros territórios internacionais a partir de 22 de fevereiro de 2012. O console é o sucessor do PlayStation Portable e faz parte da marca PlayStation de dispositivos de jogos; como parte da oitava geração de consoles de videogame, ele competiu principalmente com o Nintendo 3DS."
+system-label_text = "2011"
+system-label_opacity = 1.0
+
+[system.psx.vars]
+system-carousel-background_fill = "#878B8FFF"
+system-description_text = """
+O Sony PlayStation, ou PS, é um console de videogame doméstico de quinta geração (1993-2005) desenvolvido e distribuído pela Sony Interactive Entertainment. Foi lançado em 3 de dezembro de 1994 no Japão a um preço de varejo de ¥37.000. O console foi lançado posteriormente na América do Norte (1995), Europa (1995), Austrália (1995) e Coreia (1996). O PlayStation ficou conhecido por padronizar os jogos baseados em disco em vez de cartuchos, bem como os controles com duas alavancas analógicas e feedback de vibração. O console foi descontinuado em 23 de março de 2006.
+
+PlayStation (em japonês: プレイステーション, Hepburn: Pureisutēshon, oficialmente abreviado como PS) é uma marca japonesa de videogame que consiste em cinco consoles de videogame domésticos, além de um centro de mídia, um serviço on-line, uma linha de controles, dois dispositivos portáteis e um telefone, bem como várias revistas. A marca é produzida pela Sony Interactive Entertainment, uma divisão da Sony, com o lançamento do primeiro console como PlayStation no Japão, em dezembro de 1994, e mundialmente no ano seguinte."""
+system-label_text = "1994"
+system-label_opacity = 1.0
