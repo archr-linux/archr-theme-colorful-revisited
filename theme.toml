@@ -1,10 +1,15 @@
-# Colorful Revisited, by viking & faeran (Colorful), anthonycaccese (ES-DE port) (CC BY-NC-SA 2.0), for ES-DE; converted for the Arch R launcher.
-include = ["parts/vars.toml", "parts/systems-1.toml", "parts/systems-2.toml", "parts/systems-3.toml", "parts/systems-4.toml", "parts/options.toml", "parts/view-gamelist.toml", "parts/systems-archr.toml"]
+# Convertido do tema do EmulationStation "colorful-revisited-es-de" pelo archr-es2theme.
+# Veja CONVERSAO.md: o que virou o quê e o que ficou de fora.
+include = ["parts/vars.toml", "parts/systems-1.toml", "parts/systems-2.toml", "parts/systems-3.toml", "parts/systems-4.toml", "parts/options.toml", "parts/view-gamelist.toml"]
 name = "Colorful Revisited"
 default_view = "gamelist"
+font_hinting = "light"
 description = { en = "Colorful Revisited by anthonycaccese, after viking and faeran: each system in its own color, consoles and covers large.", pt_BR = "Colorful Revisited de anthonycaccese, a partir de viking e faeran: cada sistema na sua cor, consoles e capas em destaque." }
 author = "viking & faeran (Colorful), anthonycaccese (ES-DE port); Arch R (conversion)"
-version = "1.0.1"
-min_launcher = "0.6.0"
+version = "1.1.0"
+min_launcher = "0.7.1"
 license = "CC BY-NC-SA 2.0"
 background = "#000000"
+collections = "last"
+music = ""
+sounds = { back = "_inc/sounds/back.ogg", boot = "", browse = "_inc/sounds/systembrowse.ogg", error = "", favorite = "_inc/sounds/favorite.ogg", launch = "_inc/sounds/launch.ogg", menu_close = "", menu_open = "", move = "_inc/sounds/scroll.ogg", notice = "", page = "_inc/sounds/quicksysselect.ogg", select = "_inc/sounds/select.ogg", toggle = "" }

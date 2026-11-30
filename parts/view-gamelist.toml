@@ -10,8 +10,24 @@ z = 0
 
 [[view.gamelist.systems.el]]
 id = "clock"
-kind = "status"
-rect = { h = 0.04, w = 0.2, x = 0.78, y = 0.02 }
+kind = "text"
+text = "${clock}"
+rect = { h = 0.0525, w = 0.05, x = 0.977, y = 0.0185 }
+font = "_esde/Akrobat-Regular.ttf"
+long_text = "ellipsis"
+opacity = 0.0
+size = 0.035
+valign = "top"
+z = 320
+
+[[view.gamelist.systems.el]]
+id = "system-status"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$system-status_rect_x", y = 0.03148 }
+align = "right"
+color = "$descriptionColor"
+font = "_inc/fonts/Gilroy-Light.ttf"
+icons = "_esde/status"
 z = 996
 
 [[view.gamelist.systems.el]]
@@ -28,30 +44,51 @@ of = "systems"
 axis = "vertical"
 visible = 1
 rect = { h = 0.95926, w = "$system-carousel-background_rect_w", x = "$system-carousel-background_rect_x", y = 0.02037 }
-item = { h = 0.95926, image = ["system.logo", "system.image"], text = "${item.name}", w = "$system-carousel-background_rect_w" }
+item = { font = "_esde/Akrobat-SemiBold.ttf", h = 0.95926, image = ["system.logo", "_inc/systems/images/_default.webp"], size = 0.085, text = "${item.name}", w = "$system-carousel-background_rect_w", wrap = true }
 loop = true
 opacity = 0.5
+repeat = true
 selected = { opacity = 1.0, scale = 1.0 }
+spacing = 0.95926
 z = 200
+
+[[view.gamelist.systems.el]]
+id = "system-label"
+kind = "text"
+text = "$system-label_text"
+rect = { h = 0.06111, w = "$system-label_rect_w", x = "$system-label_rect_x", y = 0.1963 }
+color = "#7E7E7EFF"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Light.ttf"
+long_text = "ellipsis"
+size = 0.04074
+z = 160
 
 [[view.gamelist.systems.el]]
 id = "system-name"
 kind = "text"
 text = "${system.name}"
-rect = { h = 0.09444, w = "$system-name_rect_w", x = "$system-name_rect_x", y = 0.25556 }
+rect = { h = 0.18889, w = "$system-name_rect_w", x = "$system-label_rect_x", y = 0.2713 }
 color = "$descriptionColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+line = 1.0
+long_text = "clip"
+opacity = "$system-name_opacity"
 size = 0.06296
+valign = "top"
+wrap = true
 z = 160
 
 [[view.gamelist.systems.el]]
 id = "system-description"
 kind = "text"
 text = "$system-description_text"
-rect = { h = 0.17963, w = "$system-name_rect_w", x = "$system-name_rect_x", y = 0.48148 }
+rect = { h = 0.17963, w = "$system-name_rect_w", x = "$system-label_rect_x", y = 0.48148 }
 color = "$descriptionColor"
+container = { delay = 4.5, reset = 7.0, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Light.ttf"
 line = 1.25
+long_text = "roll"
 size = 0.02593
 wrap = true
 z = 160
@@ -59,7 +96,7 @@ z = 160
 [[view.gamelist.systems.el]]
 id = "system-stats-border"
 kind = "rect"
-rect = { h = 0.16111, w = "$system-stats-border_rect_w", x = "$system-name_rect_x", y = 0.7037 }
+rect = { h = 0.16111, w = "$system-stats-border_rect_w", x = "$system-label_rect_x", y = 0.7037 }
 fill = "$system-carousel-background_fill"
 z = 120
 
@@ -67,7 +104,7 @@ z = 120
 id = "system-stats-background"
 kind = "image"
 src = "$backgroundSystemStats"
-rect = { h = 0.16111, w = "$system-name_rect_w", x = "$system-name_rect_x", y = 0.7037 }
+rect = { h = 0.16111, w = "$system-name_rect_w", x = "$system-label_rect_x", y = 0.7037 }
 fit = "stretch"
 z = 120
 
@@ -80,6 +117,7 @@ anchor = "top"
 align = "center"
 color = "$descriptionColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 size = 0.03333
 z = 160
 
@@ -92,6 +130,7 @@ anchor = "top"
 align = "center"
 color = "#7E7E7EFF"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
@@ -104,6 +143,7 @@ anchor = "top"
 align = "center"
 color = "$descriptionColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 size = 0.03333
 z = 160
 
@@ -116,29 +156,22 @@ anchor = "top"
 align = "center"
 color = "#7E7E7EFF"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
 [[view.gamelist.systems.el]]
 id = "help"
 kind = "hints"
-rect = { h = 0.07778, w = "$help_rect_w", x = "$system-name_rect_x", y = 0.91667 }
+rect = { h = 0.04083, w = "$help_rect_w", x = "$system-label_rect_x", y = 0.91667 }
 align = "left"
 badge = "#777777FF"
 color = "#777777FF"
-z = 995
-
-[[view.gamelist.systems.el]]
-id = "system-label"
-kind = "text"
-text = "$system-label_text"
-rect = { h = 0.06111, w = 0.34732, x = 0.05787, y = 0.1963 }
-color = "#7E7E7EFF"
-fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Light.ttf"
-opacity = "$system-label_opacity"
-size = 0.04074
-z = 160
+icons = "_esde/help"
+size = 0.02917
+upper = false
+z = 995
 
 [[view.gamelist.games.el]]
 id = "background"
@@ -149,8 +182,24 @@ z = 0
 
 [[view.gamelist.games.el]]
 id = "clock"
-kind = "status"
-rect = { h = 0.04, w = 0.2, x = 0.78, y = 0.02 }
+kind = "text"
+text = "${clock}"
+rect = { h = 0.0525, w = 0.05, x = 0.977, y = 0.0185 }
+font = "_esde/Akrobat-Regular.ttf"
+long_text = "ellipsis"
+opacity = 0.0
+size = 0.035
+valign = "top"
+z = 320
+
+[[view.gamelist.games.el]]
+id = "system-status"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$system-status_rect_x", y = 0.03148 }
+align = "right"
+color = "$descriptionColor"
+font = "_inc/fonts/Gilroy-Light.ttf"
+icons = "_esde/status"
 z = 996
 
 [[view.gamelist.games.el]]
@@ -162,20 +211,25 @@ visible = 1
 rect = { h = 0.95926, w = "$game-carousel_item_w", x = "$game-carousel_rect_x", y = 0.5 }
 anchor = "left"
 align = "left"
-item = { h = 0.5, image = ["game.cover", "_inc/images/folder.png"], text = "${item.name}", w = "$game-carousel_item_w" }
+favorite = false
+item = { font = "_esde/Akrobat-SemiBold.ttf", h = 0.5, image = ["game.cover", "_inc/images/folder.png"], size = 0.085, text = "${item.name}", w = "$game-carousel_item_w", wrap = true }
 loop = true
 opacity = 0.5
+repeat = true
 selected = { opacity = 1.0, scale = 1.0 }
+spacing = 0.95926
 z = 200
 
 [[view.gamelist.games.el]]
 id = "system-name"
 kind = "text"
 text = "${system.name}"
-rect = { h = 0.03889, w = "$system-name_rect_w_2", x = "$system-name_rect_x", y = 0.09259 }
+rect = { h = 0.03889, w = "$system-label_rect_w", x = "$system-label_rect_x", y = 0.09259 }
 color = "#818181FF"
 fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Light.ttf"
+long_text = "ellipsis"
+opacity = "$system-name_opacity"
 size = 0.02593
 when = { collection = false }
 z = 160
@@ -184,10 +238,11 @@ z = 160
 id = "auto-collection-name"
 kind = "text"
 text = "${system.name}"
-rect = { h = 0.03889, w = "$system-name_rect_w_2", x = "$system-name_rect_x", y = 0.09259 }
+rect = { h = 0.03889, w = "$system-label_rect_w", x = "$system-label_rect_x", y = 0.09259 }
 color = "#818181FF"
 fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Light.ttf"
+long_text = "ellipsis"
 size = 0.02593
 when = { collection = true }
 z = 160
@@ -203,7 +258,7 @@ z = 4
 id = "game-art"
 kind = "video"
 src = "game.video"
-fallback = ["game.screenshot", "game.cover"]
+fallback = ["game.screenshot"]
 rect = { h = 0.95926, w = "$system-carousel-background_rect_w", x = "$system-carousel-background_rect_x", y = 0.02037 }
 delay = 4.0
 fit = "cover"
@@ -213,10 +268,11 @@ z = 8
 id = "game-genre"
 kind = "text"
 text = "${game.genre}"
-rect = { h = 0.03889, w = "$system-name_rect_w_2", x = "$system-name_rect_x", y = 0.18704 }
+rect = { h = 0.03889, w = "$system-label_rect_w", x = "$system-label_rect_x", y = 0.18704 }
 color = "$system-carousel-background_fill"
 fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 size = 0.02593
 z = 160
 
@@ -224,10 +280,11 @@ z = 160
 id = "game-name"
 kind = "text"
 text = "${game.name}"
-rect = { h = 0.17963, w = "$system-name_rect_w", x = "$system-name_rect_x", y = 0.22778 }
+rect = { h = 0.17963, w = "$system-name_rect_w", x = "$system-label_rect_x", y = 0.22778 }
 color = "$descriptionColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
 line = 1.0
+long_text = "clip"
 size = 0.04815
 wrap = true
 z = 160
@@ -236,10 +293,12 @@ z = 160
 id = "game-description"
 kind = "text"
 text = "${game.description}"
-rect = { h = 0.17963, w = "$system-name_rect_w", x = "$system-name_rect_x", y = 0.42593 }
+rect = { h = 0.17963, w = "$system-name_rect_w", x = "$system-label_rect_x", y = 0.42593 }
 color = "$descriptionColor"
+container = { delay = 6.0, reset = 7.0, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Light.ttf"
 line = 1.25
+long_text = "roll"
 size = 0.02593
 wrap = true
 z = 160
@@ -247,15 +306,15 @@ z = 160
 [[view.gamelist.games.el]]
 id = "game-stats-border"
 kind = "rect"
-rect = { h = 0.27778, w = "$system-stats-border_rect_w", x = "$system-name_rect_x", y = 0.62963 }
+rect = { h = 0.27778, w = "$system-stats-border_rect_w", x = "$system-label_rect_x", y = 0.62963 }
 fill = "$system-carousel-background_fill"
-z = 120
+z = 121
 
 [[view.gamelist.games.el]]
 id = "game-stats-background"
 kind = "image"
 src = "$backgroundGameStats"
-rect = { h = 0.27778, w = "$system-name_rect_w", x = "$system-name_rect_x", y = 0.62963 }
+rect = { h = 0.27778, w = "$system-name_rect_w", x = "$system-label_rect_x", y = 0.62963 }
 fit = "stretch"
 z = 120
 
@@ -268,6 +327,20 @@ anchor = "top"
 align = "center"
 color = "#7E7E7EFF"
 font = "_inc/fonts/Gilroy-Light.ttf"
+long_text = "ellipsis"
+size = 0.02037
+z = 160
+
+[[view.gamelist.games.el]]
+id = "game-play-count-label"
+kind = "text"
+text = "Play Count"
+rect = { h = 0.03056, w = "$system-favorites-count_rect_w", x = "$system-favorites-count_rect_x", y = 0.64815 }
+anchor = "top"
+align = "center"
+color = "#7E7E7EFF"
+font = "_inc/fonts/Gilroy-Light.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
@@ -280,6 +353,7 @@ anchor = "top"
 align = "center"
 color = "#7E7E7EFF"
 font = "_inc/fonts/Gilroy-Light.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
@@ -292,6 +366,7 @@ anchor = "top"
 align = "center"
 color = "#7E7E7EFF"
 font = "_inc/fonts/Gilroy-Light.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
@@ -304,6 +379,7 @@ anchor = "top"
 align = "center"
 color = "#7E7E7EFF"
 font = "_inc/fonts/Gilroy-Light.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
@@ -316,6 +392,7 @@ anchor = "top"
 align = "center"
 color = "#7E7E7EFF"
 font = "_inc/fonts/Gilroy-Light.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
@@ -325,96 +402,121 @@ kind = "rating"
 rect = { h = 0.01852, w = "$rating_rect_w", x = "$system-game-count_rect_x", y = 0.68519 }
 anchor = "top"
 color = "$system-carousel-background_fill"
+empty = "$system-carousel-background_fill"
 size = 0.01852
 spacing = 0.0
-star = "_inc/images/icon-star-filled.svg"
-star_empty = "_inc/images/icon-star-unfilled.svg"
+star = "_inc/images/icon-star-filled.png"
+star_empty = "_inc/images/icon-star-unfilled.png"
+z = 160
+
+[[view.gamelist.games.el]]
+id = "game-play-count"
+kind = "text"
+text = "${game.playcount}"
+rect = { h = 0.03056, w = "$system-favorites-count_rect_w", x = "$system-favorites-count_rect_x", y = 0.68519 }
+anchor = "top"
+align = "center"
+color = "$descriptionColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
+size = 0.02037
 z = 160
 
 [[view.gamelist.games.el]]
 id = "game-release-date"
 kind = "text"
-text = "${game.year}"
+text = "${game.year|--}"
 rect = { h = 0.03056, w = "$system-game-count_rect_w", x = "$system-game-count_rect_x", y = 0.77778 }
 anchor = "top"
 align = "center"
 color = "$descriptionColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
 [[view.gamelist.games.el]]
 id = "game-players"
 kind = "text"
-text = "${game.players.count}"
+text = "${game.players.count|--}"
 rect = { h = 0.03056, w = "$system-favorites-count_rect_w", x = "$system-favorites-count_rect_x", y = 0.77778 }
 anchor = "top"
 align = "center"
 color = "$descriptionColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
 [[view.gamelist.games.el]]
 id = "game-developer"
 kind = "text"
-text = "${game.developer}"
+text = "${game.developer|--}"
 rect = { h = 0.02037, w = 0.09375, x = "$system-game-count_rect_x", y = 0.87037 }
 anchor = "top"
 align = "center"
 color = "$descriptionColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
 [[view.gamelist.games.el]]
 id = "game-publisher"
 kind = "text"
-text = "${game.publisher}"
+text = "${game.publisher|--}"
 rect = { h = 0.02037, w = 0.09375, x = "$system-favorites-count_rect_x", y = 0.87037 }
 anchor = "top"
 align = "center"
 color = "$descriptionColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 size = 0.02037
 z = 160
 
 [[view.gamelist.games.el]]
 id = "help"
 kind = "hints"
-rect = { h = 0.07, w = 0.1, x = 1.0, y = 0.93 }
+rect = { h = 0.049, w = 0.05, x = 1.0, y = 0.951 }
 align = "left"
 badge = "#777777FF"
 color = "#777777FF"
+font = "_esde/Akrobat-Regular.ttf"
+icons = "_esde/help"
+size = 0.035
+upper = true
 z = 995
 
-# Detalhes: a tela de jogos com a capa, a ficha e os botões no lugar da lista.
+[[view.gamelist.games.el]]
+id = "custom-collection-name"
+kind = "text"
+text = "${system.name}"
+rect = { h = 0.03889, w = 0.25473, x = 0.15046, y = 0.09259 }
+color = "#818181FF"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Light.ttf"
+long_text = "ellipsis"
+opacity = "$custom-collection-name_opacity"
+size = 0.02593
+z = 160
+
+# Detalhes: a tela de jogos do tema, com os botões no pé da lista, nas cores dela.
 [view.gamelist.details]
 base = "games"
-remove = ["game-carousel"]
+remove = ["help"]
 
 [[view.gamelist.details.el]]
 id = "game-description"
 long_text = "scroll"
 
 [[view.gamelist.details.el]]
-id = "fundo-ficha"
-kind = "rect"
-rect = { h = 0.88, w = 0.31333, x = 0.41046, y = 0.03 }
-fill = "#FFFFFFE6"
-radius = 0.012
-z = 899
-
-[[view.gamelist.details.el]]
-id = "capa"
-kind = "image"
-src = ["game.cover", "game.screenshot"]
-rect = { h = 0.7224, w = 0.29333, x = 0.42046, y = 0.04 }
-radius = 0.01
-z = 900
-
-[[view.gamelist.details.el]]
 id = "botoes"
 kind = "actions"
-rect = { h = 0.075, w = 0.29333, x = 0.42046, y = 0.7968 }
+rect = { h = 0.044, w = 0.1, x = 1.0, y = 0.951 }
 z = 900
+align = "right"
+fill = "#00000000"
+font = "_esde/Akrobat-SemiBold.ttf"
+color = "$descriptionColor"
+selected_fill = "$system-carousel-background_fill"
+selected_color = "#FFFFFFFF"

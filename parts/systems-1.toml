@@ -2,504 +2,453 @@
 
 [system.3do.vars]
 system-carousel-background_fill = "#D4A53AFF"
+system-label_text = "1993"
 system-description_text = "O 3DO Interactive Multiplayer (geralmente chamado simplesmente de 3DO) é um console de videogame produzido originalmente pela Panasonic em 1993. Outras versões do hardware foram lançadas em 1994 pela Sanyo e pela Goldstar. Os consoles foram fabricados de acordo com as especificações criadas pela The 3DO Company e foram originalmente projetados por Dave Needle e RJ Mical do New Technology Group. O sistema foi concebido pelo empresário e fundador da Electronic Arts, Trip Hawkins."
-system-label_opacity = 1.0
 
 [system.adam.vars]
 system-carousel-background_fill = "#5A93AFFF"
-system-description_text = "O Coleco Adam é um computador doméstico e dispositivo de expansão para o ColecoVision do fabricante americano de brinquedos e videogames Coleco. O Adam foi uma tentativa de dar continuidade ao sucesso do console de videogame ColecoVision da empresa. Ele estava disponível como Módulo de Expansão nº 3 para o ColecoVision, convertendo-o em um computador doméstico, e como uma unidade autônoma. Como tal, tinha a vantagem de ser totalmente compatível com todos os jogos e periféricos do ColecoVision. O computador vinha com 64 KB de memória, uma unidade de fita para uma mídia proprietária chamada Digital Data Packs, uma impressora de roda em margarida e aplicativos de produtividade, além de dois DDPs para SmartBASIC e Buck Rogers: Planet of Zoom Super Game. Foi lançado em outubro de 1983 com o preço inicial de US$ 700."
 system-label_text = "1983"
-system-label_opacity = 1.0
+system-description_text = "O Coleco Adam é um computador doméstico e dispositivo de expansão para o ColecoVision do fabricante americano de brinquedos e videogames Coleco. O Adam foi uma tentativa de dar continuidade ao sucesso do console de videogame ColecoVision da empresa. Ele estava disponível como Módulo de Expansão nº 3 para o ColecoVision, convertendo-o em um computador doméstico, e como uma unidade autônoma. Como tal, tinha a vantagem de ser totalmente compatível com todos os jogos e periféricos do ColecoVision. O computador vinha com 64 KB de memória, uma unidade de fita para uma mídia proprietária chamada Digital Data Packs, uma impressora de roda em margarida e aplicativos de produtividade, além de dois DDPs para SmartBASIC e Buck Rogers: Planet of Zoom Super Game. Foi lançado em outubro de 1983 com o preço inicial de US$ 700."
 
 [system.ags.vars]
 system-carousel-background_fill = "#4B73E0FF"
-system-description_text = "O Adventure Game Studio (AGS) é uma ferramenta de desenvolvimento de código aberto usada principalmente para criar jogos gráficos de aventura. Destina-se a designers de jogos de nível intermediário e combina um ambiente de desenvolvimento integrado (IDE) com uma linguagem de script baseada na linguagem de programação C para processar a lógica do jogo."
 system-label_text = "1997"
-system-label_opacity = 1.0
+system-description_text = "O Adventure Game Studio (AGS) é uma ferramenta de desenvolvimento de código aberto usada principalmente para criar jogos gráficos de aventura. Destina-se a designers de jogos de nível intermediário e combina um ambiente de desenvolvimento integrado (IDE) com uma linguagem de script baseada na linguagem de programação C para processar a lógica do jogo."
 
 [system.amiga.vars]
 system-carousel-background_fill = "#336EC8FF"
-system-description_text = "O Amiga é uma família de computadores pessoais comercializados pela Commodore nas décadas de 1980 e 1990. O primeiro modelo foi lançado em 1985 como um computador doméstico de ponta e tornou-se popular por suas capacidades gráficas, de áudio e de multitarefa. O Amiga proporcionou uma atualização significativa em relação aos computadores de 8 bits, como o Commodore 64, e a plataforma cresceu rapidamente em popularidade entre os entusiastas de computadores. O modelo mais vendido, o Amiga 500, foi lançado em 1987 e se tornou o principal computador doméstico do final da década de 1980 e início da década de 1990 em grande parte da Europa Ocidental."
 system-label_text = "1985"
-system-label_opacity = 1.0
+system-description_text = "O Amiga é uma família de computadores pessoais comercializados pela Commodore nas décadas de 1980 e 1990. O primeiro modelo foi lançado em 1985 como um computador doméstico de ponta e tornou-se popular por suas capacidades gráficas, de áudio e de multitarefa. O Amiga proporcionou uma atualização significativa em relação aos computadores de 8 bits, como o Commodore 64, e a plataforma cresceu rapidamente em popularidade entre os entusiastas de computadores. O modelo mais vendido, o Amiga 500, foi lançado em 1987 e se tornou o principal computador doméstico do final da década de 1980 e início da década de 1990 em grande parte da Europa Ocidental."
 
 [system.amiga1200.vars]
 system-carousel-background_fill = "#2671C6FF"
-system-description_text = "O Amiga é uma família de computadores pessoais comercializados pela Commodore nas décadas de 1980 e 1990. O primeiro modelo foi lançado em 1985 como um computador doméstico de ponta e tornou-se popular por suas capacidades gráficas, de áudio e de multitarefa. O Amiga proporcionou uma atualização significativa em relação aos computadores de 8 bits, como o Commodore 64, e a plataforma cresceu rapidamente em popularidade entre os entusiastas de computadores. O modelo mais vendido, o Amiga 500, foi lançado em 1987 e se tornou o principal computador doméstico do final da década de 1980 e início da década de 1990 em grande parte da Europa Ocidental."
 system-label_text = "1985"
-system-label_opacity = 1.0
+system-description_text = "O Amiga é uma família de computadores pessoais comercializados pela Commodore nas décadas de 1980 e 1990. O primeiro modelo foi lançado em 1985 como um computador doméstico de ponta e tornou-se popular por suas capacidades gráficas, de áudio e de multitarefa. O Amiga proporcionou uma atualização significativa em relação aos computadores de 8 bits, como o Commodore 64, e a plataforma cresceu rapidamente em popularidade entre os entusiastas de computadores. O modelo mais vendido, o Amiga 500, foi lançado em 1987 e se tornou o principal computador doméstico do final da década de 1980 e início da década de 1990 em grande parte da Europa Ocidental."
 
 [system.amiga600.vars]
 system-carousel-background_fill = "#C171A5FF"
-system-description_text = "O Amiga é uma família de computadores pessoais comercializados pela Commodore nas décadas de 1980 e 1990. O primeiro modelo foi lançado em 1985 como um computador doméstico de ponta e tornou-se popular por suas capacidades gráficas, de áudio e de multitarefa. O Amiga proporcionou uma atualização significativa em relação aos computadores de 8 bits, como o Commodore 64, e a plataforma cresceu rapidamente em popularidade entre os entusiastas de computadores. O modelo mais vendido, o Amiga 500, foi lançado em 1987 e se tornou o principal computador doméstico do final da década de 1980 e início da década de 1990 em grande parte da Europa Ocidental."
 system-label_text = "1985"
-system-label_opacity = 1.0
+system-description_text = "O Amiga é uma família de computadores pessoais comercializados pela Commodore nas décadas de 1980 e 1990. O primeiro modelo foi lançado em 1985 como um computador doméstico de ponta e tornou-se popular por suas capacidades gráficas, de áudio e de multitarefa. O Amiga proporcionou uma atualização significativa em relação aos computadores de 8 bits, como o Commodore 64, e a plataforma cresceu rapidamente em popularidade entre os entusiastas de computadores. O modelo mais vendido, o Amiga 500, foi lançado em 1987 e se tornou o principal computador doméstico do final da década de 1980 e início da década de 1990 em grande parte da Europa Ocidental."
 
 [system.amigacd32.vars]
 system-carousel-background_fill = "#E95535FF"
+system-label_text = "1993"
 system-description_text = 'O Amiga CD32, denominado "CD32" e com o codinome "Spellbound", é o primeiro console de videogame doméstico de 32 bits lançado na Europa Ocidental, Austrália, Canadá e Brasil. Ele foi anunciado pela primeira vez no Science Museum, em Londres, em 16 de julho de 1993, e foi lançado em setembro do mesmo ano. O CD32 usa mídia de CD-ROM e foi desenvolvido pela Commodore, criadora do computador Commodore Amiga. Ele foi baseado no chipset Advanced Graphics Architecture da Commodore e tem especificações semelhantes às do computador Amiga 1200. Usando dispositivos de terceiros, é possível atualizar o CD32 com teclado, unidade de disquete, disco rígido, RAM e mouse, transformando-o no equivalente a um computador pessoal Amiga 1200. Também foi lançado um módulo de descompressão MPEG por hardware para reproduzir Video CD. No período de Natal após seu lançamento, o CD32 foi responsável por 38% de todas as vendas de unidades de CD-ROM no Reino Unido, superando as vendas do Mega-CD; no entanto, logo foi ofuscado por consoles de jogos baseados em CD-ROM de outras empresas e foi descontinuado quando a Commodore entrou em falência.'
-system-label_opacity = 1.0
 
 [system.amstradcpc.vars]
 system-carousel-background_fill = "#517D9FFF"
-system-description_text = "O Amstrad Colour Personal Computer, mais conhecido como Amstrad CPC, é uma série de computadores domésticos de 8 bits projetados pela Amstrad. Os primeiros modelos foram lançados em abril de 1984 na Europa a um preço de varejo que variava de £199 a £299, dependendo do pacote adquirido. Os computadores não foram lançados fora da Europa. A série CPC tinha cinco modelos distintos: CPC464, CPC664, CPC6128, 464plus e 6128plus. Os computadores foram fabricados até uma data não especificada em 1990."
 system-label_text = "1984"
-system-label_opacity = 1.0
+system-description_text = "O Amstrad Colour Personal Computer, mais conhecido como Amstrad CPC, é uma série de computadores domésticos de 8 bits projetados pela Amstrad. Os primeiros modelos foram lançados em abril de 1984 na Europa a um preço de varejo que variava de £199 a £299, dependendo do pacote adquirido. Os computadores não foram lançados fora da Europa. A série CPC tinha cinco modelos distintos: CPC464, CPC664, CPC6128, 464plus e 6128plus. Os computadores foram fabricados até uma data não especificada em 1990."
 
 [system.android.vars]
 system-carousel-background_fill = "#2EC681FF"
-system-description_text = "O Android é um sistema operacional móvel baseado em uma versão modificada do kernel do Linux e em outros softwares de código aberto, projetado principalmente para dispositivos móveis com tela sensível ao toque, como smartphones e tablets. O Android é desenvolvido por um consórcio de desenvolvedores conhecido como Open Handset Alliance, embora sua versão mais usada seja desenvolvida principalmente pelo Google. Ele foi apresentado em novembro de 2007, e o primeiro dispositivo Android comercial, o HTC Dream, foi lançado em setembro de 2008."
 system-label_text = "2008"
-system-label_opacity = 1.0
+system-description_text = "O Android é um sistema operacional móvel baseado em uma versão modificada do kernel do Linux e em outros softwares de código aberto, projetado principalmente para dispositivos móveis com tela sensível ao toque, como smartphones e tablets. O Android é desenvolvido por um consórcio de desenvolvedores conhecido como Open Handset Alliance, embora sua versão mais usada seja desenvolvida principalmente pelo Google. Ele foi apresentado em novembro de 2007, e o primeiro dispositivo Android comercial, o HTC Dream, foi lançado em setembro de 2008."
 
 [system.androidapps.vars]
 system-carousel-background_fill = "#5A9035FF"
-system-description_text = "O Android é um sistema operacional móvel baseado em uma versão modificada do kernel do Linux e em outros softwares de código aberto, projetado principalmente para dispositivos móveis com tela sensível ao toque, como smartphones e tablets. O Android é desenvolvido por um consórcio de desenvolvedores conhecido como Open Handset Alliance, embora sua versão mais usada seja desenvolvida principalmente pelo Google. Ele foi apresentado em novembro de 2007, e o primeiro dispositivo Android comercial, o HTC Dream, foi lançado em setembro de 2008."
 system-label_text = "2008"
-system-label_opacity = 1.0
+system-description_text = "O Android é um sistema operacional móvel baseado em uma versão modificada do kernel do Linux e em outros softwares de código aberto, projetado principalmente para dispositivos móveis com tela sensível ao toque, como smartphones e tablets. O Android é desenvolvido por um consórcio de desenvolvedores conhecido como Open Handset Alliance, embora sua versão mais usada seja desenvolvida principalmente pelo Google. Ele foi apresentado em novembro de 2007, e o primeiro dispositivo Android comercial, o HTC Dream, foi lançado em setembro de 2008."
 
 [system.androidgames.vars]
 system-carousel-background_fill = "#5A9035FF"
-system-description_text = "O Android é um sistema operacional móvel baseado em uma versão modificada do kernel do Linux e em outros softwares de código aberto, projetado principalmente para dispositivos móveis com tela sensível ao toque, como smartphones e tablets. O Android é desenvolvido por um consórcio de desenvolvedores conhecido como Open Handset Alliance, embora sua versão mais usada seja desenvolvida principalmente pelo Google. Ele foi apresentado em novembro de 2007, e o primeiro dispositivo Android comercial, o HTC Dream, foi lançado em setembro de 2008."
 system-label_text = "2008"
-system-label_opacity = 1.0
+system-description_text = "O Android é um sistema operacional móvel baseado em uma versão modificada do kernel do Linux e em outros softwares de código aberto, projetado principalmente para dispositivos móveis com tela sensível ao toque, como smartphones e tablets. O Android é desenvolvido por um consórcio de desenvolvedores conhecido como Open Handset Alliance, embora sua versão mais usada seja desenvolvida principalmente pelo Google. Ele foi apresentado em novembro de 2007, e o primeiro dispositivo Android comercial, o HTC Dream, foi lançado em setembro de 2008."
 
 [system.apple2.vars]
 system-carousel-background_fill = "#1A9EE4FF"
-system-description_text = "Em 1976, os pioneiros da computação Steve Wozniak e Steve Jobs começaram a vender seu computador Apple I em forma de kit para lojas de informática. Um mês depois, Wozniak estava trabalhando em um projeto para uma versão aprimorada, o Apple II. Eles demonstraram um protótipo em dezembro e o apresentaram ao público em abril de 1977. O Apple II deu início ao boom de vendas de computadores pessoais no final da década de 1970 e colocou a Apple na liderança entre os fabricantes de computadores pessoais."
 system-label_text = "1977"
-system-label_opacity = 1.0
+system-description_text = "Em 1976, os pioneiros da computação Steve Wozniak e Steve Jobs começaram a vender seu computador Apple I em forma de kit para lojas de informática. Um mês depois, Wozniak estava trabalhando em um projeto para uma versão aprimorada, o Apple II. Eles demonstraram um protótipo em dezembro e o apresentaram ao público em abril de 1977. O Apple II deu início ao boom de vendas de computadores pessoais no final da década de 1970 e colocou a Apple na liderança entre os fabricantes de computadores pessoais."
 
 [system.apple2gs.vars]
 system-carousel-background_fill = "#4C69D6FF"
-system-description_text = 'O Apple IIGS é um computador pessoal lançado pela Apple Computer em 15 de setembro de 1986, compatível com a série Apple II, mas com recursos comparáveis aos do Atari ST, Commodore Amiga e Macintosh. O "GS" no nome significa "Graphics" (Gráficos) e "Sound" (Som), referindo-se ao seu hardware multimídia aprimorado, especialmente sua síntese de som e música de última geração. A máquina é uma mudança radical em relação a qualquer Apple II anterior, com seu processador de 16 bits, acesso direto a megabytes de RAM e mouse. É o primeiro computador produzido pela Apple a usar uma interface gráfica de usuário colorida (a cor foi introduzida no Macintosh II seis meses depois) e a interface Apple Desktop Bus para teclados, mouses e outros dispositivos de entrada. É o primeiro computador pessoal a vir com um chip de síntese de wavetable integrado, utilizando a tecnologia da Ensoniq.'
 system-label_text = "1986"
-system-label_opacity = 1.0
+system-description_text = 'O Apple IIGS é um computador pessoal lançado pela Apple Computer em 15 de setembro de 1986, compatível com a série Apple II, mas com recursos comparáveis aos do Atari ST, Commodore Amiga e Macintosh. O "GS" no nome significa "Graphics" (Gráficos) e "Sound" (Som), referindo-se ao seu hardware multimídia aprimorado, especialmente sua síntese de som e música de última geração. A máquina é uma mudança radical em relação a qualquer Apple II anterior, com seu processador de 16 bits, acesso direto a megabytes de RAM e mouse. É o primeiro computador produzido pela Apple a usar uma interface gráfica de usuário colorida (a cor foi introduzida no Macintosh II seis meses depois) e a interface Apple Desktop Bus para teclados, mouses e outros dispositivos de entrada. É o primeiro computador pessoal a vir com um chip de síntese de wavetable integrado, utilizando a tecnologia da Ensoniq.'
 
 [system.arcade.vars]
 system-carousel-background_fill = "#5A64BBFF"
-system-description_text = "Um jogo de fliperama ou coin-op é uma máquina de entretenimento operada por moedas, normalmente instalada em estabelecimentos públicos, como restaurantes, bares e fliperamas. A maioria dos jogos de fliperama é composta por videogames, máquinas de pinball, jogos eletromecânicos, jogos de resgate ou merchandisers. Embora as datas exatas sejam debatidas, a era de ouro dos videogames de fliperama é geralmente definida como um período que começou no final da década de 1970 e terminou em meados da década de 1980. Com exceção de um breve ressurgimento no início da década de 1990, o setor de fliperama entrou em declínio no hemisfério ocidental à medida que os consoles de videogame domésticos concorrentes, como o Playstation e o Xbox, aumentaram sua capacidade gráfica e de jogo e diminuíram seu custo."
 system-label_text = "Various"
-system-label_opacity = 1.0
+system-description_text = "Um jogo de fliperama ou coin-op é uma máquina de entretenimento operada por moedas, normalmente instalada em estabelecimentos públicos, como restaurantes, bares e fliperamas. A maioria dos jogos de fliperama é composta por videogames, máquinas de pinball, jogos eletromecânicos, jogos de resgate ou merchandisers. Embora as datas exatas sejam debatidas, a era de ouro dos videogames de fliperama é geralmente definida como um período que começou no final da década de 1970 e terminou em meados da década de 1980. Com exceção de um breve ressurgimento no início da década de 1990, o setor de fliperama entrou em declínio no hemisfério ocidental à medida que os consoles de videogame domésticos concorrentes, como o Playstation e o Xbox, aumentaram sua capacidade gráfica e de jogo e diminuíram seu custo."
 
 [system.arcadia.vars]
 system-carousel-background_fill = "#D59234FF"
-system-description_text = "O Arcadia 2001 é um console de videogame doméstico de 8 bits de segunda geração lançado pela Emerson Radio em maio de 1982 pelo preço de US$ 99, vários meses antes do lançamento do ColecoVision. Ele foi descontinuado apenas 18 meses depois, com um total de 35 jogos lançados. A Emerson licenciou o Arcadia 2001 para a Bandai, que o lançou no Japão. Existem mais de 30 clones do Arcadia 2001."
 system-label_text = "1982"
-system-label_opacity = 1.0
+system-description_text = "O Arcadia 2001 é um console de videogame doméstico de 8 bits de segunda geração lançado pela Emerson Radio em maio de 1982 pelo preço de US$ 99, vários meses antes do lançamento do ColecoVision. Ele foi descontinuado apenas 18 meses depois, com um total de 35 jogos lançados. A Emerson licenciou o Arcadia 2001 para a Bandai, que o lançou no Japão. Existem mais de 30 clones do Arcadia 2001."
 
 [system.archimedes.vars]
 system-carousel-background_fill = "#008CACFF"
-system-description_text = "O Acorn Archimedes é uma família de computadores pessoais projetados pela Acorn Computers de Cambridge, Inglaterra. Os sistemas são baseados nos processadores de arquitetura ARM da própria Acorn e nos sistemas operacionais proprietários Arthur e RISC OS. Os primeiros modelos foram lançados em 1987, e os sistemas da família Archimedes foram vendidos até meados da década de 1990."
 system-label_text = "1987"
-system-label_opacity = 1.0
+system-description_text = "O Acorn Archimedes é uma família de computadores pessoais projetados pela Acorn Computers de Cambridge, Inglaterra. Os sistemas são baseados nos processadores de arquitetura ARM da própria Acorn e nos sistemas operacionais proprietários Arthur e RISC OS. Os primeiros modelos foram lançados em 1987, e os sistemas da família Archimedes foram vendidos até meados da década de 1990."
 
 [system.arduboy.vars]
 system-carousel-background_fill = "#5F459CFF"
-system-description_text = "O Arduboy é um console de jogos portátil com software de código aberto, baseado na plataforma de hardware Arduino."
 system-label_text = "2015"
-system-label_opacity = 1.0
+system-description_text = "O Arduboy é um console de jogos portátil com software de código aberto, baseado na plataforma de hardware Arduino."
 
 [system.astrocade.vars]
 system-carousel-background_fill = "#DC9230FF"
+system-label_text = "1977"
 system-description_text = """
 O Bally Astrocade (também conhecido como Bally Arcade ou inicialmente como Bally ABA-1000) é um console de videogame doméstico de segunda geração e um sistema de computador simples projetado por uma equipe da Midway, na época a divisão de videogames da Bally.
 Ele foi originalmente anunciado como "Bally Home Library Computer" em outubro de 1977 e inicialmente disponibilizado para encomenda pelo correio em dezembro de 1977. Mas, devido a atrasos na produção, as unidades foram lançadas nas lojas em abril de 1978 e sua marca foi alterada para "Bally Professional Arcade".
 
 Ele foi comercializado apenas por um período limitado antes de a Bally decidir sair do mercado. Os direitos foram posteriormente adquiridos por uma empresa terceirizada, que o relançou e o vendeu até por volta de 1984. O Astrocade é particularmente notável por seus recursos gráficos muito poderosos para a época do lançamento e pela dificuldade de acesso a esses recursos."""
-system-label_text = "1977"
-system-label_opacity = 1.0
 
 [system.atari2600.vars]
 system-carousel-background_fill = "#C53A34FF"
-system-description_text = "O Atari Video Computer System (VCS), mais tarde chamado de Atari 2600, é um console de videogame doméstico de segunda geração (1976-1992) desenvolvido e distribuído pela Atari, Inc. Foi lançado em 11 de setembro de 1977 na América do Norte a um preço de varejo de US$ 199. O console foi lançado posteriormente na Europa (1978) e no Japão (1983 - como Atari 2800). O Atari 2600 popularizou o uso de hardware baseado em microprocessador e jogos contidos em cartuchos ROM. O console foi descontinuado em 1º de janeiro de 1992."
 system-label_text = "1977"
-system-label_opacity = 1.0
+system-description_text = "O Atari Video Computer System (VCS), mais tarde chamado de Atari 2600, é um console de videogame doméstico de segunda geração (1976-1992) desenvolvido e distribuído pela Atari, Inc. Foi lançado em 11 de setembro de 1977 na América do Norte a um preço de varejo de US$ 199. O console foi lançado posteriormente na Europa (1978) e no Japão (1983 - como Atari 2800). O Atari 2600 popularizou o uso de hardware baseado em microprocessador e jogos contidos em cartuchos ROM. O console foi descontinuado em 1º de janeiro de 1992."
 
 [system.atari5200.vars]
 system-carousel-background_fill = "#3B589DFF"
-system-description_text = "O Atari 5200 SuperSystem, comumente conhecido como Atari 5200, é um console de videogame de segunda geração (1976-1992) desenvolvido e distribuído pela Atari, Inc. Foi lançado em novembro de 1982 na América do Norte a um preço de varejo de US$ 269. Não foi lançado fora da América do Norte. O hardware interno do 5200 era quase idêntico ao dos computadores de 8 bits da Atari, mas ele vinha com um controle inovador com um joystick não centralizado de 360 graus com um teclado numérico e botões de início, pausa e reinicialização. O console foi descontinuado em 21 de maio de 1984."
 system-label_text = "1982"
-system-label_opacity = 1.0
+system-description_text = "O Atari 5200 SuperSystem, comumente conhecido como Atari 5200, é um console de videogame de segunda geração (1976-1992) desenvolvido e distribuído pela Atari, Inc. Foi lançado em novembro de 1982 na América do Norte a um preço de varejo de US$ 269. Não foi lançado fora da América do Norte. O hardware interno do 5200 era quase idêntico ao dos computadores de 8 bits da Atari, mas ele vinha com um controle inovador com um joystick não centralizado de 360 graus com um teclado numérico e botões de início, pausa e reinicialização. O console foi descontinuado em 21 de maio de 1984."
 
 [system.atari7800.vars]
 system-carousel-background_fill = "#2777CCFF"
-system-description_text = "O Atari 7800 Pro System, comumente conhecido como Atari 7800, é um console de videogame de terceira geração (1983-2003) desenvolvido e distribuído pela Atari Corporation. Foi lançado em maio de 1986 na América do Norte a um preço de varejo de US$ 79,95. O console foi lançado posteriormente na Europa (1987). O 7800 é considerado um dos primeiros consoles compatíveis com versões anteriores, pois podia jogar jogos do Atari 2600 sem o uso de módulos adicionais. O console foi descontinuado em 1º de janeiro de 1992."
 system-label_text = "1986"
-system-label_opacity = 1.0
+system-description_text = "O Atari 7800 Pro System, comumente conhecido como Atari 7800, é um console de videogame de terceira geração (1983-2003) desenvolvido e distribuído pela Atari Corporation. Foi lançado em maio de 1986 na América do Norte a um preço de varejo de US$ 79,95. O console foi lançado posteriormente na Europa (1987). O 7800 é considerado um dos primeiros consoles compatíveis com versões anteriores, pois podia jogar jogos do Atari 2600 sem o uso de módulos adicionais. O console foi descontinuado em 1º de janeiro de 1992."
 
 [system.atari800.vars]
 system-carousel-background_fill = "#D1923DFF"
+system-label_text = "1979"
 system-description_text = """
 A família Atari de 8 bits é uma série de computadores domésticos de 8 bits lançada pela Atari, Inc. em 1979 como Atari 400 e Atari 800 e fabricada até 1992. Todas as máquinas da família são tecnicamente semelhantes e diferem principalmente na embalagem. Elas se baseiam na CPU MOS Technology 6502, que funciona a 1,79 MHz, e foram os primeiros computadores domésticos projetados com chips coprocessadores personalizados. Essa arquitetura permitiu gráficos e sons mais avançados do que os das máquinas contemporâneas, e os jogos foram uma grande atração. O simulador de combate espacial em primeira pessoa Star Raiders é considerado o aplicativo matador da plataforma. Os sistemas foram lançados com periféricos plug and play usando o barramento serial Atari SIO, um análogo inicial do USB.
 
 Inicialmente, o Atari 400 custava quase metade do preço do Atari 800. Em vez do teclado de tamanho normal do 800, o 400 tem um painel sensível à pressão. O 800 tem um segundo slot de cartucho e um gabinete maior que permite atualizações de RAM para 48K. Ambos os modelos foram substituídos pela série XL em 1983 e, depois que a empresa foi vendida e restabelecida como Atari Corporation, pelos modelos XE em 1985. O XL e o XE são mais leves e têm o Atari BASIC integrado e 2 portas de joystick em vez de 4. O 130XE aumentou a memória para 128 KB de RAM comutada por banco."""
-system-label_text = "1979"
-system-label_opacity = 1.0
 
 [system.atarijaguar.vars]
 system-carousel-background_fill = "#DA493BFF"
+system-label_text = "1993"
 system-description_text = "O Atari Jaguar é um console de videogame de quinta geração (1993-2005) desenvolvido e distribuído pela Atari Corporation. Foi lançado em novembro de 1993 na América do Norte a um preço de varejo de US$ 249,99. O console foi lançado posteriormente na Europa (1994), Austrália (1994) e Japão (1994). O Jaguar foi comercializado como sendo o primeiro console de videogame de 64 bits; no entanto, essa afirmação foi amplamente criticada. O console foi descontinuado no início de 1996, possivelmente no momento da venda da empresa em 8 de abril de 1996."
-system-label_opacity = 1.0
 
 [system.atarijaguarcd.vars]
 system-carousel-background_fill = "#DA493BFF"
-system-description_text = "O Atari Jaguar CD é um periférico de CD-ROM de quinta geração (1993-2005) para o console de videogame Atari Jaguar, desenvolvido e distribuído pela Atari Corporation. Foi lançado em setembro de 1995 na América do Norte a um preço de varejo de US$ 149,95. O periférico também foi lançado na Europa (1995). A unidade de CD do Jaguar contava com uma unidade de velocidade dupla (2×) e seu próprio slot de cartucho para permitir a reprodução de jogos em cartucho sem remover a unidade de CD. O periférico foi descontinuado no início de 1996, possivelmente no momento da venda da empresa em 8 de abril de 1996."
 system-label_text = "1995"
-system-label_opacity = 1.0
+system-description_text = "O Atari Jaguar CD é um periférico de CD-ROM de quinta geração (1993-2005) para o console de videogame Atari Jaguar, desenvolvido e distribuído pela Atari Corporation. Foi lançado em setembro de 1995 na América do Norte a um preço de varejo de US$ 149,95. O periférico também foi lançado na Europa (1995). A unidade de CD do Jaguar contava com uma unidade de velocidade dupla (2×) e seu próprio slot de cartucho para permitir a reprodução de jogos em cartucho sem remover a unidade de CD. O periférico foi descontinuado no início de 1996, possivelmente no momento da venda da empresa em 8 de abril de 1996."
 
 [system.atarilynx.vars]
 system-carousel-background_fill = "#EA9830FF"
-system-description_text = "O Atari Lynx, geralmente chamado apenas de Lynx, é um console de videogame portátil de quarta geração (1987-2004) desenvolvido em parceria com a Epyx, Inc. e distribuído pela Atari Corporation. Foi lançado em setembro de 1989 na América do Norte a um preço de varejo de US$ 149,95. O console portátil também foi lançado na Europa (1990) e no Japão (1990). O Lynx foi o primeiro jogo eletrônico portátil do mundo com uma tela LCD colorida. O console foi descontinuado no início de 1996, possivelmente no momento da venda da empresa em 8 de abril de 1996."
 system-label_text = "1989"
-system-label_opacity = 1.0
+system-description_text = "O Atari Lynx, geralmente chamado apenas de Lynx, é um console de videogame portátil de quarta geração (1987-2004) desenvolvido em parceria com a Epyx, Inc. e distribuído pela Atari Corporation. Foi lançado em setembro de 1989 na América do Norte a um preço de varejo de US$ 149,95. O console portátil também foi lançado na Europa (1990) e no Japão (1990). O Lynx foi o primeiro jogo eletrônico portátil do mundo com uma tela LCD colorida. O console foi descontinuado no início de 1996, possivelmente no momento da venda da empresa em 8 de abril de 1996."
 
 [system.atarist.vars]
 system-carousel-background_fill = "#007DD6FF"
+system-label_text = "1985"
 system-description_text = """
 O Atari ST é uma linha de computadores domésticos da Atari Corporation e o sucessor da família Atari de 8 bits. O modelo inicial, o 520ST, teve lançamento limitado em abril-junho de 1985 e foi amplamente disponibilizado em julho. O 520ST é o primeiro computador pessoal a vir com uma GUI colorida com bitmap, usando uma versão do GEM da Digital Research, lançado em fevereiro de 1985. O 1040ST, lançado em 1986, é o primeiro computador pessoal a ser fornecido com um megabyte de RAM na configuração básica e também o primeiro com um custo por kilobyte inferior a US$ 1.
 
 O Atari ST faz parte de uma geração de computadores domésticos de meados da década de 1980 com processadores de 16 ou 32 bits, 256 KB ou mais de RAM e interfaces gráficas de usuário controladas por mouse. Essa geração inclui o Macintosh, o Amiga, o Apple IIGS e, em alguns mercados, o Acorn Archimedes. "ST" significa oficialmente "Sixteen/Thirty-two" (dezesseis/trinta e dois), que se refere ao barramento externo de 16 bits do Motorola 68000 e aos componentes internos de 32 bits.
 
 O ST era vendido com o monitor colorido da Atari ou com o monitor monocromático, mais barato. Os modos gráficos coloridos do sistema só estão disponíveis no primeiro, enquanto o modo de resolução mais alta precisa do monitor monocromático."""
-system-label_text = "1985"
-system-label_opacity = 1.0
 
 [system.atarixe.vars]
 system-carousel-background_fill = "#2F7BC7FF"
-system-description_text = "O Atari XE Video Game System (Atari XEGS) é um redesenho industrial do computador doméstico Atari 65XE e o modelo final da família Atari de 8 bits. Foi lançado pela Atari Corporation em 1987 e comercializado como um console de videogame doméstico, juntamente com o Nintendo Entertainment System, o Master System da Sega e o Atari 7800 da própria Atari. O XEGS é compatível com o hardware e o software existentes da família Atari de 8 bits. Sem o teclado, o sistema funciona como um console de jogos autônomo. Com o teclado, ele é inicializado de forma idêntica aos computadores Atari XE. A Atari embalou o XEGS como um conjunto básico composto apenas pelo console e joystick, e como um conjunto de luxo composto pelo console, teclado, joystick CX40 e pistola de luz XG-1."
 system-label_text = "1987"
-system-label_opacity = 1.0
+system-description_text = "O Atari XE Video Game System (Atari XEGS) é um redesenho industrial do computador doméstico Atari 65XE e o modelo final da família Atari de 8 bits. Foi lançado pela Atari Corporation em 1987 e comercializado como um console de videogame doméstico, juntamente com o Nintendo Entertainment System, o Master System da Sega e o Atari 7800 da própria Atari. O XEGS é compatível com o hardware e o software existentes da família Atari de 8 bits. Sem o teclado, o sistema funciona como um console de jogos autônomo. Com o teclado, ele é inicializado de forma idêntica aos computadores Atari XE. A Atari embalou o XEGS como um conjunto básico composto apenas pelo console e joystick, e como um conjunto de luxo composto pelo console, teclado, joystick CX40 e pistola de luz XG-1."
 
 [system.atomiswave.vars]
 system-carousel-background_fill = "#31AC73FF"
-system-description_text = 'O Atomiswave é uma placa e um gabinete de sistema de arcade personalizados da Sammy Corporation. Ele é baseado na placa de sistema NAOMI da Sega (portanto, é comum ver o logotipo "Sega" na tela de inicialização). O Atomiswave usa cartuchos de jogos intercambiáveis e o painel de controle do gabinete pode ser facilmente trocado por diferentes conjuntos de controles, incluindo joysticks duplos, pistolas de luz duplas e um volante. Com a aposentadoria do antigo sistema Neo Geo MVS, a SNK Playmore escolheu o Atomiswave como seu próximo sistema para desenvolver jogos. Em um contrato com a Sammy, a SNK Playmore concordou em desenvolver cinco jogos para o sistema Atomiswave. Metal Slug 6 foi o quinto jogo da SNK Playmore para o Atomiswave, depois do qual a SNK passou a usar uma placa de fliperama Taito Type X2.'
 system-label_text = "2003"
-system-label_opacity = 1.0
+system-description_text = 'O Atomiswave é uma placa e um gabinete de sistema de arcade personalizados da Sammy Corporation. Ele é baseado na placa de sistema NAOMI da Sega (portanto, é comum ver o logotipo "Sega" na tela de inicialização). O Atomiswave usa cartuchos de jogos intercambiáveis e o painel de controle do gabinete pode ser facilmente trocado por diferentes conjuntos de controles, incluindo joysticks duplos, pistolas de luz duplas e um volante. Com a aposentadoria do antigo sistema Neo Geo MVS, a SNK Playmore escolheu o Atomiswave como seu próximo sistema para desenvolver jogos. Em um contrato com a Sammy, a SNK Playmore concordou em desenvolver cinco jogos para o sistema Atomiswave. Metal Slug 6 foi o quinto jogo da SNK Playmore para o Atomiswave, depois do qual a SNK passou a usar uma placa de fliperama Taito Type X2.'
 
 [system.auto-allgames.vars]
+system-label_text = "Coleção"
 system-description_text = "Visualize e jogue todos os jogos de toda a sua biblioteca."
-system-label_text = "Various"
-system-label_opacity = 1.0
 
 [system.auto-favorites.vars]
+system-label_text = "Coleção"
 system-description_text = "Visualize e jogue seus jogos favoritos em toda a biblioteca."
-system-label_text = "Various"
-system-label_opacity = 1.0
 
 [system.auto-lastplayed.vars]
+system-label_text = "Coleção"
 system-description_text = "Veja seus jogos jogados recentemente em toda a biblioteca."
-system-label_text = "Various"
-system-label_opacity = 1.0
 
 [system.bbcmicro.vars]
 system-carousel-background_fill = "#5B6559FF"
-system-description_text = "O Sistema de Microcomputadores da British Broadcasting Corporation, Sistema de Microcomputadores da BBC, ou mais conhecido como BBC Micro, é uma série de microcomputadores projetados pela Acorn Computers Ltd. e distribuídos pela BBC. Os primeiros modelos foram lançados em dezembro de 1981 na Europa por £235 ou £335, dependendo do modelo. Os computadores também foram lançados na América do Norte (1983). Os computadores foram projetados com ênfase na educação e eram mais robustos do que os de outras marcas. Os computadores foram fabricados até uma data não especificada em 1994."
 system-label_text = "1981"
-system-label_opacity = 1.0
+system-description_text = "O Sistema de Microcomputadores da British Broadcasting Corporation, Sistema de Microcomputadores da BBC, ou mais conhecido como BBC Micro, é uma série de microcomputadores projetados pela Acorn Computers Ltd. e distribuídos pela BBC. Os primeiros modelos foram lançados em dezembro de 1981 na Europa por £235 ou £335, dependendo do modelo. Os computadores também foram lançados na América do Norte (1983). Os computadores foram projetados com ênfase na educação e eram mais robustos do que os de outras marcas. Os computadores foram fabricados até uma data não especificada em 1994."
 
 [system.c64.vars]
 system-carousel-background_fill = "#0A58B2FF"
-system-description_text = "O Commodore 64 é um computador doméstico de 8 bits lançado em janeiro de 1982 pela Commodore International. Ele está listado no Guinness World Records como o modelo de computador individual mais vendido de todos os tempos, com estimativas independentes que colocam o número de unidades vendidas entre 10 e 17 milhões. A produção em volume começou no início de 1982, sendo comercializado em agosto por US$ 595 (equivalente a US$ 1.461 em 2015). Precedido pelo Commodore VIC-20 e pelo Commodore PET, o C64 recebeu seu nome devido aos 64 kilobytes (65.536 bytes) de RAM. Ele tinha especificações gráficas e de som superiores às de outros sistemas anteriores, como o Apple II e o Atari 800, com sprites multicoloridos e um processador de som mais avançado."
 system-label_text = "1982"
-system-label_opacity = 1.0
+system-description_text = "O Commodore 64 é um computador doméstico de 8 bits lançado em janeiro de 1982 pela Commodore International. Ele está listado no Guinness World Records como o modelo de computador individual mais vendido de todos os tempos, com estimativas independentes que colocam o número de unidades vendidas entre 10 e 17 milhões. A produção em volume começou no início de 1982, sendo comercializado em agosto por US$ 595 (equivalente a US$ 1.461 em 2015). Precedido pelo Commodore VIC-20 e pelo Commodore PET, o C64 recebeu seu nome devido aos 64 kilobytes (65.536 bytes) de RAM. Ele tinha especificações gráficas e de som superiores às de outros sistemas anteriores, como o Apple II e o Atari 800, com sprites multicoloridos e um processador de som mais avançado."
 
 [system.cavestory.vars]
 system-carousel-background_fill = "#CE413EFF"
-system-description_text = 'Cave Story, originalmente lançado como Dōkutsu Monogatari, é um jogo de plataforma e aventura Metroidvania de 2004 para Microsoft Windows. Ele foi desenvolvido ao longo de cinco anos pelo desenvolvedor independente japonês Daisuke "Pixel" Amaya em seu tempo livre. Cave Story apresenta mecânica de plataforma 2D e lembra os jogos que Amaya jogou em sua juventude, como Metroid e Castlevania. Depois de seu lançamento inicial, publicado por conta própria, o jogo ganhou popularidade lentamente na Internet. Ele foi amplamente aclamado pela crítica por muitos aspectos refinados de seu design, como personagens atraentes, cenário, história e jogabilidade. Cave Story é considerado por muitos como o jogo indie por excelência devido à sua equipe de desenvolvimento de uma só pessoa e à sua influência no mundo dos videogames. O NXENGINE é um clone/reescrita de código aberto completo da obra-prima de plataforma de salto e corrida Doukutsu Monogatari (também conhecido como Cave Story)'
 system-label_text = "2004"
-system-label_opacity = 1.0
+system-description_text = 'Cave Story, originalmente lançado como Dōkutsu Monogatari, é um jogo de plataforma e aventura Metroidvania de 2004 para Microsoft Windows. Ele foi desenvolvido ao longo de cinco anos pelo desenvolvedor independente japonês Daisuke "Pixel" Amaya em seu tempo livre. Cave Story apresenta mecânica de plataforma 2D e lembra os jogos que Amaya jogou em sua juventude, como Metroid e Castlevania. Depois de seu lançamento inicial, publicado por conta própria, o jogo ganhou popularidade lentamente na Internet. Ele foi amplamente aclamado pela crítica por muitos aspectos refinados de seu design, como personagens atraentes, cenário, história e jogabilidade. Cave Story é considerado por muitos como o jogo indie por excelência devido à sua equipe de desenvolvimento de uma só pessoa e à sua influência no mundo dos videogames. O NXENGINE é um clone/reescrita de código aberto completo da obra-prima de plataforma de salto e corrida Doukutsu Monogatari (também conhecido como Cave Story)'
 
 [system.cdimono1.vars]
 system-carousel-background_fill = "#C47CA6FF"
-system-description_text = "O Philips CD-i (Compact Disc Interactive) é um CD player multimídia interativo desenvolvido e comercializado pela Royal Philips Electronics N.V. Essa categoria de dispositivo foi criada para oferecer mais funcionalidade do que um CD player de áudio ou um console de jogos, mas a um preço mais baixo do que um computador pessoal com unidade de CD-ROM na época. A economia de custos deveu-se à falta de um disco rígido, unidade de disquete, teclado, mouse, monitor (foi usada uma televisão padrão) e menos software de sistema operacional. Além de jogos, foram produzidos títulos de referência educacionais e multimídia, como enciclopédias interativas, visitas a museus etc., antes da disseminação do acesso público à Internet. Os concorrentes eram o Tandy VIS e o Commodore CDTV. Visto como um console de jogos, o formato CD-i provou ser um fracasso comercial. A empresa perdeu quase um bilhão de dólares em todo o projeto. O fracasso do CD-i fez com que a Philips deixasse o setor de videogames depois que ele foi descontinuado. O CD-i também é um dos primeiros consoles a implementar recursos de Internet, incluindo assinaturas, navegação na Web, download, e-mail e jogos on-line. Isso foi facilitado pelo uso de um modem de hardware adicional que a Philips lançou em 1996."
 system-label_text = "1991"
-system-label_opacity = 1.0
+system-description_text = "O Philips CD-i (Compact Disc Interactive) é um CD player multimídia interativo desenvolvido e comercializado pela Royal Philips Electronics N.V. Essa categoria de dispositivo foi criada para oferecer mais funcionalidade do que um CD player de áudio ou um console de jogos, mas a um preço mais baixo do que um computador pessoal com unidade de CD-ROM na época. A economia de custos deveu-se à falta de um disco rígido, unidade de disquete, teclado, mouse, monitor (foi usada uma televisão padrão) e menos software de sistema operacional. Além de jogos, foram produzidos títulos de referência educacionais e multimídia, como enciclopédias interativas, visitas a museus etc., antes da disseminação do acesso público à Internet. Os concorrentes eram o Tandy VIS e o Commodore CDTV. Visto como um console de jogos, o formato CD-i provou ser um fracasso comercial. A empresa perdeu quase um bilhão de dólares em todo o projeto. O fracasso do CD-i fez com que a Philips deixasse o setor de videogames depois que ele foi descontinuado. O CD-i também é um dos primeiros consoles a implementar recursos de Internet, incluindo assinaturas, navegação na Web, download, e-mail e jogos on-line. Isso foi facilitado pelo uso de um modem de hardware adicional que a Philips lançou em 1996."
 
 [system.cdtv.vars]
 system-carousel-background_fill = "#7865BEFF"
-system-description_text = 'A CDTV (um acrônimo para "Commodore Dynamic Total Vision", um acrônimo de um acrônimo para "Compact Disc Television", o que lhe confere um duplo significado) é uma plataforma multimídia desenvolvida pela Commodore International e lançada em março de 1991. A CDTV foi concebida como um aparelho de mídia e não como um computador pessoal.'
 system-label_text = "1991"
-system-label_opacity = 1.0
+system-description_text = 'A CDTV (um acrônimo para "Commodore Dynamic Total Vision", um acrônimo de um acrônimo para "Compact Disc Television", o que lhe confere um duplo significado) é uma plataforma multimídia desenvolvida pela Commodore International e lançada em março de 1991. A CDTV foi concebida como um aparelho de mídia e não como um computador pessoal.'
 
 [system.chailove.vars]
 system-carousel-background_fill = "#26AAE0FF"
-system-description_text = "O ChaiLove é uma estrutura incrível que você pode usar para criar jogos 2D em ChaiScript. Ele é gratuito, de código aberto e funciona no Windows, Mac OS X, Linux, Android e ARM por meio da libretro/RetroArch."
 system-label_text = "2017"
-system-label_opacity = 1.0
+system-description_text = "O ChaiLove é uma estrutura incrível que você pode usar para criar jogos 2D em ChaiScript. Ele é gratuito, de código aberto e funciona no Windows, Mac OS X, Linux, Android e ARM por meio da libretro/RetroArch."
 
 [system.channelf.vars]
 system-carousel-background_fill = "#D19617FF"
-system-description_text = "O Fairchild Channel F é um console de videogame doméstico lançado pela Fairchild Semiconductor em novembro de 1976.It has the distinction of being the first programmable ROM cartridge–based video game console, and the first console to use a microprocessor. It was launched as the Video Entertainment System, or VES, but when Atari released their VCS the next year, Fairchild renamed it's machine."
 system-label_text = "1976"
-system-label_opacity = 1.0
+system-description_text = "O Fairchild Channel F é um console de videogame doméstico lançado pela Fairchild Semiconductor em novembro de 1976.It has the distinction of being the first programmable ROM cartridge–based video game console, and the first console to use a microprocessor. It was launched as the Video Entertainment System, or VES, but when Atari released their VCS the next year, Fairchild renamed it's machine."
 
 [system.coco.vars]
 system-carousel-background_fill = "#D1AA41FF"
-system-description_text = "O RadioShack TRS-80 Color Computer, posteriormente comercializado como Tandy Color Computer e às vezes apelidado de CoCo, é uma linha de computadores domésticos desenvolvida e vendida pela Tandy Corporation. Apesar de compartilhar o nome com o TRS-80 anterior, o Color Computer é um sistema completamente diferente e incompatível, além de ser radicalmente diferente em termos de design e compatibilidade com seu processador Motorola 6809E, em vez do Zilog Z80, com o qual os modelos anteriores eram construídos."
 system-label_text = "1980"
-system-label_opacity = 1.0
+system-description_text = "O RadioShack TRS-80 Color Computer, posteriormente comercializado como Tandy Color Computer e às vezes apelidado de CoCo, é uma linha de computadores domésticos desenvolvida e vendida pela Tandy Corporation. Apesar de compartilhar o nome com o TRS-80 anterior, o Color Computer é um sistema completamente diferente e incompatível, além de ser radicalmente diferente em termos de design e compatibilidade com seu processador Motorola 6809E, em vez do Zilog Z80, com o qual os modelos anteriores eram construídos."
 
 [system.colecovision.vars]
 system-carousel-background_fill = "#E9663EFF"
-system-description_text = "O ColecoVision é um console de videogame doméstico de segunda geração (1976-1992) desenvolvido e distribuído pela Coleco Industries. Foi lançado em agosto de 1982 na América do Norte a um preço de varejo de US$ 175. O console foi lançado posteriormente na Europa (1983). O ColecoVision oferecia uma experiência mais próxima dos jogos de fliperama do que seus concorrentes na época. O console foi descontinuado em meados de 1985."
 system-label_text = "1982"
-system-label_opacity = 1.0
+system-description_text = "O ColecoVision é um console de videogame doméstico de segunda geração (1976-1992) desenvolvido e distribuído pela Coleco Industries. Foi lançado em agosto de 1982 na América do Norte a um preço de varejo de US$ 175. O console foi lançado posteriormente na Europa (1983). O ColecoVision oferecia uma experiência mais próxima dos jogos de fliperama do que seus concorrentes na época. O console foi descontinuado em meados de 1985."
 
 [system.completed.vars]
+system-label_text = "Coleção"
+system-name_opacity = 0.0
 system-description_text = "Mantenha o controle dos jogos que você terminou."
-system-label_text = "Various"
-system-label_opacity = 1.0
 
 [system.consolearcade.vars]
 system-carousel-background_fill = "#5B60B7FF"
-system-description_text = "Embora as placas de fliperama tenham sido tradicionalmente projetadas de forma personalizada, houve uma série de sistemas que foram baseados em plataformas de console doméstico. A primeira placa desse tipo foi o Nintendo VS. System, baseado no Famicom e lançado em 1984. A última placa baseada em console foi a Namco System 369, lançada em 2011 e baseada no Sony PlayStation 3."
 system-label_text = "Various"
-system-label_opacity = 1.0
+system-description_text = "Embora as placas de fliperama tenham sido tradicionalmente projetadas de forma personalizada, houve uma série de sistemas que foram baseados em plataformas de console doméstico. A primeira placa desse tipo foi o Nintendo VS. System, baseado no Famicom e lançado em 1984. A última placa baseada em console foi a Namco System 369, lançada em 2011 e baseada no Sony PlayStation 3."
 
 [system.cps.vars]
 system-carousel-background_fill = "#F1CB47FF"
+system-label_text = "1988"
 system-description_text = """
 O CP System (CPシステム, shīpī shisutemu, CPS para abreviar) é uma placa de sistema de fliperama desenvolvida pela Capcom que executava softwares de jogos armazenados em placas filhas removíveis. Mais de duas dúzias de títulos de arcade foram lançados para a CPS-1, antes que a Capcom transferisse o desenvolvimento de jogos para seu sucessor, o CP System II.
 
 Entre os 33 títulos lançados para o CP System original estavam Street Fighter II: The World Warrior e suas duas primeiras continuações, Street Fighter II: Champion Edition e Street Fighter II: Hyper Fighting."""
-system-label_text = "1988"
-system-label_opacity = 1.0
 
 [system.cps1.vars]
 system-carousel-background_fill = "#F1CB47FF"
+system-label_text = "1988"
 system-description_text = """
 O CP System (CPシステム, shīpī shisutemu, CPS para abreviar) é uma placa de sistema de fliperama desenvolvida pela Capcom que executava softwares de jogos armazenados em placas filhas removíveis. Mais de duas dúzias de títulos de arcade foram lançados para a CPS-1, antes que a Capcom transferisse o desenvolvimento de jogos para seu sucessor, o CP System II.
 
 Entre os 33 títulos lançados para o CP System original estavam Street Fighter II: The World Warrior e suas duas primeiras continuações, Street Fighter II: Champion Edition e Street Fighter II: Hyper Fighting."""
-system-label_text = "1988"
-system-label_opacity = 1.0
 
 [system.cps2.vars]
 system-carousel-background_fill = "#F1CB47FF"
+system-label_text = "1993"
 system-description_text = "O CP System II (CPシステムII, shīpī shisutemu tsū) ou CPS-2 é uma placa de sistema de arcade que a Capcom usou pela primeira vez em 1993 para o Super Street Fighter II. Foi a sucessora do hardware de arcade anterior CP System e Capcom Power System Changer e foi sucedida pelo hardware CP System III em 1996, do qual a CPS-2 sobreviveria por mais de quatro anos. O sistema de arcade teve novos lançamentos até o final de 2003, terminando com Hyper Street Fighter II."
-system-label_opacity = 1.0
 
 [system.cps3.vars]
 system-carousel-background_fill = "#EFCB47FF"
-system-description_text = "O CP System III (CPシステムIII, shīpī shisutemu surī) ou CPS-3 é uma placa de sistema de arcade que foi usada pela primeira vez pela Capcom em 1996 com o jogo de arcade Red Earth. Foi a segunda sucessora do hardware de arcade CP System, depois da CP System II. Seria a última placa de sistema proprietária que a Capcom produziria antes de passar para a plataforma Naomi, baseada no Dreamcast."
 system-label_text = "1996"
-system-label_opacity = 1.0
+system-description_text = "O CP System III (CPシステムIII, shīpī shisutemu surī) ou CPS-3 é uma placa de sistema de arcade que foi usada pela primeira vez pela Capcom em 1996 com o jogo de arcade Red Earth. Foi a segunda sucessora do hardware de arcade CP System, depois da CP System II. Seria a última placa de sistema proprietária que a Capcom produziria antes de passar para a plataforma Naomi, baseada no Dreamcast."
 
 [system.crvision.vars]
 system-carousel-background_fill = "#D59234FF"
-system-description_text = "O Video Technology CreatiVision é um console híbrido de computador e videogame doméstico apresentado pela VTech em 1981 e lançado em 1982 durante a segunda geração de consoles de videogame. Ele foi construído pela empresa finlandesa Salora. Custava US$ 295 dólares australianos. O conceito da unidade híbrida era semelhante ao de computadores como o APF Imagination Machine, o antigo VideoBrain Family Computer e, em menor escala, o console de jogos Intellivision e o computador Coleco Adam, que anteciparam a tendência de os consoles de videogame se tornarem mais parecidos com computadores de baixo custo. Ele foi descontinuado em 1986."
 system-label_text = "1982"
-system-label_opacity = 1.0
+system-description_text = "O Video Technology CreatiVision é um console híbrido de computador e videogame doméstico apresentado pela VTech em 1981 e lançado em 1982 durante a segunda geração de consoles de videogame. Ele foi construído pela empresa finlandesa Salora. Custava US$ 295 dólares australianos. O conceito da unidade híbrida era semelhante ao de computadores como o APF Imagination Machine, o antigo VideoBrain Family Computer e, em menor escala, o console de jogos Intellivision e o computador Coleco Adam, que anteciparam a tendência de os consoles de videogame se tornarem mais parecidos com computadores de baixo custo. Ele foi descontinuado em 1986."
 
 [system.custom-collections.vars]
+system-label_text = "Coleção"
 system-description_text = "Organize seus jogos em coleções personalizadas."
-system-label_text = "Various"
-system-label_opacity = 1.0
+custom-collection-name_opacity = 1.0
 
 [system.daphne.vars]
 system-carousel-background_fill = "#FFBD23FF"
-system-description_text = """O Daphne é um aplicativo emulador de arcade que emula uma variedade de videogames de laserdisc com a intenção de preservar esses jogos e tornar a experiência de jogo o mais fiel possível aos originais. O desenvolvedor chama o Daphne de "First Ever Multiple Arcade Laserdisc Emulator" ("FEMALE"). Seu nome deriva da Princesa Daphne, a heroína de Dragon's Lair."""
 system-label_text = "2007"
-system-label_opacity = 1.0
+system-description_text = """O Daphne é um aplicativo emulador de arcade que emula uma variedade de videogames de laserdisc com a intenção de preservar esses jogos e tornar a experiência de jogo o mais fiel possível aos originais. O desenvolvedor chama o Daphne de "First Ever Multiple Arcade Laserdisc Emulator" ("FEMALE"). Seu nome deriva da Princesa Daphne, a heroína de Dragon's Lair."""
 
 [system.desktop.vars]
 system-carousel-background_fill = "#39B1DEFF"
-system-description_text = "Exibir e executar os atalhos da área de trabalho"
 system-label_text = "Various"
-system-label_opacity = 1.0
+system-description_text = "Exibir e executar os atalhos da área de trabalho"
 
 [system.doom.vars]
 system-carousel-background_fill = "#A11321FF"
+system-label_text = "1993"
 system-description_text = "Doom é um jogo de tiro em primeira pessoa (FPS) de 1993 desenvolvido pela id Software para MS-DOS. Os jogadores assumem o papel de um fuzileiro espacial, popularmente conhecido como Doomguy, lutando contra hordas de demônios invasores do inferno. A id começou a desenvolver Doom após o lançamento de seu FPS anterior, Wolfenstein 3D (1992)."
-system-label_opacity = 1.0
 
 [system.dos.vars]
 system-carousel-background_fill = "#2D61C1FF"
-system-description_text = "O MS-DOS, abreviação de Microsoft Disk Operating System, foi um sistema operacional para computadores pessoais baseados em x86, desenvolvido principalmente pela Microsoft. Era o membro mais comumente usado da família DOS de sistemas operacionais e foi o principal sistema operacional para computadores pessoais compatíveis com IBM PC durante a década de 1980 até meados da década de 1990, quando foi gradualmente substituído por sistemas operacionais que ofereciam uma interface gráfica do usuário (GUI), em várias gerações do sistema operacional Microsoft Windows."
 system-label_text = "1981"
-system-label_opacity = 1.0
+system-description_text = "O MS-DOS, abreviação de Microsoft Disk Operating System, foi um sistema operacional para computadores pessoais baseados em x86, desenvolvido principalmente pela Microsoft. Era o membro mais comumente usado da família DOS de sistemas operacionais e foi o principal sistema operacional para computadores pessoais compatíveis com IBM PC durante a década de 1980 até meados da década de 1990, quando foi gradualmente substituído por sistemas operacionais que ofereciam uma interface gráfica do usuário (GUI), em várias gerações do sistema operacional Microsoft Windows."
 
 [system.dragon32.vars]
 system-carousel-background_fill = "#309496FF"
+system-label_text = "1982"
 system-description_text = """
 O Dragon 32 e o Dragon 64 são computadores domésticos criados na década de 1980. Os Dragons são muito parecidos com o TRS-80 Color Computer e foram produzidos para o mercado europeu pela Dragon Data, Ltd., inicialmente em Swansea, País de Gales, antes de se mudar para Port Talbot, País de Gales (até 1984) e pela Eurohard S.A. em Casar de Cáceres, Espanha (de 1984 a 1987), e para o mercado dos EUA pela Tano de New Orleans, Louisiana.
 
 Os números dos modelos refletem a principal diferença entre as duas máquinas, que têm 32 e 64 kilobytes (32.768 e 65.536 bytes) de RAM, respectivamente."""
-system-label_text = "1982"
-system-label_opacity = 1.0
 
 [system.dreamcast.vars]
 system-carousel-background_fill = "#497ED9FF"
+system-label_text = "1998"
 system-description_text = """
 O Dreamcast é um console de videogame doméstico lançado pela Sega em 27 de novembro de 1998 no Japão, em 9 de setembro de 1999 na América do Norte e em 14 de outubro de 1999 na Europa. Ele foi o primeiro da sexta geração de consoles de videogame, precedendo o PlayStation 2 da Sony, o GameCube da Nintendo e o Xbox da Microsoft. O Dreamcast foi o último console doméstico da Sega, marcando o fim dos dezoito anos da empresa no mercado de consoles.
 
 Em contraste com o hardware caro do fracassado Sega Saturn, o Dreamcast foi projetado para reduzir os custos com componentes "prontos para uso", incluindo uma CPU Hitachi SH-4 e uma GPU NEC PowerVR2. Lançado no Japão com uma recepção moderada, o Dreamcast teve um lançamento bem-sucedido nos EUA, apoiado por uma grande campanha de marketing, mas o interesse pelo sistema diminuiu constantemente à medida que a Sony criava um hype para o futuro PlayStation 2. As vendas não atenderam às expectativas da Sega, apesar de vários cortes de preços, e a empresa continuou a sofrer perdas financeiras significativas. Após uma mudança na liderança, a Sega descontinuou o Dreamcast em 31 de março de 2001, retirando-se do negócio de consoles e reestruturando-se como uma editora de terceiros. No total, 9,13 milhões de unidades do Dreamcast foram vendidas em todo o mundo."""
-system-label_text = "1998"
-system-label_opacity = 1.0
 
 [system.easyrpg.vars]
 system-carousel-background_fill = "#5B9036FF"
-system-description_text = "O EasyRPG é um mecanismo gratuito e de código aberto para criar jogos de RPG, com o objetivo de ser compatível com todos os jogos do RPG Maker 2000 e do RPG Maker 2003.  Os jogos do RPG Maker 2000/2003 tendem a ter mecânica e visual semelhantes aos JRPGs de 16 bits, embora os criadores possam criar scripts personalizados para modificar a sensação e a aparência do jogo."
 system-label_text = "2007"
-system-label_opacity = 1.0
+system-description_text = "O EasyRPG é um mecanismo gratuito e de código aberto para criar jogos de RPG, com o objetivo de ser compatível com todos os jogos do RPG Maker 2000 e do RPG Maker 2003.  Os jogos do RPG Maker 2000/2003 tendem a ter mecânica e visual semelhantes aos JRPGs de 16 bits, embora os criadores possam criar scripts personalizados para modificar a sensação e a aparência do jogo."
 
 [system.electron.vars]
 system-carousel-background_fill = "#3F9B5BFF"
-system-description_text = "O Acorn Electron (apelidado de Elk dentro da Acorn e fora dela) foi uma alternativa de baixo custo ao computador educacional/doméstico BBC Micro, também desenvolvido pela Acorn Computers Ltd, para oferecer muitos dos recursos dessa máquina mais cara a um preço mais competitivo com o do ZX Spectrum. Ele tinha 32 kilobytes de RAM e sua ROM incluía o BBC BASIC II junto com o sistema operacional. Anunciado em 1982 para um possível lançamento no mesmo ano, foi finalmente lançado em 25 de agosto de 1983 ao preço de £199"
 system-label_text = "1983"
-system-label_opacity = 1.0
+system-description_text = "O Acorn Electron (apelidado de Elk dentro da Acorn e fora dela) foi uma alternativa de baixo custo ao computador educacional/doméstico BBC Micro, também desenvolvido pela Acorn Computers Ltd, para oferecer muitos dos recursos dessa máquina mais cara a um preço mais competitivo com o do ZX Spectrum. Ele tinha 32 kilobytes de RAM e sua ROM incluía o BBC BASIC II junto com o sistema operacional. Anunciado em 1982 para um possível lançamento no mesmo ano, foi finalmente lançado em 25 de agosto de 1983 ao preço de £199"
 
 [system.emulators.vars]
 system-carousel-background_fill = "#39B1DEFF"
-system-description_text = "Modificar as definições e configurações do emulador"
 system-label_text = "Various"
-system-label_opacity = 1.0
+system-description_text = "Modificar as definições e configurações do emulador"
 
 [system.epic.vars]
 system-carousel-background_fill = "#8BA7AEFF"
-system-description_text = "A Epic Games Store é uma loja digital de videogames para Microsoft Windows e macOS, operada pela Epic Games. Ela foi lançada em dezembro de 2018 como um site e um inicializador autônomo, sendo que o último é necessário para baixar e jogar jogos. O storefront oferece um catálogo básico, gerenciamento de lista de amigos, criação de partidas e outros recursos. A Epic Games tem outros planos para expandir o conjunto de recursos da vitrine, mas não planeja adicionar tantos recursos quanto outras plataformas de distribuição digital, como fóruns de discussão ou avaliações de usuários, usando as plataformas de mídia social existentes para dar suporte a eles."
 system-label_text = "2018"
-system-label_opacity = 1.0
+system-description_text = "A Epic Games Store é uma loja digital de videogames para Microsoft Windows e macOS, operada pela Epic Games. Ela foi lançada em dezembro de 2018 como um site e um inicializador autônomo, sendo que o último é necessário para baixar e jogar jogos. O storefront oferece um catálogo básico, gerenciamento de lista de amigos, criação de partidas e outros recursos. A Epic Games tem outros planos para expandir o conjunto de recursos da vitrine, mas não planeja adicionar tantos recursos quanto outras plataformas de distribuição digital, como fóruns de discussão ou avaliações de usuários, usando as plataformas de mídia social existentes para dar suporte a eles."
 
 [system.famicom.vars]
 system-carousel-background_fill = "#C43D41FF"
-system-description_text = "O Nintendo Entertainment System é um console de videogame de 8 bits lançado pela Nintendo na América do Norte em 1985, na Europa em 1986 e na Austrália em 1987. Na maior parte da Ásia, incluindo o Japão (onde foi lançado pela primeira vez em 1983), China, Vietnã, Cingapura, Oriente Médio e Hong Kong, foi lançado como Family Computer, geralmente abreviado como a contração romanizada Famicom ou FC. Na Coreia do Sul, ele era conhecido como Hyundai Comboy e foi distribuído pela Hynix, que na época era conhecida como Hyundai Electronics."
 system-label_text = "1983"
-system-label_opacity = 1.0
+system-description_text = "O Nintendo Entertainment System é um console de videogame de 8 bits lançado pela Nintendo na América do Norte em 1985, na Europa em 1986 e na Austrália em 1987. Na maior parte da Ásia, incluindo o Japão (onde foi lançado pela primeira vez em 1983), China, Vietnã, Cingapura, Oriente Médio e Hong Kong, foi lançado como Family Computer, geralmente abreviado como a contração romanizada Famicom ou FC. Na Coreia do Sul, ele era conhecido como Hyundai Comboy e foi distribuído pela Hynix, que na época era conhecida como Hyundai Electronics."
+
+[system.favorites.vars]
+system-label_text = "Coleção"
+system-description_text = "Visualize e jogue seus jogos favoritos em toda a biblioteca."
 
 [system.fba.vars]
 system-carousel-background_fill = "#5B60B7FF"
+system-label_text = "2000"
 system-description_text = """
 Esse projeto com código-fonte disponível é baseado no FinalBurn, criado por Dave em 2000. Ele foi programado por uma equipe composta por Barry Harris (antigo nome de usuário: TrebleWinner), Jan_Klaassen, KEV, LoopMaster, Mike Haggar, Hyper Yagami e Ayeye.
 
 O FinalBurn foi um dos primeiros emuladores de CPS2 da Capcom. Quando esse projeto foi interrompido em 2001, seus códigos-fonte foram amplamente divulgados, permitindo o desenvolvimento de muitas versões não oficiais, das quais o FBA é a mais bem-sucedida.
 
 Diferenciado de outros emuladores por um grande número de sistemas suportados, o FB Alpha também oferece uma interface clara (simples como a do Kawaks) e excelente desempenho. A cereja do bolo: ele não consome muitos recursos, e você não precisa se entregar a configurações complexas para usá-lo imediatamente, embora seus menus estejam nativamente em inglês."""
-system-label_text = "2000"
-system-label_opacity = 1.0
 
-[system.fbneo.vars]
+[system.fbn.vars]
 system-carousel-background_fill = "#5A64BBFF"
+system-label_text = "2002"
 system-description_text = """
 O FinalBurn Neo é um emulador de arcade múltiplo mais popular para emular jogos Neo-Geo, Capcom, Konami e Cave. Ele foi desenvolvido pela equipe do FinalBurn e originou-se do FinalBurn by Dave e de versões antigas do MAME.
 
 O FinalBurn Neo é um fork ativo do emulador FinalBurn Alpha, criado por muitos dos antigos desenvolvedores do FBA.
 
 O motivo da separação do ramo mais antigo, FB Alpha, e do novo ramo derivado, FB Neo, foi devido a um aparente desacordo entre Barry Harris e o restante dos membros da equipe principal do FBA sobre uma questão de licenciamento."""
+
+[system.fbneo.vars]
+system-carousel-background_fill = "#5A64BBFF"
 system-label_text = "2002"
-system-label_opacity = 1.0
+system-description_text = """
+O FinalBurn Neo é um emulador de arcade múltiplo mais popular para emular jogos Neo-Geo, Capcom, Konami e Cave. Ele foi desenvolvido pela equipe do FinalBurn e originou-se do FinalBurn by Dave e de versões antigas do MAME.
+
+O FinalBurn Neo é um fork ativo do emulador FinalBurn Alpha, criado por muitos dos antigos desenvolvedores do FBA.
+
+O motivo da separação do ramo mais antigo, FB Alpha, e do novo ramo derivado, FB Neo, foi devido a um aparente desacordo entre Barry Harris e o restante dos membros da equipe principal do FBA sobre uma questão de licenciamento."""
 
 [system.fds.vars]
 system-carousel-background_fill = "#C43D41FF"
-system-description_text = 'O Family Computer Disk System, às vezes abreviado como Famicom Disk System ou simplesmente Disk System, e abreviado como FDS ou FCD, é um periférico para o console de videogame doméstico Family Computer da Nintendo, lançado no Japão em 21 de fevereiro de 1986. Ele usa disquetes proprietários chamados "Disk Cards" para armazenamento de dados. Durante toda a sua produção, de 1986 a 2003, foram vendidas 4,44 milhões de unidades. O dispositivo é conectado ao deck do Famicom conectando um cartucho especial conhecido como adaptador de RAM na porta de cartucho do sistema e conectando o cabo desse cartucho à unidade de disco. O adaptador de RAM contém 32 kilobytes (KB) de RAM para armazenamento temporário de programas, 8 KB de RAM para armazenamento de dados de tile e sprite e um ASIC conhecido como 2C33. O ASIC atua como um controlador de disco para a unidade de disquete e também inclui hardware de som adicional com um sintetizador de ciclo único com aparência de tabela de ondas. Por fim, o 2C33 incorpora uma ROM de BIOS de 8 KB. Os cartões de disco usados são de dupla face, com uma capacidade total de 112 KB por disco. Muitos jogos abrangem os dois lados de um disco, exigindo que o usuário troque de lado em algum momento do jogo. Alguns jogos usam dois discos completos, totalizando quatro lados. O Disk System é capaz de funcionar com seis baterias de célula C ou com o adaptador CA fornecido. As baterias geralmente duram cinco meses com jogos diários. A opção de bateria se deve à probabilidade de um conjunto padrão de plugues CA já estar ocupado por um Famicom e uma televisão.'
 system-label_text = "1986"
-system-label_opacity = 1.0
+system-description_text = 'O Family Computer Disk System, às vezes abreviado como Famicom Disk System ou simplesmente Disk System, e abreviado como FDS ou FCD, é um periférico para o console de videogame doméstico Family Computer da Nintendo, lançado no Japão em 21 de fevereiro de 1986. Ele usa disquetes proprietários chamados "Disk Cards" para armazenamento de dados. Durante toda a sua produção, de 1986 a 2003, foram vendidas 4,44 milhões de unidades. O dispositivo é conectado ao deck do Famicom conectando um cartucho especial conhecido como adaptador de RAM na porta de cartucho do sistema e conectando o cabo desse cartucho à unidade de disco. O adaptador de RAM contém 32 kilobytes (KB) de RAM para armazenamento temporário de programas, 8 KB de RAM para armazenamento de dados de tile e sprite e um ASIC conhecido como 2C33. O ASIC atua como um controlador de disco para a unidade de disquete e também inclui hardware de som adicional com um sintetizador de ciclo único com aparência de tabela de ondas. Por fim, o 2C33 incorpora uma ROM de BIOS de 8 KB. Os cartões de disco usados são de dupla face, com uma capacidade total de 112 KB por disco. Muitos jogos abrangem os dois lados de um disco, exigindo que o usuário troque de lado em algum momento do jogo. Alguns jogos usam dois discos completos, totalizando quatro lados. O Disk System é capaz de funcionar com seis baterias de célula C ou com o adaptador CA fornecido. As baterias geralmente duram cinco meses com jogos diários. A opção de bateria se deve à probabilidade de um conjunto padrão de plugues CA já estar ocupado por um Famicom e uma televisão.'
 
 [system.flash.vars]
 system-carousel-background_fill = "#B92E34FF"
-system-description_text = "O Adobe Flash (anteriormente Macromedia Flash e FutureSplash) foi uma plataforma de software multimídia usada para a produção de animações, aplicativos avançados da Web, aplicativos de desktop, aplicativos móveis, jogos móveis e players de vídeo incorporados ao navegador da Web. O Flash exibe texto, gráficos vetoriais e gráficos rasterizados para fornecer animações, videogames e aplicativos. Ele permite o streaming de áudio e vídeo e pode capturar entradas de mouse, teclado, microfone e câmera."
 system-label_text = "1996"
-system-label_opacity = 1.0
+system-description_text = "O Adobe Flash (anteriormente Macromedia Flash e FutureSplash) foi uma plataforma de software multimídia usada para a produção de animações, aplicativos avançados da Web, aplicativos de desktop, aplicativos móveis, jogos móveis e players de vídeo incorporados ao navegador da Web. O Flash exibe texto, gráficos vetoriais e gráficos rasterizados para fornecer animações, videogames e aplicativos. Ele permite o streaming de áudio e vídeo e pode capturar entradas de mouse, teclado, microfone e câmera."
 
 [system.fm7.vars]
 system-carousel-background_fill = "#E8B229FF"
-system-description_text = 'O FM-7 ("Fujitsu Micro 7") é um computador doméstico criado pela Fujitsu. Foi lançado pela primeira vez em 1982 e foi vendido no Japão e na Espanha. É uma versão reduzida do computador FM-8 anterior da Fujitsu e, durante o desenvolvimento, foi chamado de "FM-8 Jr.".'
 system-label_text = "1982"
-system-label_opacity = 1.0
+system-description_text = 'O FM-7 ("Fujitsu Micro 7") é um computador doméstico criado pela Fujitsu. Foi lançado pela primeira vez em 1982 e foi vendido no Japão e na Espanha. É uma versão reduzida do computador FM-8 anterior da Fujitsu e, durante o desenvolvimento, foi chamado de "FM-8 Jr.".'
 
 [system.fmtowns.vars]
 system-carousel-background_fill = "#6D8EFDFF"
+system-label_text = "1989"
 system-description_text = """
 O FM Towns (em japonês: エフエムタウンズ, Hepburn: Efu Emu Taunzu) é um computador pessoal japonês desenvolvido pela Fujitsu de fevereiro de 1989 até o verão de 1997. Começou como uma variante proprietária de PC destinada a aplicativos multimídia e jogos de PC, mas depois se tornou mais compatível com os compatíveis com o IBM PC. Em 1993, foi lançado o FM Towns Marty, um console de jogos compatível com os jogos FM Towns existentes.
 
 A parte "FM" do nome significa "Fujitsu Micro", como seus produtos anteriores, enquanto a parte "Towns" é derivada do codinome atribuído ao sistema durante o desenvolvimento, "Townes". Isso se refere a Charles Townes, um dos ganhadores do Prêmio Nobel de Física de 1964, seguindo um costume da Fujitsu na época de nomear os produtos de PC com nomes de ganhadores do Prêmio Nobel. O e em "Townes" foi retirado quando o sistema entrou em produção para deixar mais claro que o termo deveria ser pronunciado como a palavra "towns" em vez do potencial "tow-nes"."""
-system-label_text = "1989"
-system-label_opacity = 1.0
 
 [system.fpinball.vars]
 system-carousel-background_fill = "#7DC7EAFF"
-system-description_text = 'O Future Pinball ("FP") é um aplicativo freeware de edição e jogo de pinball 3D para o Microsoft Windows. Ele é semelhante ao Visual Pinball ("VP") e a outros aplicativos modernos de simulação de pinball. Assim como a parceria do VP com o Visual PinMAME, o FP usa aplicativos de parceiros para emular o código ROM original do pinball. No caso da FP, os resultados finais do código ROM são simulados pelo Better Arcade Mode ("BAM") e por ferramentas como o "Pinball Browser" e plug-ins de software de exibição de matriz de pontos. O desenvolvimento do FP principal foi interrompido em 2010, mas foi retomado em 2013 por meio do BAM. O BAM apresenta muitos novos desenvolvimentos, como física aprimorada, ótica e suporte à realidade virtual.'
 system-label_text = "2005"
-system-label_opacity = 1.0
+system-description_text = 'O Future Pinball ("FP") é um aplicativo freeware de edição e jogo de pinball 3D para o Microsoft Windows. Ele é semelhante ao Visual Pinball ("VP") e a outros aplicativos modernos de simulação de pinball. Assim como a parceria do VP com o Visual PinMAME, o FP usa aplicativos de parceiros para emular o código ROM original do pinball. No caso da FP, os resultados finais do código ROM são simulados pelo Better Arcade Mode ("BAM") e por ferramentas como o "Pinball Browser" e plug-ins de software de exibição de matriz de pontos. O desenvolvimento do FP principal foi interrompido em 2010, mas foi retomado em 2013 por meio do BAM. O BAM apresenta muitos novos desenvolvimentos, como física aprimorada, ótica e suporte à realidade virtual.'
 
 [system.gamate.vars]
 system-carousel-background_fill = "#C53745FF"
-system-description_text = 'O Gamate, conhecido como 超級小子 (pinyin: chāojí xiǎozi, literalmente "Super Boy") em Taiwan e 超级神童 (pinyin: chāojí shéntóng, literalmente "Super Child Prodigy") na China, é um console de jogos portátil fabricado pela Bit Corporation no início da década de 1990 e lançado na Austrália, em algumas partes da Europa, na Ásia (Taiwan e China), na Argentina e nos Estados Unidos.'
 system-label_text = "1990"
-system-label_opacity = 1.0
+system-description_text = 'O Gamate, conhecido como 超級小子 (pinyin: chāojí xiǎozi, literalmente "Super Boy") em Taiwan e 超级神童 (pinyin: chāojí shéntóng, literalmente "Super Child Prodigy") na China, é um console de jogos portátil fabricado pela Bit Corporation no início da década de 1990 e lançado na Austrália, em algumas partes da Europa, na Ásia (Taiwan e China), na Argentina e nos Estados Unidos.'
 
 [system.gameandwatch.vars]
 system-carousel-background_fill = "#8CA3AEFF"
+system-label_text = "1980"
 system-description_text = """
 A marca Game & Watch é uma série de jogos eletrônicos portáteis desenvolvidos, fabricados, lançados e comercializados pela Nintendo de 1980 a 1991. Criado pelo designer de jogos Gunpei Yokoi, o produto recebeu esse nome porque apresentava um único jogo e um relógio em uma tela LCD. Os modelos de 1981 em diante apresentavam um alarme adicional. Foi o primeiro produto de videogame da Nintendo a obter grande sucesso.
 
 As unidades são baseadas em uma CPU de 4 bits, da família Sharp SM5xx, que inclui uma pequena área de ROM e RAM e um circuito de driver de tela LCD, embora, antes de sua simulação no MAME, houvesse um equívoco de que cada unidade usava um ASIC personalizado em vez de um microcontrolador adequado.
 
 A série vendeu um total de 43,4 milhões de unidades em todo o mundo."""
-system-label_text = "1980"
-system-label_opacity = 1.0
 
 [system.gamecom.vars]
 system-carousel-background_fill = "#54A4B6FF"
+system-label_text = "1997"
 system-description_text = """
 O Game.com é um console de jogos portátil de quinta geração lançado pela Tiger Electronics em agosto de 1997. Uma versão menor, o Game.com Pocket Pro, foi lançada em meados de 1999.
 A primeira versão do Game.com pode ser conectada a um modem de 14,4 kbit/s para conectividade com a Internet, daí seu nome fazer referência ao domínio de nível superior .com.
 
 Foi o primeiro console de videogame a incluir uma tela sensível ao toque e o primeiro console portátil a incluir conectividade com a Internet."""
-system-label_text = "1997"
-system-label_opacity = 1.0
 
 [system.gamegear.vars]
 system-carousel-background_fill = "#306DB2FF"
+system-label_text = "1990"
 system-description_text = """
 O Game Gear é um console de jogos portátil de 8 bits de quarta geração lançado pela Sega em 6 de outubro de 1990 no Japão, em abril de 1991 na América do Norte e Europa e em 1992 na Austrália. O Game Gear competiu principalmente com o Game Boy da Nintendo, o Atari Lynx e o TurboExpress da NEC. Ele compartilha grande parte de seu hardware com o Master System e pode jogar jogos do Master System com o uso de um adaptador. A Sega posicionou o Game Gear, que tinha uma tela retroiluminada colorida com formato de paisagem, como um dispositivo portátil tecnologicamente superior ao Game Boy.
 
 Embora o Game Gear tenha sido lançado às pressas no mercado, sua biblioteca de jogos exclusiva e sua faixa de preço lhe deram uma vantagem sobre o Atari Lynx e o TurboExpress. Entretanto, devido à curta duração da bateria, à falta de jogos originais e ao fraco suporte da Sega, o Game Gear não conseguiu superar o Game Boy, vendendo 10,62 milhões de unidades até março de 1996. O Game Gear foi descontinuado em 30 de abril de 1997. Ele foi relançado como um sistema econômico pela Majesco Entertainment em 2000, sob licença da Sega."""
-system-label_text = "1990"
-system-label_opacity = 1.0
 
 [system.gb.vars]
 system-carousel-background_fill = "#3C528DFF"
-system-description_text = 'O Game Boy é um console de videogame portátil de 8 bits desenvolvido e fabricado pela Nintendo. Foi lançado no Japão em 21 de abril de 1989, na América do Norte em agosto de 1989 e na Europa em 1990. No sul da Ásia, é conhecido como "Tata Game Boy". É o primeiro console portátil da linha Game Boy. Foi criado por Gunpei Yokoi e pela equipe de Pesquisa e Desenvolvimento da Nintendo - a mesma equipe que projetou a série Game & Watch, bem como vários jogos populares para o NES. O Game Boy foi o segundo sistema portátil da Nintendo após a série Game & Watch, lançada em 1980, e combinava recursos do Nintendo Entertainment System e do Game and Watch. Foi também o primeiro jogo portátil a usar cartuchos de videogame desde o console portátil Microvision da Milton Bradley. Originalmente, foi empacotado com o jogo de quebra-cabeça Tetris. Apesar de muitos outros consoles portáteis tecnologicamente superiores terem sido lançados durante sua vida útil, o Game Boy foi um tremendo sucesso. O Game Boy e o Game Boy Color combinados venderam 118,69 milhões de unidades em todo o mundo. Quando foi lançado nos Estados Unidos, vendeu toda a remessa de um milhão de unidades em poucas semanas.'
 system-label_text = "1989"
-system-label_opacity = 1.0
+system-description_text = 'O Game Boy é um console de videogame portátil de 8 bits desenvolvido e fabricado pela Nintendo. Foi lançado no Japão em 21 de abril de 1989, na América do Norte em agosto de 1989 e na Europa em 1990. No sul da Ásia, é conhecido como "Tata Game Boy". É o primeiro console portátil da linha Game Boy. Foi criado por Gunpei Yokoi e pela equipe de Pesquisa e Desenvolvimento da Nintendo - a mesma equipe que projetou a série Game & Watch, bem como vários jogos populares para o NES. O Game Boy foi o segundo sistema portátil da Nintendo após a série Game & Watch, lançada em 1980, e combinava recursos do Nintendo Entertainment System e do Game and Watch. Foi também o primeiro jogo portátil a usar cartuchos de videogame desde o console portátil Microvision da Milton Bradley. Originalmente, foi empacotado com o jogo de quebra-cabeça Tetris. Apesar de muitos outros consoles portáteis tecnologicamente superiores terem sido lançados durante sua vida útil, o Game Boy foi um tremendo sucesso. O Game Boy e o Game Boy Color combinados venderam 118,69 milhões de unidades em todo o mundo. Quando foi lançado nos Estados Unidos, vendeu toda a remessa de um milhão de unidades em poucas semanas.'
 
 [system.gba.vars]
 system-carousel-background_fill = "#4875DBFF"
-system-description_text = "O Game Boy Advance (abreviado como GBA) é um console de videogame portátil de 32 bits desenvolvido, fabricado e comercializado pela Nintendo como sucessor do Game Boy Color. Foi lançado no Japão em 21 de março de 2001, na América do Norte em 11 de junho de 2001, na Austrália e na Europa em 22 de junho de 2001 e na China continental em 8 de junho de 2004 (iQue Player). Os concorrentes da Nintendo no mercado de computadores de mão na época eram o Neo Geo Pocket Color, WonderSwan, GP32, Tapwave Zodiac e o N-Gage. Apesar dos esforços dos concorrentes, a Nintendo manteve uma participação majoritária no mercado com o Game Boy Advance. Em 30 de junho de 2010, a série Game Boy Advance havia vendido 81,51 milhões de unidades em todo o mundo. Seu sucessor, o Nintendo DS, foi lançado em novembro de 2004 e também é compatível com o software do Game Boy Advance."
 system-label_text = "2001"
-system-label_opacity = 1.0
+system-description_text = "O Game Boy Advance (abreviado como GBA) é um console de videogame portátil de 32 bits desenvolvido, fabricado e comercializado pela Nintendo como sucessor do Game Boy Color. Foi lançado no Japão em 21 de março de 2001, na América do Norte em 11 de junho de 2001, na Austrália e na Europa em 22 de junho de 2001 e na China continental em 8 de junho de 2004 (iQue Player). Os concorrentes da Nintendo no mercado de computadores de mão na época eram o Neo Geo Pocket Color, WonderSwan, GP32, Tapwave Zodiac e o N-Gage. Apesar dos esforços dos concorrentes, a Nintendo manteve uma participação majoritária no mercado com o Game Boy Advance. Em 30 de junho de 2010, a série Game Boy Advance havia vendido 81,51 milhões de unidades em todo o mundo. Seu sucessor, o Nintendo DS, foi lançado em novembro de 2004 e também é compatível com o software do Game Boy Advance."
 
 [system.gbah.vars]
 system-carousel-background_fill = "#4875DBFF"
-system-description_text = "O Game Boy Advance (abreviado como GBA) é um console de videogame portátil de 32 bits desenvolvido, fabricado e comercializado pela Nintendo como sucessor do Game Boy Color. Foi lançado no Japão em 21 de março de 2001, na América do Norte em 11 de junho de 2001, na Austrália e na Europa em 22 de junho de 2001 e na China continental em 8 de junho de 2004 (iQue Player). Os concorrentes da Nintendo no mercado de computadores de mão na época eram o Neo Geo Pocket Color, WonderSwan, GP32, Tapwave Zodiac e o N-Gage. Apesar dos esforços dos concorrentes, a Nintendo manteve uma participação majoritária no mercado com o Game Boy Advance. Em 30 de junho de 2010, a série Game Boy Advance havia vendido 81,51 milhões de unidades em todo o mundo. Seu sucessor, o Nintendo DS, foi lançado em novembro de 2004 e também é compatível com o software do Game Boy Advance."
 system-label_text = "2001"
-system-label_opacity = 1.0
+system-description_text = "O Game Boy Advance (abreviado como GBA) é um console de videogame portátil de 32 bits desenvolvido, fabricado e comercializado pela Nintendo como sucessor do Game Boy Color. Foi lançado no Japão em 21 de março de 2001, na América do Norte em 11 de junho de 2001, na Austrália e na Europa em 22 de junho de 2001 e na China continental em 8 de junho de 2004 (iQue Player). Os concorrentes da Nintendo no mercado de computadores de mão na época eram o Neo Geo Pocket Color, WonderSwan, GP32, Tapwave Zodiac e o N-Gage. Apesar dos esforços dos concorrentes, a Nintendo manteve uma participação majoritária no mercado com o Game Boy Advance. Em 30 de junho de 2010, a série Game Boy Advance havia vendido 81,51 milhões de unidades em todo o mundo. Seu sucessor, o Nintendo DS, foi lançado em novembro de 2004 e também é compatível com o software do Game Boy Advance."
+
+[system.gbav.vars]
+system-carousel-background_fill = "#4875DBFF"
+system-label_text = "2001"
+system-description_text = "O Game Boy Advance (abreviado como GBA) é um console de videogame portátil de 32 bits desenvolvido, fabricado e comercializado pela Nintendo como sucessor do Game Boy Color. Foi lançado no Japão em 21 de março de 2001, na América do Norte em 11 de junho de 2001, na Austrália e na Europa em 22 de junho de 2001 e na China continental em 8 de junho de 2004 (iQue Player). Os concorrentes da Nintendo no mercado de computadores de mão na época eram o Neo Geo Pocket Color, WonderSwan, GP32, Tapwave Zodiac e o N-Gage. Apesar dos esforços dos concorrentes, a Nintendo manteve uma participação majoritária no mercado com o Game Boy Advance. Em 30 de junho de 2010, a série Game Boy Advance havia vendido 81,51 milhões de unidades em todo o mundo. Seu sucessor, o Nintendo DS, foi lançado em novembro de 2004 e também é compatível com o software do Game Boy Advance."
 
 [system.gbc.vars]
 system-carousel-background_fill = "#FBB625FF"
-system-description_text = 'O Game Boy Color, (abreviado como GBC) é um console de jogos portátil fabricado pela Nintendo, lançado em 21 de outubro de 1998 no Japão e em novembro do mesmo ano nos mercados internacionais. Ele é o sucessor do Game Boy. O Game Boy Color, como sugere o nome, tem uma tela colorida, mas sem luz de fundo. Ele é um pouco mais grosso e mais alto que o Game Boy Pocket, que é um Game Boy redesenhado lançado em 1996. Assim como o Game Boy original, ele tem um processador de 8 bits personalizado, de certa forma relacionado a uma unidade central de processamento (CPU) Zilog Z80. O nome original - com a grafia "color" em inglês americano - permaneceu inalterado mesmo nos mercados em que "colour" era a grafia aceita em inglês. Os principais concorrentes do Game Boy Color eram o muito mais avançado Neo Geo Pocket, da SNK, e o WonderSwan, da Bandai (ambos lançados apenas no Japão), embora o Game Boy Color os tenha superado por uma ampla margem de vendas. O Game Boy e o Game Boy Color combinados venderam 118,69 milhões de unidades em todo o mundo. Ele foi descontinuado em 2003, logo após o lançamento do Game Boy Advance SP.'
 system-label_text = "1998"
-system-label_opacity = 1.0
+system-description_text = 'O Game Boy Color, (abreviado como GBC) é um console de jogos portátil fabricado pela Nintendo, lançado em 21 de outubro de 1998 no Japão e em novembro do mesmo ano nos mercados internacionais. Ele é o sucessor do Game Boy. O Game Boy Color, como sugere o nome, tem uma tela colorida, mas sem luz de fundo. Ele é um pouco mais grosso e mais alto que o Game Boy Pocket, que é um Game Boy redesenhado lançado em 1996. Assim como o Game Boy original, ele tem um processador de 8 bits personalizado, de certa forma relacionado a uma unidade central de processamento (CPU) Zilog Z80. O nome original - com a grafia "color" em inglês americano - permaneceu inalterado mesmo nos mercados em que "colour" era a grafia aceita em inglês. Os principais concorrentes do Game Boy Color eram o muito mais avançado Neo Geo Pocket, da SNK, e o WonderSwan, da Bandai (ambos lançados apenas no Japão), embora o Game Boy Color os tenha superado por uma ampla margem de vendas. O Game Boy e o Game Boy Color combinados venderam 118,69 milhões de unidades em todo o mundo. Ele foi descontinuado em 2003, logo após o lançamento do Game Boy Advance SP.'
 
 [system.gbch.vars]
 system-carousel-background_fill = "#FBB625FF"
-system-description_text = 'O Game Boy Color, (abreviado como GBC) é um console de jogos portátil fabricado pela Nintendo, lançado em 21 de outubro de 1998 no Japão e em novembro do mesmo ano nos mercados internacionais. Ele é o sucessor do Game Boy. O Game Boy Color, como sugere o nome, tem uma tela colorida, mas sem luz de fundo. Ele é um pouco mais grosso e mais alto que o Game Boy Pocket, que é um Game Boy redesenhado lançado em 1996. Assim como o Game Boy original, ele tem um processador de 8 bits personalizado, de certa forma relacionado a uma unidade central de processamento (CPU) Zilog Z80. O nome original - com a grafia "color" em inglês americano - permaneceu inalterado mesmo nos mercados em que "colour" era a grafia aceita em inglês. Os principais concorrentes do Game Boy Color eram o muito mais avançado Neo Geo Pocket, da SNK, e o WonderSwan, da Bandai (ambos lançados apenas no Japão), embora o Game Boy Color os tenha superado por uma ampla margem de vendas. O Game Boy e o Game Boy Color combinados venderam 118,69 milhões de unidades em todo o mundo. Ele foi descontinuado em 2003, logo após o lançamento do Game Boy Advance SP.'
 system-label_text = "1998"
-system-label_opacity = 1.0
+system-description_text = 'O Game Boy Color, (abreviado como GBC) é um console de jogos portátil fabricado pela Nintendo, lançado em 21 de outubro de 1998 no Japão e em novembro do mesmo ano nos mercados internacionais. Ele é o sucessor do Game Boy. O Game Boy Color, como sugere o nome, tem uma tela colorida, mas sem luz de fundo. Ele é um pouco mais grosso e mais alto que o Game Boy Pocket, que é um Game Boy redesenhado lançado em 1996. Assim como o Game Boy original, ele tem um processador de 8 bits personalizado, de certa forma relacionado a uma unidade central de processamento (CPU) Zilog Z80. O nome original - com a grafia "color" em inglês americano - permaneceu inalterado mesmo nos mercados em que "colour" era a grafia aceita em inglês. Os principais concorrentes do Game Boy Color eram o muito mais avançado Neo Geo Pocket, da SNK, e o WonderSwan, da Bandai (ambos lançados apenas no Japão), embora o Game Boy Color os tenha superado por uma ampla margem de vendas. O Game Boy e o Game Boy Color combinados venderam 118,69 milhões de unidades em todo o mundo. Ele foi descontinuado em 2003, logo após o lançamento do Game Boy Advance SP.'
 
 [system.gbh.vars]
 system-carousel-background_fill = "#3C528DFF"
-system-description_text = 'O Game Boy é um console de videogame portátil de 8 bits desenvolvido e fabricado pela Nintendo. Foi lançado no Japão em 21 de abril de 1989, na América do Norte em agosto de 1989 e na Europa em 1990. No sul da Ásia, é conhecido como "Tata Game Boy". É o primeiro console portátil da linha Game Boy. Foi criado por Gunpei Yokoi e pela equipe de Pesquisa e Desenvolvimento da Nintendo - a mesma equipe que projetou a série Game & Watch, bem como vários jogos populares para o NES. O Game Boy foi o segundo sistema portátil da Nintendo após a série Game & Watch, lançada em 1980, e combinava recursos do Nintendo Entertainment System e do Game and Watch. Foi também o primeiro jogo portátil a usar cartuchos de videogame desde o console portátil Microvision da Milton Bradley. Originalmente, foi empacotado com o jogo de quebra-cabeça Tetris. Apesar de muitos outros consoles portáteis tecnologicamente superiores terem sido lançados durante sua vida útil, o Game Boy foi um tremendo sucesso. O Game Boy e o Game Boy Color combinados venderam 118,69 milhões de unidades em todo o mundo. Quando foi lançado nos Estados Unidos, vendeu toda a remessa de um milhão de unidades em poucas semanas.'
 system-label_text = "1989"
-system-label_opacity = 1.0
+system-description_text = 'O Game Boy é um console de videogame portátil de 8 bits desenvolvido e fabricado pela Nintendo. Foi lançado no Japão em 21 de abril de 1989, na América do Norte em agosto de 1989 e na Europa em 1990. No sul da Ásia, é conhecido como "Tata Game Boy". É o primeiro console portátil da linha Game Boy. Foi criado por Gunpei Yokoi e pela equipe de Pesquisa e Desenvolvimento da Nintendo - a mesma equipe que projetou a série Game & Watch, bem como vários jogos populares para o NES. O Game Boy foi o segundo sistema portátil da Nintendo após a série Game & Watch, lançada em 1980, e combinava recursos do Nintendo Entertainment System e do Game and Watch. Foi também o primeiro jogo portátil a usar cartuchos de videogame desde o console portátil Microvision da Milton Bradley. Originalmente, foi empacotado com o jogo de quebra-cabeça Tetris. Apesar de muitos outros consoles portáteis tecnologicamente superiores terem sido lançados durante sua vida útil, o Game Boy foi um tremendo sucesso. O Game Boy e o Game Boy Color combinados venderam 118,69 milhões de unidades em todo o mundo. Quando foi lançado nos Estados Unidos, vendeu toda a remessa de um milhão de unidades em poucas semanas.'
 
 [system.gc.vars]
 system-carousel-background_fill = "#958BF4FF"
+system-label_text = "2001"
 system-description_text = """
 O Nintendo GameCube é um console de videogame doméstico lançado pela Nintendo no Japão e na América do Norte em 2001 e nos territórios PAL em 2002. O GameCube é a entrada da Nintendo na sexta geração de consoles de videogame e é o sucessor do console anterior, o Nintendo 64. O GameCube competiu com o PlayStation 2 da Sony e o Xbox da Microsoft.
 
 O GameCube é o primeiro console da Nintendo a usar discos ópticos como seu principal meio de armazenamento. Os discos estão em um formato baseado em miniDVD, mas o sistema não foi projetado para reproduzir DVDs de tamanho normal ou CDs de áudio, ao contrário de seus concorrentes, e se concentrou principalmente em jogos. O console suporta jogos on-line limitados para um pequeno número de jogos por meio de um adaptador de banda larga ou modem GameCube e pode se conectar a um Game Boy Advance com um cabo de conexão, o que permite que os jogadores acessem recursos exclusivos do jogo usando o dispositivo portátil como uma segunda tela e controle, como um Wii U."""
-system-label_text = "2001"
-system-label_opacity = 1.0

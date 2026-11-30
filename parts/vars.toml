@@ -1,43 +1,46 @@
 # Variáveis: o que muda com o formato da tela e com as opções.
 [vars]
 backgroundColor = "#FFFFFFFF"
+descriptionColor = "#010000FF"
+system-status_rect_x = 0.6809
 system-carousel-background_rect_w = 0.57407
 system-carousel-background_rect_x = 0.41319
-descriptionColor = "#010000FF"
+system-label_rect_w = 0.34732
+system-label_rect_x = 0.05787
 system-name_rect_w = 0.29861
-system-name_rect_x = 0.05787
 system-stats-border_rect_w = 0.00347
 backgroundSystemStats = "_inc/images/background-system-stats-light.svg"
 system-game-count_rect_w = 0.26852
 system-game-count_rect_x = 0.13426
 system-favorites-count_rect_w = 0.5625
 system-favorites-count_rect_x = 0.28125
-help_rect_w = 0.92713
+help_rect_w = 0.94213
 game-carousel_item_w = 0.33333
 game-carousel_rect_x = 0.40046
-system-name_rect_w_2 = 0.34732
 backgroundGameStats = "_inc/images/background-game-stats-light.svg"
 rating_rect_w = 0.06944
 system-carousel-background_fill = "#333333FF"
+system-label_text = ""
+system-name_opacity = 1.0
 system-description_text = "Visualizar e reproduzir o ${system.name}"
-system-label_text = "1993"
-system-label_opacity = 0.0
+custom-collection-name_opacity = 0.0
 
 [aspect.square.vars]
 rating_rect_w = 0.09259
 
 [aspect.wide.vars]
+system-status_rect_x = 0.68229
 system-carousel-background_rect_w = 0.61667
 system-carousel-background_rect_x = 0.37187
+system-label_rect_w = 0.31179
+system-label_rect_x = 0.05208
 system-name_rect_w = 0.26875
-system-name_rect_x = 0.05208
 system-stats-border_rect_w = 0.00313
 system-game-count_rect_w = 0.24167
 system-game-count_rect_x = 0.12083
 system-favorites-count_rect_w = 0.50937
 system-favorites-count_rect_x = 0.25469
-help_rect_w = 0.93292
+help_rect_w = 0.94792
 game-carousel_item_w = 0.3
 game-carousel_rect_x = 0.36042
-system-name_rect_w_2 = 0.31179
 rating_rect_w = 0.05208
